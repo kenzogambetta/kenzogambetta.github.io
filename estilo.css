@@ -6,7 +6,7 @@
 @font-face { font-family: "Cooper Medium"; src: url("fonts/Cooper-Medium.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
 /* Layout: una página sobre crema con grano suave; cada sección usa UN color principal (azul o naranja, nunca los dos); la X (6,5 % del ancho) rige márgenes y distancias. */
 :root {
-  /* Paleta del manual de Micaela Lemos (2026) */
+  /* Paleta de la marca */
   --azul: #5C92FF;
   --naranja: #FFA449;
   --crema: #FCF8EC;
