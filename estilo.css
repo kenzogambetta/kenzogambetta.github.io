@@ -1,3 +1,5 @@
+@font-face { font-family: "Montserrat"; src: url("fonts/Montserrat-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Montserrat"; src: url("fonts/Montserrat-Medium.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
 /* Cooper BT: Light y Medium como familias separadas, nunca negrita falsa. */
 @font-face { font-family: "Cooper Light"; src: url("fonts/Cooper-Light.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
 @font-face { font-family: "Cooper Light"; src: url("fonts/Cooper-LightItalic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
@@ -179,8 +181,12 @@ a:focus-visible { outline: 3px solid var(--marron); outline-offset: 3px; border-
 .doc li::marker { color: var(--principal); }
 .doc .cierre-doc { font-family: var(--f-titulo); font-size: var(--t-bajada); margin-top: 2.2rem; }
 .volver { font-size: var(--t-chico); font-weight: 500; }
+.acciones-doc { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; }
+.descarga { padding: .55rem 1.1rem; font-size: var(--t-chico); }
+@page { size: A4; margin: 14mm 0; }
 @media print {
+  html, body, .doc { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .cabecera { padding-block: 0 .6rem; }
   .nav, .pie, .volver, .no-imprimir { display: none !important; }
-  body { background: #fff !important; }
   .doc section { break-inside: avoid; }
 }
