@@ -190,3 +190,5 @@ a:focus-visible { outline: 3px solid var(--marron); outline-offset: 3px; border-
   .nav, .pie, .volver, .no-imprimir { display: none !important; }
   .doc section { break-inside: avoid; }
 }
+
+.contacto .boton--borde-claro { border: 1.5px solid var(--crema); color: var(--crema); }
