@@ -12,12 +12,21 @@
   filter:blur(2px);animation:reflejo 14s ease-in-out infinite alternate}
 .azul::after{animation-duration:19s;animation-direction:alternate-reverse;transform:rotate(12deg);opacity:.85}
 @keyframes reflejo{0%{transform:translate(-5%,-3%) scale(1) rotate(0)}50%{transform:translate(4%,3%) scale(1.12) rotate(4deg)}100%{transform:translate(-2%,5%) scale(1.04) rotate(-3deg)}}
-/* 2. El sol: baja despacio detrás de tu foto y el cielo de la portada se entibia, como un atardecer; después vuelve a subir */
-.cielo{position:absolute;inset:0;z-index:0;pointer-events:none;background:linear-gradient(to bottom,rgba(255,154,61,0) 25%,rgba(255,170,100,.55) 75%,rgba(255,140,90,.75) 100%);opacity:0;animation:cielo 40s ease-in-out infinite}
-@keyframes cielo{0%,100%{opacity:0}50%{opacity:.9}}
-.foto .mancha2{box-shadow:0 0 70px 18px rgba(255,154,61,.45);animation:sol 40s ease-in-out infinite}
-@keyframes sol{0%,100%{transform:translate(0,0) scale(1);background:#FFB547;box-shadow:0 0 70px 18px rgba(255,190,80,.45)}
-  50%{transform:translate(25%,165%) scale(1.15);background:#FF7A3D;box-shadow:0 0 110px 36px rgba(255,120,60,.6)}}
+/* 2. El sol: sale a la derecha de tu foto, hace un arco por arriba, baja por la izquierda, pasa por detrás de la foto y vuelve a salir en el mismo lugar (60 s).
+   Mientras está abajo, el cielo de la portada se entibia como un atardecer. */
+.cielo{position:absolute;inset:0;z-index:0;pointer-events:none;background:linear-gradient(to bottom,rgba(255,154,61,0) 25%,rgba(255,170,100,.55) 75%,rgba(255,140,90,.75) 100%);opacity:0;animation:cielo 60s linear infinite}
+@keyframes cielo{0%,42%{opacity:0}58%,80%{opacity:.9}95%,100%{opacity:0}}
+.foto .mancha2{animation:sol 60s linear infinite;animation-timing-function:cubic-bezier(.45,.05,.55,.95);will-change:transform}
+@keyframes sol{
+  0%{transform:translate(0,0);background:#FFB547;box-shadow:0 0 70px 18px rgba(255,190,80,.45)}
+  12%{transform:translate(-56%,-70%)}
+  28%{transform:translate(-129%,-92%);background:#FFD25E;box-shadow:0 0 90px 26px rgba(255,215,100,.5)}
+  44%{transform:translate(-209%,-55%)}
+  56%{transform:translate(-238%,44%);background:#FF8A3D;box-shadow:0 0 100px 30px rgba(255,130,60,.55)}
+  66%{transform:translate(-173%,154%);background:#FF6A3D}
+  78%{transform:translate(-56%,154%);background:#FF6A3D}
+  90%{transform:translate(12%,99%);background:#FF8A3D}
+  100%{transform:translate(0,0);background:#FFB547;box-shadow:0 0 70px 18px rgba(255,190,80,.45)}}
 /* 3. Formas que respiran: la foto y la mancha cambian de forma muy despacio, como piedras de río */
 .foto .img{animation:piedra 16s ease-in-out infinite}
 .foto .mancha{animation:piedra2 21s ease-in-out infinite}
