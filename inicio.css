@@ -64,8 +64,9 @@ h2{font-size:clamp(2.3rem,6vw,4.4rem)}
 .foto .img{position:absolute;inset:0;border-radius:48% 52% 44% 56%/42% 46% 54% 58%;overflow:hidden;box-shadow:0 30px 60px -30px rgba(20,35,63,.6)}
 .foto img{width:100%;height:100%;object-fit:cover;object-position:36% 20%}
 .sello{position:absolute;left:-6%;bottom:6%;background:var(--marron);color:var(--crema);border-radius:999px;padding:.7rem 1.1rem;font-size:.85rem;font-weight:500;display:flex;align-items:center;gap:.6rem;box-shadow:var(--sombra)}
-.sello i{width:.55rem;height:.55rem;border-radius:50%;background:var(--naranja);box-shadow:0 0 0 0 rgba(255,164,73,.7);animation:pulso 2.4s infinite}
-@keyframes pulso{70%{box-shadow:0 0 0 10px rgba(255,164,73,0)}100%{box-shadow:0 0 0 0 rgba(255,164,73,0)}}
+.sello i{position:relative;width:.55rem;height:.55rem;border-radius:50%;background:var(--naranja)}
+.sello i::after{content:"";position:absolute;inset:0;border-radius:50%;background:rgba(255,164,73,.7);animation:pulso 2.4s infinite;will-change:transform,opacity}
+@keyframes pulso{0%{transform:scale(1);opacity:1}70%,100%{transform:scale(3.2);opacity:0}}
 /* marquesina */
 .cinta{background:var(--marron);color:var(--crema);overflow:hidden;white-space:nowrap;padding-block:1.05rem;border-block:1px solid rgba(246,248,252,.12)}
 .cinta .pista{display:inline-flex;gap:2.4rem;animation:cinta 38s linear infinite;padding-left:2.4rem}
@@ -146,7 +147,7 @@ h2{font-size:clamp(2.3rem,6vw,4.4rem)}
 /* reveal */
 .rv{opacity:0;transform:translateY(26px);transition:opacity .8s cubic-bezier(.2,.8,.2,1),transform .8s cubic-bezier(.2,.8,.2,1);transition-delay:var(--d,0s)}
 .rv.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.cinta .pista{animation:none}.sello i{animation:none}html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.cinta .pista{animation:none}.sello i::after{animation:none}html{scroll-behavior:auto}}
 @media (max-width:900px){
   .top nav{display:none}
   .hero .grid,.sobre .g,.cont .g,.enf{grid-template-columns:minmax(0,1fr)}

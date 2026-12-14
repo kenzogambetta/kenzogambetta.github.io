@@ -32,3 +32,5 @@
 @keyframes brisa{0%,100%{transform:rotate(-2.5deg)}50%{transform:rotate(2.5deg) translateY(-2px)}}
 @media (prefers-reduced-motion:reduce){.cielo,.azul::before,.azul::after,.foto .mancha2,.foto .img,.foto .mancha,.tile img,.panel img{animation:none}}
 .cinta{border-block:0}
+/* 5. Rendimiento: lo que no se ve en pantalla deja de animarse (lo pausa olas.js) */
+.fuera,.fuera *,.fuera::before,.fuera::after{animation-play-state:paused!important}

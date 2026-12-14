@@ -33,4 +33,9 @@
     if (getComputedStyle(p).position === "static") p.style.position = "relative";
     p.appendChild(d);
   });
+  // Rendimiento: las secciones que no están en pantalla pausan sus animaciones (olas, reflejos, sol, brisa).
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { e.target.classList.toggle("fuera", !e.isIntersecting); }); }, { rootMargin: "100px 0px" });
+    document.querySelectorAll("main > section, main > div, .cinta").forEach(function (s) { io.observe(s); });
+  }
 })();
