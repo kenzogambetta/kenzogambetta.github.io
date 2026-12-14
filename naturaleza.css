@@ -1,0 +1,33 @@
+/* Detalles de naturaleza: agua, sol, brisa. Todo suave y apagado si la persona pide menos movimiento. */
+/* 1. Reflejos de agua sobre las secciones azules: manchas de luz que se mueven, como sol bajo el agua */
+.azul{isolation:isolate;overflow:hidden;overflow:clip}
+.azul>.wrap{position:relative;z-index:2}
+.azul::before,.azul::after{content:"";position:absolute;inset:-25%;pointer-events:none;z-index:1;
+  background:
+    radial-gradient(18% 9% at 18% 28%,rgba(255,255,255,.30),transparent 72%),
+    radial-gradient(14% 7% at 62% 22%,rgba(255,255,255,.26),transparent 72%),
+    radial-gradient(20% 8% at 40% 62%,rgba(255,255,255,.24),transparent 72%),
+    radial-gradient(12% 6% at 82% 70%,rgba(255,255,255,.28),transparent 72%),
+    radial-gradient(16% 7% at 12% 82%,rgba(255,255,255,.22),transparent 72%);
+  filter:blur(2px);animation:reflejo 14s ease-in-out infinite alternate}
+.azul::after{animation-duration:19s;animation-direction:alternate-reverse;transform:rotate(12deg);opacity:.85}
+@keyframes reflejo{0%{transform:translate(-5%,-3%) scale(1) rotate(0)}50%{transform:translate(4%,3%) scale(1.12) rotate(4deg)}100%{transform:translate(-2%,5%) scale(1.04) rotate(-3deg)}}
+/* 2. El sol: baja despacio detrás de tu foto y el cielo de la portada se entibia, como un atardecer; después vuelve a subir */
+.cielo{position:absolute;inset:0;z-index:0;pointer-events:none;background:linear-gradient(to bottom,rgba(255,154,61,0) 25%,rgba(255,170,100,.55) 75%,rgba(255,140,90,.75) 100%);opacity:0;animation:cielo 40s ease-in-out infinite}
+@keyframes cielo{0%,100%{opacity:0}50%{opacity:.9}}
+.foto .mancha2{box-shadow:0 0 70px 18px rgba(255,154,61,.45);animation:sol 40s ease-in-out infinite}
+@keyframes sol{0%,100%{transform:translate(0,0) scale(1);background:#FFB547;box-shadow:0 0 70px 18px rgba(255,190,80,.45)}
+  50%{transform:translate(25%,165%) scale(1.15);background:#FF7A3D;box-shadow:0 0 110px 36px rgba(255,120,60,.6)}}
+/* 3. Formas que respiran: la foto y la mancha cambian de forma muy despacio, como piedras de río */
+.foto .img{animation:piedra 16s ease-in-out infinite}
+.foto .mancha{animation:piedra2 21s ease-in-out infinite}
+@keyframes piedra{0%,100%{border-radius:48% 52% 44% 56%/42% 46% 54% 58%}33%{border-radius:55% 45% 50% 50%/48% 40% 60% 52%}66%{border-radius:44% 56% 52% 48%/38% 52% 48% 62%}}
+@keyframes piedra2{0%,100%{border-radius:62% 38% 54% 46%/46% 58% 42% 54%;transform:rotate(-6deg)}50%{border-radius:50% 50% 40% 60%/56% 44% 56% 44%;transform:rotate(-2deg)}}
+/* 4. Brisa: los íconos se mecen, como hojas */
+.tile img,.panel img{transform-origin:50% 90%;animation:brisa 6s ease-in-out infinite}
+.tile:nth-child(2) img{animation-delay:-1.5s;animation-duration:7s}
+.tile:nth-child(3) img{animation-delay:-3s;animation-duration:5.5s}
+.tile:nth-child(4) img{animation-delay:-4.2s;animation-duration:6.5s}
+.tile:hover img{animation-duration:2.2s}
+@keyframes brisa{0%,100%{transform:rotate(-2.5deg)}50%{transform:rotate(2.5deg) translateY(-2px)}}
+@media (prefers-reduced-motion:reduce){.cielo,.azul::before,.azul::after,.foto .mancha2,.foto .img,.foto .mancha,.tile img,.panel img{animation:none}}
