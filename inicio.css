@@ -169,3 +169,11 @@ h2{font-size:clamp(2.3rem,6vw,4.4rem)}
 .evidencia{color:var(--crema)}.evidencia h2{color:var(--crema);max-width:18ch}.evidencia .big{font-family:var(--f-titulo);font-size:clamp(1.3rem,2.6vw,1.9rem);line-height:1.25;max-width:36rem;margin-top:1.6rem;text-wrap:balance;color:var(--crema)}.chip-ev{background:var(--marron);color:var(--crema);border-color:var(--marron)}
 
 .crema .hl{--hl:var(--puente)}.puente-bar{height:clamp(14px,2.4vw,26px);background:linear-gradient(90deg,var(--azul),var(--puente) 50%,var(--naranja))}.cinta span::after{background:var(--puente)}
+
+/* Sin rectángulo azul al tocar o hacer clic: se mantiene un contorno suave solo para quien navega con teclado */
+*{-webkit-tap-highlight-color:transparent}
+summary,.btn,a,button{-webkit-tap-highlight-color:transparent}
+summary{outline:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+summary:focus,summary:active{outline:none;background:transparent}
+summary:focus-visible{outline:2px solid rgba(20,35,63,.45);outline-offset:4px;border-radius:10px}
+:focus:not(:focus-visible){outline:none}
