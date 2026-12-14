@@ -53,7 +53,7 @@
       }
     });
     cols = Math.ceil(W / CELL) + 2; rows = Math.ceil(H / CELL) + 2; cnt = new Uint8Array(cols * rows);
-    secs.forEach(function (o) { draw(o); freeze(o); });
+    secs.forEach(function (o) { draw(o); o.c.style.display = "block"; o.live = true; freeze(o); });
   }
   // Lienzo visible solo mientras la arena se mueve
   function live(o) {
@@ -62,23 +62,29 @@
     o.el.style.backgroundImage = o.el.style.backgroundSize = o.el.style.backgroundRepeat = o.el.style.backgroundPosition = "";
   }
   // Cuando se queda quieta, la arena pasa a ser una imagen de fondo y el lienzo se esconde
+  // (si el navegador no deja usar la imagen, el lienzo simplemente queda visible)
   function freeze(o) {
     var gen = ++o.gen;
     o.c.toBlob(function (blob) {
       if (!blob || gen !== o.gen) return;
-      var url = URL.createObjectURL(blob), img = new Image();
-      img.src = url;
-      (img.decode ? img.decode() : Promise.resolve()).then(function () {
-        if (gen !== o.gen) { URL.revokeObjectURL(url); return; }
+      var url = URL.createObjectURL(blob);
+      usar(o, gen, url, function () { URL.revokeObjectURL(url); if (gen === o.gen) usar(o, gen, o.c.toDataURL(), null); });
+    });
+  }
+  function usar(o, gen, url, siFalla) {
+      var img = new Image();
+      img.onerror = function () { if (siFalla) siFalla(); };
+      img.onload = function () {
+        if (gen !== o.gen) { if (url.indexOf("blob:") === 0) URL.revokeObjectURL(url); return; }
         var b = o.bg, none = !b[0] || b[0] === "none";
         o.el.style.backgroundImage = 'url("' + url + '")' + (none ? "" : ", " + b[0]);
         o.el.style.backgroundSize = W + "px " + o.h + "px" + (none ? "" : ", " + b[1]);
         o.el.style.backgroundRepeat = "no-repeat" + (none ? "" : ", " + b[2]);
         o.el.style.backgroundPosition = "0 0" + (none ? "" : ", " + b[3]);
         o.c.style.display = "none"; o.live = false;
-        if (o.url) URL.revokeObjectURL(o.url); o.url = url;
-      }).catch(function () {});
-    });
+        if (o.url) URL.revokeObjectURL(o.url); o.url = url.indexOf("blob:") === 0 ? url : null;
+      };
+      img.src = url;
   }
   function visibles() {
     var sy = scrollY, out = [];
