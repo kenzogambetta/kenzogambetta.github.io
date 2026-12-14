@@ -64,7 +64,7 @@
     var sy = scrollY, r = range(sy, sy + H), moving = false;
     var R = small ? CFG.R * 0.8 : CFG.R, R2 = R * R, speed = Math.sqrt(pvx * pvx + pvy * pvy);
     var gx = px, gy = py === null ? null : py + sy;
-    var now = performance.now(), washing = CFG.wash && now - lastTouch > 3500 && now - lastTouch < 7000, ph = now / 500;
+    var now = performance.now(), washing = CFG.wash && dirty && now - lastTouch > 3500, viento = 0.5 + 0.5 * Math.sin(now / 2300), desplazados = 0;
     for (var i = r[0]; i < r[1]; i++) {
       if (gx !== null && speed > 0.5) {
         var dx = x[i] - gx, dy = y[i] - gy, d2 = dx * dx + dy * dy;
@@ -76,11 +76,14 @@
         }
       }
       if (washing && (x[i] !== hx[i] || y[i] !== hy[i])) {
-        // la ola: los granos vuelven despacio a su lugar, meciéndose de costado como el agua en la orilla
-        vx[i] += (hx[i] - x[i]) * 0.035 + Math.sin(ph + y[i] * 0.02) * 0.12;
-        vy[i] += (hy[i] - y[i]) * 0.035;
-        if (Math.abs(hx[i] - x[i]) < 0.3 && Math.abs(hy[i] - y[i]) < 0.3) { x[i] = hx[i]; y[i] = hy[i]; vx[i] = vy[i] = 0; }
-        else moving = true;
+        // el viento: de a poco, con ráfagas suaves, va llevando cada grano de vuelta; algunos tardan más que otros
+        desplazados++;
+        if (Math.random() < 0.35) {
+          var ex = hx[i] - x[i], ey = hy[i] - y[i], lejos = Math.min(1, Math.sqrt(ex * ex + ey * ey) / 20);
+          vx[i] += ex * 0.004 * k[i] * (0.6 + viento) + (Math.random() - 0.3) * 0.03 * viento * lejos;
+          vy[i] += ey * 0.004 * k[i] * (0.6 + viento) + (Math.random() - 0.5) * 0.02 * lejos;
+          if (ex * ex + ey * ey < 0.25) { x[i] = hx[i]; y[i] = hy[i]; vx[i] = vy[i] = 0; desplazados--; }
+        }
       }
       if (vx[i] !== 0 || vy[i] !== 0) {
         x[i] += vx[i]; y[i] += vy[i];
@@ -92,7 +95,8 @@
     }
     pvx *= 0.6; pvy *= 0.6;
     draw();
-    if (moving || speed > 0.5 || (CFG.wash && dirty && performance.now() - lastTouch < 7200)) requestAnimationFrame(step); else running = false;
+    if (washing && desplazados === 0) dirty = false;
+    if (moving || speed > 0.5 || (CFG.wash && dirty)) requestAnimationFrame(step); else running = false;
   }
   function kick() { if (reduce) { draw(); return; } if (!running) { running = true; requestAnimationFrame(step); } }
   function cap(v, m) { return v > m ? m : v < -m ? -m : v; }
