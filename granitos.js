@@ -10,10 +10,10 @@
   document.body.appendChild(c);
   var g = c.getContext("2d"), dpr = Math.min(devicePixelRatio || 1, 2);
   var CELL = 12, BAND = 200, YMAX = 120;
-  var CFG = Object.assign({ push: 0.6, R: 70, wind: true, gustEvery: 9000 }, window.ARENA || {});
+  var CFG = Object.assign({ push: 0.6, R: 70, wind: true, gustEvery: 14000 }, window.ARENA || {});
   var W, H, N, x, y, y0, vx, vy, k, tone, bands, cols, rows, cnt;
   var running = false, px = null, py = null, pvx = 0, pvy = 0, lastSY = scrollY;
-  var activeUntil = 0, gust = null, nextGust = 0;
+  var activeUntil = 0, gust = null, nextGust = 0, zona = null;
   var small = Math.min(innerWidth, innerHeight) < 700;
   var TONES = ["rgba(20,35,63,.30)", "rgba(20,35,63,.18)", "rgba(150,98,30,.32)"];
 
@@ -42,7 +42,7 @@
     var b0 = Math.max(0, ((top / BAND) | 0) - 1), b1 = Math.min(bands.length - 1, ((bottom / BAND) | 0) + 2);
     return [bands[b0], bands[b1]];
   }
-  var LIBRE = ".foto .img, .top .barra, .btn, .sello, .movil, .chip";
+  var LIBRE = ".foto .img, .top .barra, .btn, .sello, .movil, .chip, .tile, .panel, .ig a";
   function huecos() {
     var out = [], els = document.querySelectorAll(LIBRE);
     for (var n = 0; n < els.length; n++) {
@@ -51,9 +51,19 @@
     }
     return out;
   }
+  // La arena solo se ve sobre las secciones claras (fondo crema/blanco), no sobre el azul, el amarillo ni lo oscuro.
+  var CLARAS = "section.crema, section.crema2";
+  function claras() {
+    var out = [], els = document.querySelectorAll(CLARAS);
+    for (var n = 0; n < els.length; n++) { var b = els[n].getBoundingClientRect(); if (b.bottom > 0 && b.top < H) out.push(b); }
+    return out;
+  }
   function draw() {
-    var sy = scrollY, r = range(sy, sy + H), hq = huecos(), nh = hq.length;
+    var sy = scrollY, r = range(sy, sy + H), hq = huecos(), nh = hq.length, cl = claras();
     g.clearRect(0, 0, W, H);
+    g.save(); g.beginPath();
+    for (var z = 0; z < cl.length; z++) g.rect(0, cl[z].top, W, cl[z].height);
+    g.clip();
     for (var t = 0; t < 3; t++) {
       g.fillStyle = TONES[t];
       for (var i = r[0]; i < r[1]; i++) if (tone[i] === t) {
@@ -63,6 +73,7 @@
         if (!tapado) g.fillRect(xx, yy, 1, 1);
       }
     }
+    g.restore();
   }
   function cap(v, m) { return v > m ? m : v < -m ? -m : v; }
 
@@ -70,7 +81,8 @@
     var now = performance.now(), sy = scrollY, r = range(sy, sy + H), moving = false;
     var R = small ? CFG.R * 0.8 : CFG.R, R2 = R * R, speed = Math.sqrt(pvx * pvx + pvy * pvy);
     var gx = px, gy = py === null ? null : py + sy;
-    var relax = now < activeUntil || gust, i;
+    var calma = Math.max(0, Math.min(1, (activeUntil - now) / 2500)), relax = calma > 0 || gust, i;
+    if (calma === 0) zona = null;
     // mapa de densidad de lo que se ve, para que la arena sepa dónde hay montoncitos y dónde huecos
     if (relax) {
       cnt.fill(0);
@@ -81,7 +93,7 @@
     }
     var gd = 0, gf = 0, avg = 0;
     if (relax) { avg = (r[1] - r[0]) / (cols * rows) * 0.9; }
-    var hThr = Math.max(4, avg * 2.6);
+    var hThr = Math.max(5, avg * 3);
     if (gust) {
       var gt = (now - gust.t0) / gust.dur;
       if (gt >= 1) { gust = null; } else { gd = gust.dir; gf = Math.sin(Math.PI * gt); }
@@ -100,19 +112,22 @@
         var cx = (x[i] / CELL) | 0, cy = ((y[i] - sy) / CELL) | 0;
         if (cx > 0 && cx < cols - 1 && cy > 0 && cy < rows - 1) {
           var idx = cy * cols + cx, here = cnt[idx];
-          // 2. gravedad de la arena: los granos se alejan de donde hay mucho y van hacia donde hay poco
-          var ddx = cnt[idx + 1] - cnt[idx - 1], ddy = cnt[idx + cols] - cnt[idx - cols];
-          vx[i] -= ddx * 0.12 * k[i] + (Math.random() - 0.5) * 0.05 * (here > hThr * 0.6 ? 1 : 0);
-          vy[i] -= ddy * 0.07 * k[i];
-          // 3. un montoncito alto se derrumba hacia un costado (el del viento, o uno al azar si no hay)
-          if (here >= hThr) vx[i] += (gd || ((i * 0.6180339) % 1 < 0.5 ? -1 : 1)) * 0.2 * k[i] * Math.min(4, here - hThr + 1);
+          // 2. gravedad de la arena: solo los granos que están amontonados se corren hacia donde hay menos
+          var ddx = cnt[idx + 1] - cnt[idx - 1], ddy = cnt[idx + cols] - cnt[idx - cols], exceso = here - avg;
+          var enZona = zona && x[i] > zona[0] && x[i] < zona[1] && y[i] > zona[2] && y[i] < zona[3];
+          if (enZona && exceso > 1.2) {
+            var fz = calma * 0.09 * k[i];
+            vx[i] -= ddx * fz; vy[i] -= ddy * fz * 0.6;
+          }
+          // 3. un montoncito alto se derrumba hacia un costado (el del viento, o uno fijo por grano si no hay)
+          if (here >= hThr && (enZona || gust)) vx[i] += (gd || ((i * 0.6180339) % 1 < 0.5 ? -1 : 1)) * 0.18 * k[i] * Math.min(3, here - hThr + 1) * (enZona ? calma : 0.5 * gf);
         }
         // 4. la ráfaga: mueve algunos granos hacia un lado, cada uno distinto
-        if (gd && Math.random() < 0.035 * gf) { vx[i] += gd * (0.5 + Math.random() * 1.4) * k[i]; vy[i] += (Math.random() - 0.5) * 0.4; }
+        if (gd && (i * 0.7548777) % 1 < 0.08 && Math.random() < 0.006 * gf) { vx[i] += gd * (0.5 + Math.random() * 1.3) * k[i]; } // solo algunos granos, y cada uno se corre una vez
       }
       if (vx[i] !== 0 || vy[i] !== 0) {
         x[i] += vx[i]; y[i] += vy[i];
-        var f = 0.8 + 0.08 * (k[i] / 1.5); vx[i] *= f; vy[i] *= f;
+        var f = 0.72 + 0.08 * (k[i] / 1.5); vx[i] *= f; vy[i] *= f;
         if (y[i] > y0[i] + YMAX) { y[i] = y0[i] + YMAX; vy[i] = 0; } else if (y[i] < y0[i] - YMAX) { y[i] = y0[i] - YMAX; vy[i] = 0; }
         if (x[i] < 0) x[i] += W; else if (x[i] >= W) x[i] -= W; // lo que sale por un borde entra por el otro: la arena se renueva
         if (Math.abs(vx[i]) < 0.02 && Math.abs(vy[i]) < 0.02) { vx[i] = vy[i] = 0; } else moving = true;
@@ -132,7 +147,10 @@
   }
   addEventListener("pointermove", function (e) {
     if (px !== null) { pvx = cap(e.clientX - px, 30); pvy = cap(e.clientY - py, 30); }
-    px = e.clientX; py = e.clientY; activeUntil = performance.now() + 5500; kick();
+    px = e.clientX; py = e.clientY; activeUntil = performance.now() + 5500;
+    var zx = e.clientX, zy = e.clientY + scrollY, m = 160;
+    if (!zona) zona = [zx - m, zx + m, zy - m, zy + m]; else { zona[0] = Math.min(zona[0], zx - m); zona[1] = Math.max(zona[1], zx + m); zona[2] = Math.min(zona[2], zy - m); zona[3] = Math.max(zona[3], zy + m); }
+    kick();
   }, { passive: true });
   function away() { px = py = null; pvx = pvy = 0; }
   addEventListener("pointercancel", away, { passive: true });
