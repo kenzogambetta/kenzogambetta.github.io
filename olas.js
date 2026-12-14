@@ -5,6 +5,7 @@
   st.textContent = ".ola{position:absolute;left:0;right:0;top:-1px;height:clamp(30px,4.6vw,62px);overflow:hidden;pointer-events:none;z-index:1}" +
     ".ola svg{position:absolute;top:0;left:0;width:200%;height:100%;animation:ola var(--t,22s) linear infinite}" +
     ".ola svg+svg{opacity:.45;animation-duration:calc(var(--t,22s)*1.6);animation-direction:reverse}" +
+    ".ola-abajo{top:auto;bottom:-1px;transform:scaleY(-1);z-index:3}" +
     "@keyframes ola{to{transform:translateX(-50%)}}" +
     "@media (prefers-reduced-motion:reduce){.ola svg{animation:none}}";
   document.head.appendChild(st);
@@ -23,5 +24,13 @@
     d.innerHTML = svg(col, false) + svg(col, false);
     if (getComputedStyle(s).position === "static") s.style.position = "relative";
     s.insertBefore(d, s.firstChild);
+  });
+  // Entre la portada y la franja de frases: la franja sube como agua sobre el final de la portada.
+  document.querySelectorAll(".cinta").forEach(function (cin) {
+    var p = cin.previousElementSibling; if (!p || !bg(cin)) return;
+    var d = document.createElement("div"); d.className = "ola ola-abajo"; d.style.setProperty("--t", "24s");
+    d.innerHTML = svg(bg(cin), false) + svg(bg(cin), false);
+    if (getComputedStyle(p).position === "static") p.style.position = "relative";
+    p.appendChild(d);
   });
 })();

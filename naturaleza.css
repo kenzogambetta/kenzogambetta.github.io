@@ -40,3 +40,4 @@
 .tile:hover img{animation-duration:2.2s}
 @keyframes brisa{0%,100%{transform:rotate(-2.5deg)}50%{transform:rotate(2.5deg) translateY(-2px)}}
 @media (prefers-reduced-motion:reduce){.cielo,.azul::before,.azul::after,.foto .mancha2,.foto .img,.foto .mancha,.tile img,.panel img{animation:none}}
+.cinta{border-block:0}
