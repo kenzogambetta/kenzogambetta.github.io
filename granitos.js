@@ -3,53 +3,69 @@
   // - El dedo o el cursor barren: empujan los granos y los apilan.
   // - Los montoncitos se derrumban hacia un costado y los huecos se rellenan con arena de alrededor.
   // - De vez en cuando pasa una ráfaga de viento que renueva la arena: corre granos hacia un lado, y los que salen por un borde entran por el otro.
-  // Rendimiento (pensado para el celular): la arena quieta es una imagen de fondo de cada sección clara, así que el scroll
-  // no cuesta nada. Solo mientras hay granos moviéndose se muestra un lienzo encima, y solo en la sección que se ve.
-  // La arena queda detrás del contenido, así que nunca tapa fotos, botones ni tarjetas.
+  // Rendimiento (pensado para el celular): la arena quieta es una imagen común dentro de cada sección clara, así que el
+  // scroll no cuesta nada. Solo mientras hay granos moviéndose se muestra un lienzo en su lugar, y solo en la sección que se ve.
+  // La arena queda detrás del texto, así que nunca tapa fotos, botones ni tarjetas.
+  // Orilla: donde una sección clara toca el agua (una sección azul), la arena no termina en línea recta: se va raleando
+  // con un borde ondulado y entra un poco en el agua. Barriendo, se puede llevar arena hacia el agua.
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var CLARAS = "section.crema, section.crema2";
-  var CELL = 12, YMAX = 120;
+  var CELL = 12, YMAX = 120, ORILLA = 56;
   var CFG = Object.assign({ push: 0.6, R: 70, wind: true, gustEvery: 14000 }, window.ARENA || {});
   var small = Math.min(innerWidth, innerHeight) < 700;
   var TONES = ["rgba(20,35,63,.30)", "rgba(20,35,63,.18)", "rgba(150,98,30,.32)"];
   var st = document.createElement("style");
-  st.textContent = "canvas.arena{position:absolute;left:0;top:0;pointer-events:none;z-index:0;display:none}" +
-    "section.crema>.wrap,section.crema2>.wrap{position:relative;z-index:1}";
+  st.textContent = ".arena{position:absolute;left:0;pointer-events:none;z-index:2;display:none;max-width:none}" +
+    "section.crema>.wrap,section.crema2>.wrap{position:relative;z-index:3}";
   document.head.appendChild(st);
 
   var secs = [], W, H, N, x, y, y0, vx, vy, k, tone, cols, rows, cnt;
   var running = false, px = null, py = null, pvx = 0, pvy = 0;
   var activeUntil = 0, gust = null, zona = null;
 
+  function agua(el) { return !!(el && el.classList && el.classList.contains("azul")); }
+  function smooth(e0, e1, v) { var t = Math.max(0, Math.min(1, (v - e0) / (e1 - e0))); return t * t * (3 - 2 * t); }
   function build() {
     W = document.documentElement.clientWidth; H = innerHeight;
-    var els = document.querySelectorAll(CLARAS), total = 0, i, s;
-    secs.forEach(function (o) { o.c.remove(); o.el.style.backgroundImage = o.el.style.backgroundSize = o.el.style.backgroundRepeat = o.el.style.backgroundPosition = ""; if (o.url) URL.revokeObjectURL(o.url); });
+    var els = document.querySelectorAll(CLARAS), total = 0, s;
+    secs.forEach(function (o) { o.c.remove(); o.im.remove(); if (o.url) URL.revokeObjectURL(o.url); });
     secs = [];
     for (s = 0; s < els.length; s++) {
-      var el = els[s], b = el.getBoundingClientRect(), top = b.top + scrollY, h = Math.round(b.height);
+      var el = els[s], b = el.getBoundingClientRect(), h = Math.round(b.height);
+      var mt = agua(el.previousElementSibling) ? ORILLA : 0, mb = agua(el.nextElementSibling) ? ORILLA : 0;
       if (getComputedStyle(el).position === "static") el.style.position = "relative";
-      var c = document.createElement("canvas"); c.className = "arena"; c.setAttribute("aria-hidden", "true");
-      c.width = W; c.height = h; c.style.width = W + "px"; c.style.height = h + "px";
-      el.insertBefore(c, el.firstChild);
-      var n = Math.round(W * h * (small ? 0.009 : 0.0075));
-      var cs = getComputedStyle(el);
-      secs.push({ el: el, c: c, g: c.getContext("2d"), top: top, h: h, a: total, b: total + n, dirty: true, live: false, gen: 0, url: null,
-        bg: [cs.backgroundImage, cs.backgroundSize, cs.backgroundRepeat, cs.backgroundPosition] });
+      var c = document.createElement("canvas"), im = new Image();
+      c.className = im.className = "arena"; c.setAttribute("aria-hidden", "true"); im.alt = ""; im.setAttribute("aria-hidden", "true");
+      c.width = W; c.height = h + mt + mb;
+      c.style.width = im.style.width = W + "px"; c.style.height = im.style.height = (h + mt + mb) + "px";
+      c.style.top = im.style.top = (-mt) + "px";
+      el.insertBefore(im, el.firstChild); el.insertBefore(c, el.firstChild);
+      var n = Math.round(W * (h + mt + mb) * (small ? 0.009 : 0.0075));
+      secs.push({ el: el, c: c, im: im, g: c.getContext("2d"), top: b.top + scrollY - mt, h: h + mt + mb, mt: mt, mb: mb, sh: h,
+        a: total, b: total + n, dirty: true, live: false, gen: 0, url: null });
       total += n;
     }
     N = total;
     x = new Float32Array(N); y = new Float32Array(N); y0 = new Float32Array(N); vx = new Float32Array(N); vy = new Float32Array(N);
     k = new Float32Array(N); tone = new Uint8Array(N);
     secs.forEach(function (o) {
+      // borde ondulado de la orilla (distinto en cada sección)
+      var f1 = Math.random() * 6.3, f2 = Math.random() * 6.3;
+      function borde(xx) { return 16 * Math.sin(xx / 95 + f1) + 9 * Math.sin(xx / 33 + f2); }
+      var n = o.b - o.a, ys = new Float32Array(n), xs = new Float32Array(n), j = 0, guard = 0;
+      while (j < n && guard++ < n * 6) {
+        var yy = Math.random() * o.h, xx = Math.random() * W, p = 1;
+        if (o.mt) p *= smooth(-o.mt * 0.9, 34, yy - o.mt - borde(xx));            // arriba: se ralea hacia el agua
+        if (o.mb) p *= smooth(-o.mb * 0.9, 34, (o.mt + o.sh) - yy + borde(xx + 400)); // abajo: igual
+        if (Math.random() < p) { ys[j] = yy; xs[j] = xx; j++; }
+      }
       // ordenados por altura dentro de la sección
-      var n = o.b - o.a, tmp = new Float32Array(n);
-      for (var j = 0; j < n; j++) tmp[j] = Math.random() * o.h;
-      tmp.sort();
-      for (j = 0; j < n; j++) {
-        var q = o.a + j; y[q] = y0[q] = o.top + tmp[j]; x[q] = Math.random() * W;
-        k[q] = 0.4 + Math.random() * 1.1; // cada grano pesa distinto
-        var r = Math.random(); tone[q] = r < 0.55 ? 0 : r < 0.8 ? 1 : 2;
+      var idx = Array.from({ length: j }, function (_, q) { return q; }).sort(function (A, B) { return ys[A] - ys[B]; });
+      o.b = o.a + j;
+      for (var q = 0; q < j; q++) {
+        var g2 = o.a + q; y[g2] = y0[g2] = o.top + ys[idx[q]]; x[g2] = xs[idx[q]];
+        k[g2] = 0.4 + Math.random() * 1.1; // cada grano pesa distinto
+        var r = Math.random(); tone[g2] = r < 0.55 ? 0 : r < 0.8 ? 1 : 2;
       }
     });
     cols = Math.ceil(W / CELL) + 2; rows = Math.ceil(H / CELL) + 2; cnt = new Uint8Array(cols * rows);
@@ -58,10 +74,9 @@
   // Lienzo visible solo mientras la arena se mueve
   function live(o) {
     if (o.live) return; o.live = true; o.gen++;
-    o.c.style.display = "block";
-    o.el.style.backgroundImage = o.el.style.backgroundSize = o.el.style.backgroundRepeat = o.el.style.backgroundPosition = "";
+    o.c.style.display = "block"; o.im.style.display = "none";
   }
-  // Cuando se queda quieta, la arena pasa a ser una imagen de fondo y el lienzo se esconde
+  // Cuando se queda quieta, la arena pasa a ser una imagen común y el lienzo se esconde
   // (si el navegador no deja usar la imagen, el lienzo simplemente queda visible)
   function freeze(o) {
     var gen = ++o.gen;
@@ -72,19 +87,17 @@
     });
   }
   function usar(o, gen, url, siFalla) {
-      var img = new Image();
-      img.onerror = function () { if (siFalla) siFalla(); };
-      img.onload = function () {
-        if (gen !== o.gen) { if (url.indexOf("blob:") === 0) URL.revokeObjectURL(url); return; }
-        var b = o.bg, none = !b[0] || b[0] === "none";
-        o.el.style.backgroundImage = 'url("' + url + '")' + (none ? "" : ", " + b[0]);
-        o.el.style.backgroundSize = W + "px " + o.h + "px" + (none ? "" : ", " + b[1]);
-        o.el.style.backgroundRepeat = "no-repeat" + (none ? "" : ", " + b[2]);
-        o.el.style.backgroundPosition = "0 0" + (none ? "" : ", " + b[3]);
-        o.c.style.display = "none"; o.live = false;
-        if (o.url) URL.revokeObjectURL(o.url); o.url = url.indexOf("blob:") === 0 ? url : null;
-      };
-      img.src = url;
+    var img = new Image();
+    img.onerror = function () { if (siFalla) siFalla(); };
+    img.onload = function () {
+      if (gen !== o.gen || !o.im.parentNode) { if (url.indexOf("blob:") === 0) URL.revokeObjectURL(url); return; }
+      img.className = "arena"; img.alt = ""; img.setAttribute("aria-hidden", "true");
+      img.style.cssText = o.im.style.cssText; img.style.display = "block";
+      o.el.replaceChild(img, o.im); o.im = img;
+      o.c.style.display = "none"; o.live = false;
+      if (o.url) URL.revokeObjectURL(o.url); o.url = url.indexOf("blob:") === 0 ? url : null;
+    };
+    img.src = url;
   }
   function visibles() {
     var sy = scrollY, out = [];
@@ -177,6 +190,8 @@
           var f = 0.72 + 0.08 * (k[i] / 1.5); vx[i] *= f; vy[i] *= f;
           var ymax = Math.min(y0[i] + YMAX, hi - 1), ymin = Math.max(y0[i] - YMAX, lo);
           if (y[i] > ymax) { y[i] = ymax; vy[i] = 0; } else if (y[i] < ymin) { y[i] = ymin; vy[i] = 0; }
+          // la arena que entra al agua se va disolviendo: cada grano aguanta un poco distinto antes de que se lo lleve el agua
+          if (tone[i] < 3 && ((o.mb && y[i] > hi - o.mb + k[i] * o.mb * 0.55) || (o.mt && y[i] < lo + o.mt - k[i] * o.mt * 0.55))) tone[i] = 3;
           if (x[i] < 0) x[i] += W; else if (x[i] >= W) x[i] -= W; // lo que sale por un borde entra por el otro: la arena se renueva
           if (Math.abs(vx[i]) < 0.02 && Math.abs(vy[i]) < 0.02) { vx[i] = vy[i] = 0; } else moving = true;
         }
