@@ -154,7 +154,7 @@ h2{font-size:clamp(2.3rem,6vw,4.4rem)}
   .foto{max-width:22rem;order:-1;margin-top:.5rem}
   .hero{padding-top:104px}
   .tile{grid-column:span 12!important;min-height:12rem}
-  .posts{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:72%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;margin-inline:calc(-1*var(--x));padding-inline:var(--x)}
+  .posts{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:72%;overflow-x:auto;scroll-snap-type:x mandatory;padding-block:14px 44px;margin-block:calc(clamp(28px,4vw,48px) - 14px) -32px;margin-inline:calc(-1*var(--x));padding-inline:var(--x)}
   .post{scroll-snap-align:start}
   .pasos{grid-template-columns:1fr}.pasos::before{display:none}
   .datos3{grid-template-columns:1fr}

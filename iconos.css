@@ -1,5 +1,5 @@
 /* Íconos que reaccionan al tocarlos: se dibujan con trazo a mano y cada uno hace algo que tiene que ver con su texto.
-   Solo se animan transform, opacity y el trazo (liviano para el celular). */
+   Solo se animan transform y opacity (liviano para el celular). */
 .ico{all:unset;box-sizing:border-box;display:inline-block;width:88px;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent;border-radius:14px;
   transform-origin:50% 90%;animation:brisa 6s ease-in-out infinite}
 .ico svg{display:block;width:100%;height:auto;overflow:visible}
@@ -13,29 +13,28 @@
 /* invitación: un pulgarcito de movimiento cuando pasás el cursor */
 @media (hover:hover){.ico:hover svg{transform:scale(1.06)}.ico svg{transition:transform .3s}}
 
-/* 1. Puerta: se abre y entra luz */
-.ico-puerta .hoja{transform-origin:0% 50%;transition:transform .9s cubic-bezier(.3,.7,.2,1)}
-.ico-puerta .luz{opacity:0;transform:translateX(-12%);transition:opacity .6s .25s,transform .8s .25s}
-.ico-puerta.on .hoja{transform:perspective(500px) rotateY(-58deg)}
-.ico-puerta.on .luz{opacity:1;transform:none}
+/* Son los íconos originales de Mica: no se dibuja nada nuevo, solo se mueven partes de su propio trazo. */
 
-/* 2. Cabeza: los pensamientos enredados se ordenan */
-.ico-mente .lio{transform-origin:50% 50%;transition:opacity .5s,transform .7s}
-.ico-mente .orden{transform-origin:0% 50%;transform:scaleX(0);opacity:0;transition:transform .7s,opacity .3s}
-.ico-mente.on .lio{opacity:0;transform:scale(.4) rotate(40deg)}
-.ico-mente.on .orden{transform:none;opacity:1;transition-delay:.35s}
+/* 1. Puerta: la hoja se abre hacia adentro de la pantalla y la luz se enciende */
+.ico-puerta .hoja{transition:transform 1s cubic-bezier(.3,.7,.2,1)}
+.ico-puerta .luz path{transform-origin:0% 50%;transition:transform .5s,opacity .5s}
+.ico-puerta.on .hoja{transform:perspective(700px) rotateY(52deg)}
+.ico-puerta.on .luz path{transform:scaleX(1.35)}
+.ico-puerta.on .luz .r2{transition-delay:.08s}.ico-puerta.on .luz .r3{transition-delay:.16s}
 
-/* 3. Libro: se da vuelta la página y aparece una chispa (ahora sabés qué hacer) */
-.ico-libro .pagina{transform-origin:0% 50%;transition:transform .9s cubic-bezier(.4,.1,.2,1)}
-.ico-libro .chispa{opacity:0;transform:scale(.4);transform-origin:50% 50%;transition:opacity .4s,transform .4s}
-.ico-libro.on .pagina{transform:perspective(900px) rotateY(-180deg)}
-.ico-libro.on .chispa{opacity:1;transform:none;transition-delay:.7s}
+/* 2. Cabeza: el enredo se va y queda la cabeza tranquila */
+.ico-mente .lio{transform-origin:50% 50%;transition:opacity .9s ease,transform 1.1s ease}
+.ico-mente.on .lio{opacity:0;transform:scale(.85)}
 
-/* 4. Camino: sale el sol en el horizonte */
-.ico-camino .sol{transform:translateY(110%);transition:transform 1.6s cubic-bezier(.3,.7,.2,1)}
-.ico-camino .rayas{transition:transform 1.6s ease-in-out}
-.ico-camino.on .sol{transform:none}
-.ico-camino.on .rayas{transform:translateY(4%)}
+/* 3. Libro: las líneas se vuelven a escribir, una por una */
+.ico-libro .l1,.ico-libro .l2,.ico-libro .l3,.ico-libro .l4{transform-origin:0% 50%}
+.ico-libro.escribe .l1,.ico-libro.escribe .l2,.ico-libro.escribe .l3,.ico-libro.escribe .l4{animation:escribir .55s ease-out both}
+.ico-libro.escribe .l2{animation-delay:.45s}.ico-libro.escribe .l3{animation-delay:.9s}.ico-libro.escribe .l4{animation-delay:1.35s}
+@keyframes escribir{0%{transform:scaleX(0);opacity:0}15%{opacity:1}100%{transform:none;opacity:1}}
+
+/* 4. Camino: el sol se esconde en el horizonte y vuelve a salir */
+.ico-camino.sale .sol{animation:sale-sol 2.6s cubic-bezier(.4,0,.3,1) both}
+@keyframes sale-sol{0%{transform:none}30%{transform:translateY(110%)}45%{transform:translateY(110%)}100%{transform:none}}
 
 /* 5. Hoja en el arroyo: se la lleva el viento y llega otra */
 .ico-hoja .hoja-b{opacity:0}
@@ -44,11 +43,10 @@
 @keyframes hoja-va{to{transform:translate(120%,-80%) rotate(70deg);opacity:0}}
 @keyframes hoja-llega{0%{transform:translate(-110%,-50%) rotate(-40deg);opacity:0}30%{opacity:1}100%{transform:none;opacity:1}}
 
-/* 6. Dos personas: se acercan */
-.ico-personas .p1,.ico-personas .p2{transition:transform .8s cubic-bezier(.3,.7,.2,1)}
-.ico-personas .corazon{opacity:0;transform:scale(.3) translateY(20%);transform-origin:50% 100%;transition:opacity .4s,transform .5s}
-.ico-personas.on .p1{transform:translateX(9%) rotate(4deg)}
-.ico-personas.on .p2{transform:translateX(-9%) rotate(-4deg)}
-.ico-personas.on .corazon{opacity:1;transform:none;transition-delay:.45s}
+/* 6. Dos personas: se inclinan una hacia la otra */
+.ico-personas .p1{transform-origin:30% 100%}.ico-personas .p2{transform-origin:70% 100%}
+.ico-personas .p1,.ico-personas .p2{transition:transform .9s cubic-bezier(.3,.7,.2,1)}
+.ico-personas.on .p1{transform:rotate(2.5deg)}
+.ico-personas.on .p2{transform:rotate(-2.5deg)}
 
 @media (prefers-reduced-motion:reduce){.ico{animation:none}.ico *{transition-duration:.01s!important;animation-duration:.01s!important}}

@@ -32,7 +32,7 @@
     secs = [];
     for (s = 0; s < els.length; s++) {
       var el = els[s], b = el.getBoundingClientRect(), h = Math.round(b.height);
-      var mt = agua(el.previousElementSibling) ? ORILLA : 0, mb = agua(el.nextElementSibling) ? ORILLA : 0;
+      var mt = el.previousElementSibling ? ORILLA : 0, mb = el.nextElementSibling ? ORILLA : 0; // todos los bordes se difuminan, no solo los del agua
       if (getComputedStyle(el).position === "static") el.style.position = "relative";
       var c = document.createElement("canvas"), im = new Image();
       c.className = im.className = "arena"; c.setAttribute("aria-hidden", "true"); im.alt = ""; im.setAttribute("aria-hidden", "true");
