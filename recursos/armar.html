@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Armar materiales · Herramientas para acompañantes · Kenzo Gambetta</title>
+<meta name="description" content="Armá una Tarea del día, un Escrito, una Adecuación curricular o el Cierre de la semana, adaptados al estudiante que acompañás.">
+<meta name="theme-color" content="#FCF8EC">
+<link rel="icon" href="../img/logotipo-descriptor-marron.svg">
+<link rel="stylesheet" href="../estilo.css">
+<link rel="stylesheet" href="recursos.css">
+<style>@page { size: A4; margin: 0; }</style>
+<script src="../grano.js"></script>
+</head>
+<body class="azul">
+<header class="envoltura cabecera">
+  <a class="logo" href="index.html"><img src="../img/web/logotipo-descriptor-marron.svg" alt="Kenzo Gambetta, Psicólogo en Terapias Contextuales" width="190" height="83"></a>
+  <nav class="nav" aria-label="Secciones">
+    <a href="index.html">Herramientas</a>
+    <a href="../index.html">Terapia</a>
+  </nav>
+</header>
+
+<main class="envoltura app" id="app">
+  <div class="app-col">
+    <div id="perfilActivo"></div>
+
+    <details class="paso" id="pasoPerfil">
+      <summary><span class="n">1</span>Cómo aprende</summary>
+      <p class="ayuda">Esto ajusta la letra, el color y lo que le pide a tu Claude. Queda guardado en este navegador.</p>
+      <div class="fila">
+        <label class="campo">Nombre en la hoja <span class="sub">(opcional)</span><input type="text" id="pNombre" autocomplete="off"></label>
+        <label class="campo">Curso<input type="text" id="pCurso" placeholder="Ej.: 1º de liceo" autocomplete="off"></label>
+      </div>
+      <div class="campo"><b style="font-weight:500;font-size:var(--t-chico)">Qué le cuesta</b><div class="chips" id="pCuesta"></div></div>
+      <div class="campo"><b style="font-weight:500;font-size:var(--t-chico)">Qué le funciona</b><div class="chips" id="pFunciona"></div></div>
+      <label class="campo">Qué le interesa <span class="sub">(sirve para los ejemplos)</span><input type="text" id="pIntereses" placeholder="Ej.: fútbol, videojuegos, cocinar" autocomplete="off"></label>
+      <div class="fila">
+        <label class="campo">Letra de la hoja<select id="pLetra"><option value="georgia">Georgia (clásica)</option><option value="atk">Atkinson Hyperlegible (más legible)</option></select></label>
+        <label class="campo">Color de la hoja<select id="pColor"><option value="azul">Azul</option><option value="naranja">Naranja</option></select></label>
+      </div>
+      <div class="chips"><label><input type="checkbox" id="pClave"> Clave chiquita al pie en la Tarea del día</label></div>
+    </details>
+
+    <section class="paso">
+      <h2><span class="n">2</span>Qué querés armar</h2>
+      <div class="tipos" id="tipos">
+        <label><input type="radio" name="tipo" value="deber"><b>Tarea del día</b><small>Una página, práctica diaria</small></label>
+        <label><input type="radio" name="tipo" value="escrito"><b>Escrito</b><small>Repaso a fondo, varias páginas</small></label>
+        <label><input type="radio" name="tipo" value="acs"><b>Adecuación curricular</b><small>Formato ACS para el liceo</small></label>
+        <label><input type="radio" name="tipo" value="cierre"><b>Cierre de la semana</b><small>Hoja lista para imprimir</small></label>
+      </div>
+    </section>
+
+    <section class="paso" id="pasoClaude">
+      <h2><span class="n">3</span>Pedíselo a tu Claude <span class="etiqueta" style="margin-left:auto">opcional</span></h2>
+      <p class="ayuda">Contá qué están dando o pegá el material del profe. Copiá el pedido, pegalo en tu chat de Claude y después pegá acá lo que te conteste.</p>
+      <div class="fila">
+        <label class="campo">Materia<input type="text" id="cMateria" placeholder="Ej.: Historia" autocomplete="off"></label>
+        <label class="campo">¿Es un tema nuevo?<select id="cFam"><option value="visto">Ya lo vieron en clase</option><option value="nuevo">Es nuevo para él o ella</option><option value="escrito">Es repaso para un escrito</option></select></label>
+      </div>
+      <label class="campo">Qué están dando<textarea id="cTexto" rows="4" placeholder="Ej.: La Revolución Francesa: causas y la toma de la Bastilla. También podés pegar acá el texto del profe."></textarea></label>
+      <div class="acciones-app">
+        <button class="boton boton--azul" id="bCopiar" type="button">Copiar el pedido</button>
+        <a class="boton boton--borde" href="https://claude.ai/new" target="_blank" rel="noopener">Abrir Claude</a>
+      </div>
+      <label class="campo">Respuesta de Claude<textarea id="cResp" rows="3" placeholder="Pegá acá todo lo que te contestó"></textarea></label>
+      <div class="acciones-app"><button class="boton boton--marron" id="bPegar" type="button">Completar la hoja</button></div>
+      <div class="msg" id="msgClaude"></div>
+    </section>
+
+    <section class="paso" id="pasoContenido">
+      <h2><span class="n">4</span>Revisá el contenido</h2>
+      <p class="ayuda">Podés escribirlo vos, o corregir lo que trajo Claude. La hoja de la derecha se actualiza sola.</p>
+      <div id="editor"></div>
+    </section>
+  </div>
+
+  <div class="vista-col">
+    <div class="vista-cab">
+      <p class="etiqueta" id="vistaInfo">Vista previa</p>
+      <div class="acciones-app">
+        <button class="boton boton--azul" id="bPdf" type="button">Descargar PDF</button>
+        <button class="boton boton--borde" id="bLink" type="button">Copiar link de práctica</button>
+      </div>
+    </div>
+    <div class="msg" id="msgVista"></div>
+    <div class="vista" id="vista"></div>
+    <div class="clave-app" id="claveApp" hidden></div>
+  </div>
+</main>
+<div id="zona-impresion"></div>
+<div id="medidor" style="position:absolute;left:-9999px;top:0;visibility:hidden"></div>
+<footer class="envoltura pie"><span>Kenzo Gambetta · Psicólogo (UdelaR)</span><span><a href="index.html">Herramientas para acompañantes</a></span></footer>
+<script src="comun.js"></script>
+<script src="armar.js"></script>
+</body>
+</html>

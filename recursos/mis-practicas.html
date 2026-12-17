@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mis prácticas · Kenzo Gambetta</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#FCF8EC">
+<link rel="icon" href="../img/logotipo-descriptor-marron.svg">
+<link rel="stylesheet" href="../estilo.css">
+<link rel="stylesheet" href="recursos.css">
+<style>
+  .materias { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem; margin-top: 1.4rem; }
+  .materias button { font-family: var(--f-titulo); font-size: clamp(1.35rem, 4.6vw, 1.8rem); text-align: left; background: var(--azul); color: var(--marron); border: 0; border-radius: 20px; padding: 1.4rem 1.1rem; min-height: 6.5rem; cursor: pointer; display: flex; align-items: flex-end; }
+  .materias button:nth-child(4n+2), .materias button:nth-child(4n+3) { background: var(--crema-2); }
+  .materias button:hover { filter: brightness(1.04); }
+  .mandadas { list-style: none; padding: 0; display: grid; gap: .5rem; margin-top: .8rem; }
+  .mandadas a { display: flex; justify-content: space-between; gap: .6rem; background: #fff; border: 1.5px solid var(--linea); border-radius: 14px; padding: .8rem 1rem; text-decoration: none; }
+  .mandadas small { color: var(--marron-suave); white-space: nowrap; }
+  #capa { position: fixed; inset: 0; background: var(--crema); z-index: 50; display: none; flex-direction: column; }
+  #capa.abierta { display: flex; }
+  #capa .barra-app { display: flex; justify-content: space-between; align-items: center; padding: .55rem max(.9rem, env(safe-area-inset-left)); border-bottom: 1px solid var(--linea); font-weight: 500; }
+  #capa .barra-app button { font: 500 1rem var(--f-texto); background: var(--marron); color: var(--crema); border: 0; border-radius: 99px; padding: .55rem 1.1rem; cursor: pointer; }
+  #capa iframe { flex: 1; width: 100%; border: 0; background: #fff; }
+  .alumno { font-family: "Atkinson", Verdana, sans-serif; }
+</style>
+<script src="../grano.js"></script>
+</head>
+<body class="azul">
+<header class="envoltura cabecera">
+  <a class="logo" href="index.html"><img src="../img/web/logotipo-descriptor-marron.svg" alt="Kenzo Gambetta, Psicólogo en Terapias Contextuales" width="160" height="70"></a>
+  <button class="quitar" id="bSalir" type="button" hidden>Salir</button>
+</header>
+<main class="envoltura" style="max-width:40rem;padding-bottom:calc(var(--x)*1.4)">
+  <div id="entrar">
+    <p class="etiqueta">Mis prácticas</p>
+    <h1 style="font-size:clamp(2.2rem,8vw,3.4rem);line-height:.95;margin-top:.6rem">Entrá con tu clave</h1>
+    <form id="form" style="display:grid;gap:.9rem;margin-top:1.4rem">
+      <label class="campo">Tu clave<input type="password" id="clave" autocomplete="current-password" required></label>
+      <div><button class="boton boton--azul" type="submit" id="bEntrar">Entrar</button></div>
+      <div class="msg" id="msg"></div>
+    </form>
+  </div>
+  <div id="panel" class="alumno" hidden>
+    <p class="etiqueta" style="font-family:var(--f-texto)">Mis prácticas</p>
+    <h1 style="font-size:clamp(2.4rem,9vw,3.6rem);line-height:.95;margin-top:.6rem" id="hola">Hola</h1>
+    <p style="font-size:1.15rem;margin-top:.8rem">Elegí la materia que querés practicar.</p>
+    <div class="materias" id="materias"></div>
+    <section id="secMandadas" hidden style="margin-top:2rem">
+      <h2 style="font-size:1.6rem">Las que te mandaron</h2>
+      <ul class="mandadas" id="mandadas"></ul>
+    </section>
+  </div>
+</main>
+<div id="capa"><div class="barra-app"><span id="capaTitulo"></span><button type="button" id="bVolver">← Volver</button></div><iframe id="marco" title="Práctica"></iframe></div>
+<footer class="envoltura pie"><span>Kenzo Gambetta · Psicólogo (UdelaR)</span></footer>
+<script src="comun.js"></script>
+<script src="alumnos.js"></script>
+<script>
+const deB64 = t => Uint8Array.from(atob(t), ch => ch.charCodeAt(0));
+let PAQ = null;
+async function abrir(clave) {
+  for (const a of ALUMNOS_CIFRADOS) {
+    const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(clave), 'PBKDF2', false, ['deriveKey']);
+    const k = await crypto.subtle.deriveKey({ name: 'PBKDF2', salt: deB64(a.s), iterations: 310000, hash: 'SHA-256' }, base, { name: 'AES-GCM', length: 256 }, false, ['decrypt']);
+    let cab;
+    try { cab = JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: deB64(a.i) }, k, deB64(a.c)))); } catch (e) { continue; }
+    const r = await fetch(cab.archivo, { cache: 'no-cache' });
+    if (!r.ok) throw new Error('No pude bajar tus prácticas. Revisá la conexión y probá de nuevo.');
+    const plano = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: deB64(cab.iv) }, k, await r.arrayBuffer());
+    const txt = await new Response(new Blob([plano]).stream().pipeThrough(new DecompressionStream('gzip'))).text();
+    return JSON.parse(txt);
+  }
+  return null;
+}
+function mostrar() {
+  $('entrar').hidden = true; $('panel').hidden = false; $('bSalir').hidden = false;
+  $('hola').textContent = 'Hola, ' + PAQ.nombre;
+  $('materias').innerHTML = PAQ.apps.map((a, i) => '<button type="button" data-i="' + i + '">' + esc(a.materia) + '</button>').join('');
+  $('materias').querySelectorAll('button').forEach(b => b.onclick = () => abrirApp(+b.dataset.i));
+  const mand = ALMACEN.leer('mandadas', []);
+  $('secMandadas').hidden = !mand.length;
+  $('mandadas').innerHTML = mand.slice().reverse().map(m => '<li><a href="' + esc(m.url) + '"><span><b>' + esc(m.t || 'Práctica') + '</b>' + (m.m ? ' · ' + esc(m.m) : '') + '</span><small>' + esc(m.f || '') + '</small></a></li>').join('');
+}
+function abrirApp(i) {
+  const a = PAQ.apps[i];
+  $('capaTitulo').textContent = a.materia;
+  $('marco').srcdoc = a.html;
+  $('capa').classList.add('abierta'); document.body.style.overflow = 'hidden';
+}
+$('bVolver').onclick = () => { $('capa').classList.remove('abierta'); $('marco').srcdoc = ''; document.body.style.overflow = ''; };
+$('bSalir').onclick = () => { ALMACEN.borrar('alumnoClave'); location.reload(); };
+async function intentar(clave, recordar) {
+  const m = $('msg'); $('bEntrar').disabled = true; m.className = 'msg ok'; m.textContent = 'Abriendo tus prácticas…';
+  try {
+    PAQ = await abrir(clave);
+    if (!PAQ) { m.className = 'msg err'; m.textContent = 'Esa clave no es. Probá de nuevo o pedísela a tu acompañante.'; ALMACEN.borrar('alumnoClave'); return; }
+    if (recordar) ALMACEN.guardar('alumnoClave', clave);
+    m.className = 'msg'; mostrar();
+  } catch (e) { m.className = 'msg err'; m.textContent = e.message || 'No pude abrir tus prácticas.'; }
+  finally { $('bEntrar').disabled = false; }
+}
+$('form').onsubmit = ev => { ev.preventDefault(); intentar($('clave').value.trim().toLowerCase(), true); };
+const guardada = ALMACEN.leer('alumnoClave', '');
+if (guardada) intentar(guardada, false);
+</script>
+</body>
+</html>

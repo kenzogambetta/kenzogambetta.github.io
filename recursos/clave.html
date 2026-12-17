@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Entrar con clave · Herramientas para acompañantes · Kenzo Gambetta</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#FCF8EC">
+<link rel="icon" href="../img/logotipo-descriptor-marron.svg">
+<link rel="stylesheet" href="../estilo.css">
+<link rel="stylesheet" href="recursos.css">
+<script src="../grano.js"></script>
+</head>
+<body class="azul">
+<header class="envoltura cabecera">
+  <a class="logo" href="index.html"><img src="../img/web/logotipo-descriptor-marron.svg" alt="Kenzo Gambetta, Psicólogo en Terapias Contextuales" width="190" height="83"></a>
+  <nav class="nav" aria-label="Secciones"><a href="index.html">Herramientas</a></nav>
+</header>
+<main class="doc">
+  <div class="envoltura" style="max-width:32rem">
+    <p class="etiqueta">Acompañantes con acceso</p>
+    <h1>Entrar con clave</h1>
+    <p class="bajada">Si Kenzo te pasó una clave, escribila acá. Se carga la configuración de la persona que acompañás y todo lo que armes sale adaptado a ella.</p>
+    <form id="form" style="display:grid;gap:.9rem;margin-top:1.6rem">
+      <label class="campo">Clave<input type="password" id="clave" autocomplete="current-password" required></label>
+      <div><button class="boton boton--azul" type="submit" id="bEntrar">Entrar</button></div>
+      <div class="msg" id="msg"></div>
+    </form>
+    <p class="r-nota">¿Sos estudiante? Entrá a <a href="mis-practicas.html">Mis prácticas</a>.</p>
+  </div>
+</main>
+<footer class="envoltura pie"><span>Kenzo Gambetta · Psicólogo (UdelaR)</span><span><a href="index.html">Herramientas para acompañantes</a></span></footer>
+<script src="comun.js"></script>
+<script src="perfiles.js"></script>
+<script>
+const deB64 = t => Uint8Array.from(atob(t), ch => ch.charCodeAt(0));
+async function abrir(blob, clave) {
+  const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(clave), 'PBKDF2', false, ['deriveKey']);
+  const k = await crypto.subtle.deriveKey({ name: 'PBKDF2', salt: deB64(blob.s), iterations: 310000, hash: 'SHA-256' }, base, { name: 'AES-GCM', length: 256 }, false, ['decrypt']);
+  return JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: deB64(blob.i) }, k, deB64(blob.c))));
+}
+$('form').onsubmit = async ev => {
+  ev.preventDefault();
+  const clave = $('clave').value.trim().toLowerCase(), m = $('msg');
+  $('bEntrar').disabled = true; m.className = 'msg ok'; m.textContent = 'Abriendo…';
+  for (const b of PERFILES_CIFRADOS) {
+    try {
+      const p = await abrir(b, clave);
+      ALMACEN.guardar('perfil', Object.assign({}, PERFIL_BASE, p));
+      m.textContent = 'Listo. Entrando con la configuración ' + (p.etiqueta || '') + '…';
+      location.href = 'armar.html#deber';
+      return;
+    } catch (e) { /* no es esta: probamos la siguiente */ }
+  }
+  $('bEntrar').disabled = false; m.className = 'msg err'; m.textContent = 'Esa clave no abre ninguna configuración. Revisala o pedísela a Kenzo.';
+};
+</script>
+</body>
+</html>

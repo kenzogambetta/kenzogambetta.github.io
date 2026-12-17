@@ -1,0 +1,2 @@
+/* Accesos de estudiantes, cifrados (AES-GCM). Se generan con cifrar-alumno.mjs. */
+const ALUMNOS_CIFRADOS = [{"s":"HyBtHqrIJPSFr1cVpJm+JQ==","i":"t5KfzQmagQvSHk5B","c":"Ll+HTliGhjNcMpsyI0DxL+FtEEKZBLzKwSyLGdjlgpelkjC/6st4rdZ+ZnCspkavB9HW9j5mI/KbHesHSqeT5gw7mHuEfJV8VhBCUoa64rqZMjNHw9x5LN8nHIR5dAZlQr2VSEfbB7owPjtxte5jXQW0jAIAMFlf7yxjFgHHbq1BlJE42ZiVJp1Uo0wNOIh33Bl2hBEECCrQ/TlInMjF38n5xMclqKCw+fjG63bYX1aSDYSG1eni8g=="}];
