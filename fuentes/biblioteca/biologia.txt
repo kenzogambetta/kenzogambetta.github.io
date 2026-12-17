@@ -1,0 +1,173 @@
+@materia Biología
+@acs-temario La célula; Seres vivos y sus características; La nutrición y el sistema digestivo; El sistema respiratorio; El sistema circulatorio; La fotosíntesis; Los ecosistemas y las cadenas alimentarias; La reproducción celular: mitosis y meiosis; El ADN y la herencia
+@acs-area Reconocer las características y niveles de organización de los seres vivos; Comprender el funcionamiento básico de los sistemas del cuerpo humano; Relacionar a los seres vivos con su ambiente; Utilizar vocabulario científico básico
+@acs-adaptados Identificar las partes principales de la célula en un dibujo rotulado; Reconocer la función de cada órgano a partir de opciones; Relacionar cada sistema del cuerpo con un ejemplo de la vida diaria; Completar cadenas alimentarias simples con apoyo de imágenes; Explicar con un inicio de frase para qué sirve cada sistema
+@acs-estrategias Consignas cortas y de a una; Esquemas y dibujos rotulados como apoyo en todas las pruebas; Ejemplos de la cocina y la vida diaria como anclaje; Preguntas de reconocimiento en lugar de desarrollo; Opción de respuesta oral; Tiempo extra y prueba fraccionada
+
+## La célula | 1º | núcleo membrana citoplasma unidad de la vida
+R: La célula es la unidad más pequeña de la vida: todos los seres vivos están hechos de células. Una célula es como un huevo: la cáscara es la membrana, que rodea y protege; la clara es el citoplasma, donde pasan muchas cosas; y la yema es el núcleo, que guarda la información y da las órdenes.
+M: ¿Qué es la célula? | La unidad más pequeña de la vida | Un órgano del cuerpo | Un tipo de hueso | Una planta | Todo ser vivo está hecho de células.
+M: En el ejemplo del huevo, ¿qué es la cáscara? | La membrana | El núcleo | El citoplasma | El ADN | La membrana rodea y protege la célula.
+M: ¿Qué parte guarda la información y da las órdenes? | El núcleo | La membrana | El citoplasma | La pared | Es como la yema del huevo.
+M: En el ejemplo del huevo, ¿qué es la clara? | El citoplasma | El núcleo | La membrana | El órgano | En el citoplasma pasan muchas cosas.
+M: ¿Qué seres vivos están hechos de células? | Todos | Solo los animales | Solo las plantas | Solo las personas | Desde una bacteria hasta un elefante.
+M: ¿Para qué sirve la membrana? | Para rodear y proteger la célula | Para dar órdenes | Para hacer fotosíntesis siempre | Para moverse | También deja entrar y salir sustancias.
+V: Todos los seres vivos están hechos de células. | V |
+V: El núcleo es como la yema del huevo. | V |
+V: La membrana da las órdenes de la célula. | F | Las órdenes las da el núcleo.
+V: El citoplasma es como la clara del huevo. | V |
+V: La célula es la unidad más pequeña de la vida. | V |
+V: Las piedras están hechas de células. | F | Las piedras no son seres vivos.
+V: La membrana rodea la célula. | V |
+V: El núcleo guarda la información. | V |
+B: La [célula] es la unidad más pequeña de la vida. Es como un huevo: la cáscara es la [membrana], la clara es el [citoplasma] y la yema es el [núcleo]. El núcleo guarda la [información]. Todos los seres [vivos] tienen células.
+A: ¿Por qué decimos que la célula es como un huevo? | La célula es como un huevo porque… | Relaciona al menos una parte: cáscara-membrana, clara-citoplasma o yema-núcleo.
+A: ¿Para qué sirve el núcleo? | El núcleo sirve para… | Guarda la información o da las órdenes.
+A: ¿Qué es la célula? | La célula es… | La unidad más pequeña de la vida.
+
+## Los seres vivos | 1º | nacen crecen se reproducen mueren nutrición relación
+R: Los seres vivos nacen, crecen, se alimentan, se reproducen y mueren. Una planta de tomate es un buen ejemplo: nace de una semilla, crece, toma agua y luz, da tomates con nuevas semillas y un día se seca. Una piedra no hace nada de eso: no es un ser vivo.
+M: ¿Cuál es un ser vivo? | Una planta de tomate | Una piedra | Una silla | El agua | La planta nace, crece y se reproduce.
+M: ¿Qué hacen todos los seres vivos? | Nacen, crecen, se reproducen y mueren | Solo se mueven | Solo comen | No cambian nunca | Son las funciones vitales.
+M: ¿De dónde nace la planta de tomate? | De una semilla | De una piedra | Del agua sola | De una hoja seca | La semilla tiene una planta nueva adentro.
+M: ¿Por qué una piedra no es un ser vivo? | Porque no nace, no crece ni se reproduce | Porque es dura | Porque es gris | Porque está en el suelo | No cumple las funciones vitales.
+M: ¿Qué necesita la planta para alimentarse? | Agua y luz | Solo oscuridad | Plástico | Nada | Con luz y agua fabrica su alimento.
+M: ¿Qué significa reproducirse? | Dar origen a nuevos seres vivos | Comer mucho | Dormir | Moverse rápido | El tomate da semillas nuevas.
+V: Los seres vivos nacen, crecen y mueren. | V |
+V: Una piedra es un ser vivo. | F |
+V: La planta de tomate se reproduce con semillas. | V |
+V: Las plantas no necesitan agua. | F | Necesitan agua y luz.
+V: Reproducirse es dar origen a nuevos seres vivos. | V |
+V: Un perro es un ser vivo. | V |
+V: Una silla crece. | F |
+V: Los seres vivos se alimentan. | V |
+B: Los seres vivos [nacen], [crecen], se alimentan, se [reproducen] y [mueren]. La planta de tomate nace de una [semilla]. Una [piedra] no es un ser vivo.
+A: ¿Cómo sabemos que la planta de tomate es un ser vivo? | Sabemos que es un ser vivo porque… | Nombra al menos una función: nace, crece, se alimenta, se reproduce o muere.
+A: ¿Por qué una piedra no es un ser vivo? | Una piedra no es un ser vivo porque… | No nace / no crece / no se reproduce.
+A: ¿Qué necesita una planta para alimentarse? | Una planta necesita… | Agua y luz.
+
+## El sistema digestivo | 2º | boca estómago intestino nutrientes digestión
+R: El sistema digestivo transforma la comida en nutrientes que el cuerpo puede usar. Es como una cocina: en la boca se corta y se mastica, en el estómago se mezcla con jugos como en una licuadora, y en el intestino delgado se absorben los nutrientes que pasan a la sangre. Lo que no sirve sale por el intestino grueso.
+M: ¿Para qué sirve el sistema digestivo? | Para transformar la comida en nutrientes | Para respirar | Para pensar | Para mover los huesos | El cuerpo usa los nutrientes.
+M: ¿Dónde empieza la digestión? | En la boca | En el estómago | En los pulmones | En el corazón | Allí se mastica la comida.
+M: En el ejemplo de la cocina, ¿qué es el estómago? | Una licuadora | Un horno | Una heladera | Una mesa | Mezcla la comida con jugos.
+M: ¿Dónde se absorben los nutrientes? | En el intestino delgado | En la boca | En los dientes | En la nariz | Desde allí pasan a la sangre.
+M: ¿Qué pasa con lo que el cuerpo no usa? | Sale por el intestino grueso | Se queda en la boca | Va a los pulmones | Se convierte en hueso | Son los desechos.
+M: ¿Qué se hace en la boca? | Se mastica la comida | Se absorben nutrientes | Se limpia la sangre | Se respira oxígeno | Los dientes cortan y trituran.
+V: La digestión empieza en la boca. | V |
+V: El estómago mezcla la comida con jugos. | V |
+V: Los nutrientes se absorben en la nariz. | F | Se absorben en el intestino delgado.
+V: El sistema digestivo transforma la comida en nutrientes. | V |
+V: Lo que no se usa sale por el intestino grueso. | V |
+V: El estómago es como una licuadora. | V |
+V: El sistema digestivo sirve para respirar. | F |
+V: Los nutrientes pasan a la sangre. | V |
+B: El sistema [digestivo] transforma la comida en [nutrientes]. En la [boca] se mastica, en el [estómago] se mezcla y en el [intestino] delgado los nutrientes pasan a la [sangre].
+A: ¿Por qué el sistema digestivo se parece a una cocina? | Se parece a una cocina porque… | Relaciona al menos una parte: boca-cortar, estómago-licuadora, etc.
+A: ¿Qué pasa en el intestino delgado? | En el intestino delgado… | Se absorben los nutrientes / pasan a la sangre.
+A: ¿Para qué sirve el sistema digestivo? | El sistema digestivo sirve para… | Transformar la comida en nutrientes.
+
+## El sistema respiratorio | 2º | pulmones oxígeno dióxido de carbono nariz tráquea
+R: El sistema respiratorio sirve para tomar oxígeno del aire y sacar dióxido de carbono. El aire entra por la nariz, baja por la tráquea, que es como un tubo, y llega a los pulmones, que se inflan como dos globos. El oxígeno pasa a la sangre y el dióxido de carbono sale cuando exhalamos.
+M: ¿Para qué sirve el sistema respiratorio? | Para tomar oxígeno y sacar dióxido de carbono | Para digerir comida | Para mover los músculos | Para ver | Respiramos todo el tiempo.
+M: ¿Por dónde entra el aire? | Por la nariz | Por el estómago | Por las orejas | Por el corazón | También puede entrar por la boca.
+M: ¿Qué es la tráquea? | Un tubo por donde baja el aire | Un pulmón | Un hueso | Un músculo del brazo | Une la garganta con los pulmones.
+M: En el ejemplo, ¿a qué se parecen los pulmones? | A dos globos | A una licuadora | A una canilla | A una piedra | Se inflan y se desinflan.
+M: ¿Qué gas sacamos al exhalar? | Dióxido de carbono | Oxígeno | Agua de lluvia | Helio | Es lo que el cuerpo no necesita.
+M: ¿A dónde pasa el oxígeno? | A la sangre | Al estómago | A los huesos | Al pelo | La sangre lo lleva a todo el cuerpo.
+V: El aire entra por la nariz. | V |
+V: Los pulmones se inflan como globos. | V |
+V: Al exhalar sacamos oxígeno. | F | Sacamos dióxido de carbono.
+V: La tráquea es un tubo. | V |
+V: El oxígeno pasa a la sangre. | V |
+V: El sistema respiratorio digiere la comida. | F |
+V: Tenemos dos pulmones. | V |
+V: El oxígeno se toma del aire. | V |
+B: El aire entra por la [nariz], baja por la [tráquea] y llega a los [pulmones]. El [oxígeno] pasa a la [sangre] y el [dióxido] de carbono sale al exhalar.
+A: ¿Qué camino hace el aire cuando respiramos? | El aire entra por… | Nombra nariz, tráquea y/o pulmones en orden.
+A: ¿Por qué decimos que los pulmones son como globos? | Son como globos porque… | Se inflan y desinflan.
+A: ¿Para qué necesitamos el oxígeno? | Necesitamos oxígeno para… | Para vivir / que llegue a todo el cuerpo por la sangre.
+
+## El sistema circulatorio | 2º | corazón sangre venas arterias bomba
+R: El sistema circulatorio lleva la sangre a todo el cuerpo. El corazón es como una bomba de agua: late y empuja la sangre. Las arterias llevan la sangre desde el corazón hacia el cuerpo y las venas la traen de vuelta, como las calles de ida y de vuelta. La sangre reparte oxígeno y nutrientes.
+M: ¿Qué hace el sistema circulatorio? | Lleva la sangre a todo el cuerpo | Digiere la comida | Toma aire | Mueve los huesos | La sangre llega a todos lados.
+M: ¿A qué se parece el corazón? | A una bomba de agua | A un globo | A una licuadora | A una esponja | Late y empuja la sangre.
+M: ¿Qué hacen las arterias? | Llevan la sangre desde el corazón al cuerpo | Traen la sangre al corazón | Llevan aire | Llevan comida al estómago | Son como la calle de ida.
+M: ¿Qué hacen las venas? | Traen la sangre de vuelta al corazón | Sacan la sangre del corazón | Llevan aire a los pulmones | Mueven los músculos | Son como la calle de vuelta.
+M: ¿Qué reparte la sangre? | Oxígeno y nutrientes | Solo agua | Piedras | Aire caliente | Llega a cada célula.
+M: ¿Qué hace el corazón cuando late? | Empuja la sangre | Digiere la comida | Respira | Piensa | Cada latido es un empujón.
+V: El corazón es como una bomba. | V |
+V: Las arterias traen la sangre al corazón. | F | La llevan desde el corazón.
+V: Las venas traen la sangre de vuelta. | V |
+V: La sangre reparte oxígeno y nutrientes. | V |
+V: El sistema circulatorio digiere la comida. | F |
+V: El corazón late y empuja la sangre. | V |
+V: La sangre llega a todo el cuerpo. | V |
+V: Las venas y arterias son como calles de ida y vuelta. | V |
+B: El [corazón] es como una [bomba] que empuja la [sangre]. Las [arterias] la llevan al cuerpo y las [venas] la traen de vuelta. La sangre reparte [oxígeno] y nutrientes.
+A: ¿Por qué el corazón es como una bomba? | El corazón es como una bomba porque… | Empuja la sangre / late.
+A: ¿Qué diferencia hay entre venas y arterias? | Las arterias… y las venas… | Arterias desde el corazón; venas hacia el corazón.
+A: ¿Qué lleva la sangre por el cuerpo? | La sangre lleva… | Oxígeno y/o nutrientes.
+
+## La fotosíntesis | 1º | plantas luz clorofila oxígeno glucosa hojas
+R: La fotosíntesis es cómo las plantas fabrican su propio alimento. Las hojas son como una cocina solar: con luz del sol, agua y dióxido de carbono hacen azúcar (glucosa). La clorofila, que da el color verde, atrapa la luz. Además, las plantas largan oxígeno, el que respiramos.
+M: ¿Qué es la fotosíntesis? | Cómo las plantas fabrican su alimento | Cómo respiran los peces | Cómo se mueven las plantas | Cómo se cae una hoja | Pasa en las hojas.
+M: ¿Qué necesita la planta para la fotosíntesis? | Luz, agua y dióxido de carbono | Solo tierra | Oscuridad y frío | Leche | Con eso fabrica glucosa.
+M: ¿Qué es la clorofila? | Lo que atrapa la luz y da el color verde | Una raíz | Una flor | Un insecto | Está en las hojas.
+M: ¿Qué gas largan las plantas? | Oxígeno | Dióxido de carbono solamente | Humo | Helio | Es el que respiramos.
+M: ¿Dónde pasa la fotosíntesis? | En las hojas | En las raíces solamente | En las piedras | En el aire | Las hojas son la cocina solar.
+M: ¿Qué alimento fabrican las plantas? | Glucosa (azúcar) | Carne | Sal | Plástico | Les da energía para crecer.
+V: Las plantas fabrican su propio alimento. | V |
+V: La fotosíntesis necesita luz. | V |
+V: La clorofila da el color rojo. | F | Da el color verde.
+V: Las plantas largan oxígeno. | V |
+V: La fotosíntesis pasa en las hojas. | V |
+V: Las plantas fabrican glucosa. | V |
+V: La fotosíntesis funciona sin agua. | F | Necesita agua.
+V: Las hojas son como una cocina solar. | V |
+B: En la [fotosíntesis] las plantas usan [luz], [agua] y dióxido de carbono para hacer [glucosa]. La [clorofila] atrapa la luz. Las plantas largan [oxígeno].
+A: ¿Por qué decimos que las hojas son una cocina solar? | Son una cocina solar porque… | Fabrican alimento con la luz del sol.
+A: ¿Qué necesita una planta para hacer la fotosíntesis? | Una planta necesita… | Nombra luz, agua y/o dióxido de carbono.
+A: ¿Por qué la fotosíntesis es importante para nosotros? | Es importante porque… | Las plantas largan oxígeno / alimento.
+
+## Los ecosistemas y las cadenas alimentarias | 1º | productores consumidores descomponedores cadena alimentaria
+R: Un ecosistema es un lugar con seres vivos que se relacionan entre sí y con el ambiente. En una cadena alimentaria, el pasto (productor) es comido por la vaca (consumidor) y la vaca por el ser humano. Cuando mueren, los hongos y bacterias (descomponedores) los transforman y devuelven nutrientes al suelo, como un compost.
+M: ¿Qué es un ecosistema? | Un lugar con seres vivos que se relacionan | Un tipo de célula | Un órgano | Una máquina | Incluye seres vivos y ambiente.
+M: En la cadena pasto, vaca, ser humano, ¿quién es el productor? | El pasto | La vaca | El ser humano | El hongo | Fabrica su alimento con la luz.
+M: ¿Qué es la vaca en esa cadena? | Un consumidor | Un productor | Un descomponedor | Una planta | Come pasto.
+M: ¿Qué hacen los descomponedores? | Transforman los restos y devuelven nutrientes al suelo | Fabrican luz | Comen solo vacas | Hacen fotosíntesis | Funcionan como un compost.
+M: ¿Cuál es un descomponedor? | Un hongo | Una vaca | El pasto | Un león | Hongos y bacterias descomponen.
+M: ¿Qué muestra una cadena alimentaria? | Quién come a quién | Cuánto pesa cada animal | Dónde duermen | Los colores de las plantas | Pasa la energía de uno a otro.
+V: El pasto es un productor. | V |
+V: La vaca es un descomponedor. | F | Es un consumidor.
+V: Los hongos son descomponedores. | V |
+V: Un ecosistema tiene seres vivos que se relacionan. | V |
+V: Los descomponedores devuelven nutrientes al suelo. | V |
+V: El ser humano no forma parte de cadenas alimentarias. | F |
+V: Una cadena alimentaria muestra quién come a quién. | V |
+V: Los productores fabrican su alimento. | V |
+B: En la cadena, el [pasto] es el productor, la [vaca] es [consumidor] y los [hongos] son [descomponedores]. Los descomponedores devuelven [nutrientes] al suelo.
+A: Explicá la cadena pasto, vaca, ser humano. | Primero el pasto… | Ordena quién come a quién o nombra productor y consumidores.
+A: ¿Por qué los descomponedores son como un compost? | Son como un compost porque… | Transforman restos y devuelven nutrientes al suelo.
+A: ¿Qué es un ecosistema? | Un ecosistema es… | Lugar con seres vivos que se relacionan con el ambiente.
+
+## Mitosis y meiosis | 3º | división celular cromosomas células hijas gametos
+R: Las células se dividen para crecer y reproducirse. En la mitosis una célula se divide en dos células iguales, como fotocopiar una hoja: sirve para crecer y reparar heridas. En la meiosis se forman cuatro células con la mitad de la información: son los gametos (óvulos y espermatozoides), que sirven para la reproducción.
+M: ¿Para qué se dividen las células? | Para crecer y reproducirse | Para dormir | Para cambiar de color | Para respirar | Así crecemos.
+M: ¿Qué resulta de la mitosis? | Dos células iguales | Cuatro gametos | Una sola célula | Ninguna célula | Es como una fotocopia.
+M: ¿Para qué sirve la mitosis? | Para crecer y reparar heridas | Para formar óvulos | Para respirar | Para digerir | Cuando te cortás, la piel se repara.
+M: ¿Qué se forma en la meiosis? | Gametos | Huesos | Hojas | Pulmones | Óvulos y espermatozoides.
+M: ¿Cuántas células resultan de la meiosis? | Cuatro | Dos | Una | Diez | Con la mitad de la información.
+M: En el ejemplo, ¿a qué se parece la mitosis? | A fotocopiar una hoja | A romper una hoja | A pintar una hoja | A tirar una hoja | Las dos copias son iguales.
+V: En la mitosis se forman dos células iguales. | V |
+V: La meiosis forma gametos. | V |
+V: La mitosis sirve para formar óvulos. | F | Sirve para crecer y reparar.
+V: La meiosis da cuatro células. | V |
+V: Los gametos tienen la mitad de la información. | V |
+V: La mitosis es como una fotocopia. | V |
+V: Las células nunca se dividen. | F |
+V: Los espermatozoides son gametos. | V |
+B: En la [mitosis] una célula forma dos células [iguales], como una [fotocopia]. En la [meiosis] se forman [cuatro] células llamadas [gametos].
+A: ¿Por qué la mitosis es como fotocopiar una hoja? | Es como fotocopiar porque… | Salen dos células iguales.
+A: ¿Para qué sirve la meiosis? | La meiosis sirve para… | Formar gametos / la reproducción.
+A: ¿Qué diferencia hay entre mitosis y meiosis? | En la mitosis… y en la meiosis… | 2 iguales vs 4 gametos (o crecer vs reproducción).

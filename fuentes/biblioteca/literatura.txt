@@ -1,0 +1,110 @@
+@materia Literatura
+@acs-temario Los géneros literarios; El narrador; La estructura del relato; El mito y la leyenda; La poesía y sus recursos; El teatro; El cuento fantástico
+@acs-area Leer y comprender textos literarios de distintos géneros; Reconocer elementos de la narración; Identificar recursos expresivos; Expresar una opinión fundamentada sobre lo leído
+@acs-adaptados Reconocer el género de un texto breve a partir de opciones; Identificar al narrador y los personajes en un cuento corto; Ordenar inicio, nudo y desenlace con apoyo de imágenes; Reconocer comparaciones y rimas en poemas breves; Expresar oralmente si le gustó el texto y por qué, con un inicio de frase
+@acs-estrategias Consignas cortas y de a una; Textos breves, lectura compartida o en voz alta; Resumen previo y glosario de palabras difíciles; Preguntas de reconocimiento; Opción de respuesta oral; Tiempo extra
+
+## Los géneros literarios | 1º | narrativo lírico dramático cuento poema teatro
+R: Los textos literarios se agrupan en tres géneros. El narrativo cuenta una historia, como un cuento o una novela. El lírico expresa sentimientos, como un poema o la letra de una canción. El dramático está escrito para ser actuado, como una obra de teatro. Pensalo así: el cuento se lee, el poema se siente y el teatro se actúa.
+M: ¿Qué género cuenta una historia? | Narrativo | Lírico | Dramático | Instructivo | Como un cuento.
+M: ¿Qué género expresa sentimientos? | Lírico | Narrativo | Dramático | Informativo | Como un poema.
+M: ¿Qué género está escrito para ser actuado? | Dramático | Lírico | Narrativo | Periodístico | Como el teatro.
+M: Una novela pertenece al género… | Narrativo | Lírico | Dramático | Instructivo | Cuenta una historia larga.
+M: La letra de una canción de amor es… | Lírica | Dramática | Narrativa | Una noticia | Expresa sentimientos.
+M: ¿Cuántos géneros literarios hay? | Tres | Dos | Cinco | Diez | Narrativo, lírico y dramático.
+V: El cuento es del género narrativo. | V |
+V: El poema es del género dramático. | F | Es lírico.
+V: El teatro está escrito para ser actuado. | V |
+V: El género lírico expresa sentimientos. | V |
+V: Una novela es del género lírico. | F | Es narrativo.
+V: Hay tres géneros literarios. | V |
+V: El narrativo cuenta una historia. | V |
+V: Una obra de teatro es del género dramático. | V |
+B: El género [narrativo] cuenta una historia, como el [cuento]. El [lírico] expresa sentimientos, como el [poema]. El [dramático] se actúa, como el [teatro].
+A: ¿En qué se diferencian el cuento, el poema y el teatro? | El cuento… el poema… y el teatro… | Contar / sentir / actuar.
+A: ¿A qué género pertenece tu canción favorita? Explicá. | Pertenece al género… porque… | Lírico, expresa sentimientos.
+A: ¿Qué género cuenta una historia? | El género que cuenta una historia es… | Narrativo.
+
+## El narrador | 1º | narrador primera persona tercera persona protagonista testigo omnisciente
+R: El narrador es la voz que cuenta la historia. No es lo mismo que el autor. Si el narrador participa y dice "yo", es narrador en primera persona: "Yo abrí la puerta y vi al perro". Si cuenta desde afuera y dice "él" o "ella", es narrador en tercera persona: "Ella abrió la puerta y vio al perro". Es como contar algo que te pasó a vos o algo que le pasó a otro.
+M: ¿Qué es el narrador? | La voz que cuenta la historia | La persona que escribió el libro | El personaje malo | El título | No es el autor.
+M: "Yo abrí la puerta y vi al perro". ¿Qué narrador es? | Primera persona | Tercera persona | No hay narrador | Narrador dramático | Dice yo.
+M: "Ella abrió la puerta y vio al perro". ¿Qué narrador es? | Tercera persona | Primera persona | No hay narrador | Lírico | Cuenta desde afuera.
+M: ¿El narrador es lo mismo que el autor? | No | Sí, siempre | Solo en poemas | Solo en teatro | El autor escribe; el narrador cuenta.
+M: ¿Qué palabra usa el narrador en primera persona? | Yo | Ella | Ellos | Usted | Participa en la historia.
+M: El narrador en tercera persona cuenta… | Desde afuera | Lo que le pasa a él mismo | En verso siempre | Sin palabras | Usa él, ella.
+V: El narrador es la voz que cuenta la historia. | V |
+V: El narrador y el autor son siempre lo mismo. | F |
+V: El narrador en primera persona dice "yo". | V |
+V: "Ella vio al perro" es tercera persona. | V |
+V: El narrador en tercera persona dice "yo" todo el tiempo. | F |
+V: El narrador puede ser un personaje. | V |
+V: El autor es quien escribe el texto. | V |
+V: "Yo abrí la puerta" es primera persona. | V |
+B: El [narrador] es la voz que cuenta la historia. No es el [autor]. En primera persona dice "[yo]". En [tercera] persona dice "[ella]" o "él" y cuenta desde [afuera].
+A: ¿Qué diferencia hay entre narrador en primera y en tercera persona? | En primera persona… y en tercera… | Yo/participa vs él-ella/desde afuera.
+A: Cambiá a tercera persona: "Yo abrí la puerta". | En tercera persona sería… | Él/Ella abrió la puerta.
+A: ¿Por qué el narrador no es el autor? | No es el autor porque… | El autor escribe; el narrador es la voz que cuenta.
+
+## Inicio, nudo y desenlace | 1º | estructura del relato inicio nudo desenlace conflicto
+R: Todo relato tiene tres partes. En el inicio se presentan los personajes y el lugar. En el nudo aparece el problema o conflicto. En el desenlace se resuelve el problema. Por ejemplo: un chico va a la plaza con su pelota (inicio), la pelota cae en un árbol (nudo) y un vecino lo ayuda a bajarla con una escalera (desenlace).
+M: ¿Qué se presenta en el inicio? | Los personajes y el lugar | El final | El problema resuelto | El autor | Es el comienzo.
+M: ¿Qué aparece en el nudo? | El problema o conflicto | El final feliz | Los créditos | El título | Es el momento de tensión.
+M: ¿Qué pasa en el desenlace? | Se resuelve el problema | Aparece el problema | Se presentan los personajes | Empieza el cuento | Es el final.
+M: En el ejemplo, ¿cuál es el nudo? | La pelota cae en un árbol | El chico va a la plaza | El vecino ayuda | La plaza | Es el problema.
+M: En el ejemplo, ¿cuál es el desenlace? | El vecino lo ayuda con una escalera | La pelota cae | El chico sale de casa | El árbol | Se resuelve.
+M: ¿Cuántas partes tiene un relato? | Tres | Dos | Cinco | Una | Inicio, nudo y desenlace.
+V: En el inicio se presentan los personajes. | V |
+V: El desenlace es donde aparece el problema. | F | Allí se resuelve.
+V: El nudo es el conflicto. | V |
+V: En el ejemplo, el nudo es que la pelota cae en el árbol. | V |
+V: El relato tiene tres partes. | V |
+V: El desenlace va al principio. | F | Va al final.
+V: En el ejemplo, el desenlace es la ayuda del vecino. | V |
+V: El inicio presenta el lugar. | V |
+B: El relato tiene [inicio], [nudo] y [desenlace]. En el inicio se presentan los [personajes]. En el nudo aparece el [problema]. En el desenlace se [resuelve].
+A: Contá con tus palabras el nudo del ejemplo de la pelota. | El nudo es cuando… | La pelota cae/queda en el árbol.
+A: ¿Qué pasa en el desenlace de un relato? | En el desenlace… | Se resuelve el problema.
+A: Inventá otro desenlace para el cuento de la pelota. | Otro final podría ser… | Un final que resuelva el problema.
+
+## El mito y la leyenda | 1º | mito leyenda dioses héroes origen tradición oral
+R: El mito y la leyenda son relatos tradicionales que se contaban de boca en boca. El mito explica el origen de algo con dioses o seres sobrenaturales, como los mitos griegos que explicaban el trueno con Zeus. La leyenda mezcla hechos reales con fantasía y está ligada a un lugar, como la leyenda de la yerba mate entre los guaraníes.
+M: ¿Cómo se transmitían los mitos y leyendas? | De boca en boca | Por internet | Por diarios | Por televisión | Es la tradición oral.
+M: ¿Qué explica un mito? | El origen de algo con dioses | Cómo hacer una receta | Una noticia del día | Un problema de matemática | Por ejemplo el trueno.
+M: ¿Quién era Zeus en los mitos griegos? | El dios del trueno | Un rey de Francia | Un narrador | Un río | Explicaba los rayos.
+M: ¿Qué mezcla la leyenda? | Hechos reales con fantasía | Solo números | Solo hechos reales | Recetas | Y está ligada a un lugar.
+M: La leyenda de la yerba mate es de los… | Guaraníes | Griegos | Romanos | Egipcios | Pueblo de esta región.
+M: ¿Qué tienen en común mito y leyenda? | Son relatos tradicionales | Son noticias | Son recetas | Son poemas con rima | Se contaban oralmente.
+V: Los mitos se contaban de boca en boca. | V |
+V: El mito explica el origen de algo con dioses. | V |
+V: La leyenda es una noticia de un diario. | F |
+V: Zeus era el dios del trueno. | V |
+V: La leyenda mezcla realidad y fantasía. | V |
+V: La leyenda de la yerba mate es griega. | F | Es guaraní.
+V: Mitos y leyendas son relatos tradicionales. | V |
+V: La leyenda está ligada a un lugar. | V |
+B: El [mito] explica el origen de algo con [dioses], como [Zeus]. La [leyenda] mezcla hechos reales con [fantasía], como la leyenda de la yerba [mate].
+A: ¿Qué diferencia hay entre mito y leyenda? | El mito… y la leyenda… | Dioses/origen vs realidad con fantasía/lugar.
+A: ¿Qué explicaba el mito de Zeus? | El mito de Zeus explicaba… | El trueno / los rayos.
+A: ¿Por qué decimos que se transmitían de boca en boca? | Porque… | Se contaban oralmente, no se escribían.
+
+## La poesía | 2º | verso estrofa rima comparación metáfora
+R: La poesía expresa sentimientos con palabras elegidas con cuidado. Se escribe en versos (cada renglón) que se agrupan en estrofas (como párrafos). Muchas veces tiene rima: palabras que terminan con el mismo sonido, como "corazón" y "canción". Usa recursos como la comparación: "tus ojos son como el mar".
+M: ¿Qué es un verso? | Cada renglón del poema | Un grupo de renglones | El título | El autor | El poema se escribe en versos.
+M: ¿Qué es una estrofa? | Un grupo de versos | Un solo renglón | Una rima | Un narrador | Como un párrafo del poema.
+M: ¿Qué es la rima? | Palabras que terminan con el mismo sonido | Un título largo | Una historia | Un personaje | Como corazón y canción.
+M: "Tus ojos son como el mar" es una… | Comparación | Noticia | Receta | Instrucción | Usa la palabra como.
+M: ¿Qué palabras riman? | Corazón y canción | Mesa y perro | Sol y casa | Árbol y río | Terminan en -ón.
+M: ¿Qué expresa la poesía? | Sentimientos | Instrucciones | Datos del clima | Precios | Pertenece al género lírico.
+V: Un verso es cada renglón del poema. | V |
+V: La estrofa es un solo verso. | F | Es un grupo de versos.
+V: "Corazón" y "canción" riman. | V |
+V: "Tus ojos son como el mar" es una comparación. | V |
+V: La poesía expresa sentimientos. | V |
+V: "Mesa" y "perro" riman. | F |
+V: Las estrofas son como párrafos del poema. | V |
+V: La comparación suele usar la palabra "como". | V |
+B: La poesía se escribe en [versos] que forman [estrofas]. La [rima] son palabras que terminan con el mismo [sonido], como corazón y [canción]. "Tus ojos son como el mar" es una [comparación].
+A: Escribí una comparación sobre algo que te guste. | ___ es como ___ porque… | Comparación con "como".
+A: ¿Qué es la rima? Da un ejemplo. | La rima es… por ejemplo… | Mismo sonido final + ejemplo.
+A: ¿Qué diferencia hay entre verso y estrofa? | El verso… y la estrofa… | Renglón vs grupo de versos.

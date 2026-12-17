@@ -1,0 +1,194 @@
+@materia Historia
+@acs-temario La Prehistoria; Las primeras civilizaciones (Mesopotamia y Egipto); La Grecia antigua; Roma; La Edad Media; La conquista de América; La Revolución Francesa; La Revolución Industrial; La Revolución Oriental y Artigas
+@acs-area Comprender los principales procesos históricos y su ubicación en el tiempo; Identificar causas y consecuencias de los hechos históricos; Reconocer cambios y continuidades entre distintas sociedades; Utilizar fuentes y vocabulario propios de la disciplina
+@acs-adaptados Ubicar en una línea de tiempo con apoyo visual los períodos trabajados; Reconocer una causa y una consecuencia de cada proceso a partir de opciones dadas; Identificar personajes, lugares y fechas clave en un banco de palabras; Relacionar un hecho histórico con un ejemplo concreto de la vida cotidiana; Explicar con apoyo de un inicio de frase la idea central de cada tema
+@acs-estrategias Consignas cortas y de a una; Línea de tiempo y mapas como apoyo visual en todas las evaluaciones; Preguntas de reconocimiento (opción múltiple, verdadero o falso, completar con banco) en lugar de desarrollo largo; Opción de respuesta oral con registro del docente o acompañante; Tiempo extra y posibilidad de fraccionar la prueba; Glosario breve de palabras clave al inicio de cada tema
+
+## La Prehistoria | 1º | paleolítico neolítico nómades sedentarios fuego agricultura
+R: La Prehistoria es el tiempo antes de la escritura. En el Paleolítico las personas eran nómades: se movían para cazar y recolectar, como quien va de un lugar a otro buscando comida. En el Neolítico aprendieron a cultivar y a criar animales, y se quedaron a vivir en un lugar: se volvieron sedentarios.
+M: ¿Qué marca el final de la Prehistoria? | La invención de la escritura | La invención de la rueda | El descubrimiento del fuego | La llegada a América | La Historia empieza cuando aparecen documentos escritos.
+M: ¿Cómo conseguían comida en el Paleolítico? | Cazando y recolectando | Comprando en mercados | Cultivando trigo | Criando vacas | Todavía no sabían cultivar.
+M: ¿Qué significa ser nómade? | Moverse de un lugar a otro | Vivir siempre en el mismo lugar | Vivir en ciudades grandes | Trabajar en fábricas | Se movían siguiendo a los animales y las plantas.
+M: ¿Qué aprendieron en el Neolítico? | A cultivar y criar animales | A escribir libros | A usar electricidad | A navegar a América | Por eso pudieron quedarse en un lugar.
+M: ¿Qué quiere decir sedentario? | Que vive en un lugar fijo | Que viaja todo el tiempo | Que caza todos los días | Que no tiene casa | Con la agricultura armaron aldeas.
+M: ¿Para qué servía el fuego? | Para cocinar, calentarse y protegerse | Para escribir | Para cultivar | Para viajar en barco | El fuego cambió la vida diaria.
+V: La Prehistoria es el tiempo antes de la escritura. | V | Por eso no hay documentos escritos de esa época.
+V: En el Paleolítico las personas cultivaban trigo. | F | Cazaban y recolectaban.
+V: Los nómades se movían buscando comida. | V | Seguían a los animales.
+V: En el Neolítico las personas se volvieron sedentarias. | V | Se quedaron a vivir cerca de sus cultivos.
+V: El fuego no tenía ninguna utilidad. | F | Servía para cocinar, calentarse y protegerse.
+V: La agricultura permitió formar aldeas. | V |
+V: En la Prehistoria ya existían las ciudades con autos. | F |
+V: Criar animales es parte de la ganadería. | V |
+B: La Prehistoria es el tiempo antes de la [escritura]. En el [Paleolítico] las personas eran [nómades] y vivían de la caza y la [recolección]. En el [Neolítico] aprendieron la [agricultura] y se volvieron sedentarias.
+A: ¿Qué cambió cuando las personas aprendieron a cultivar? | Cuando aprendieron a cultivar, las personas… | Dice que dejaron de moverse y se quedaron a vivir en un lugar (sedentarias, aldeas).
+A: ¿Cómo conseguían comida en el Paleolítico? | En el Paleolítico conseguían comida… | Menciona cazar y/o recolectar.
+A: ¿Qué es un nómade? | Un nómade es alguien que… | Explica que se mueve de un lugar a otro.
+
+## Mesopotamia | 1º | ríos tigris éufrates escritura cuneiforme código hammurabi
+R: Mesopotamia quiere decir "tierra entre ríos". Estaba entre los ríos Tigris y Éufrates, en lo que hoy es Irak. Los ríos daban agua para cultivar, como una canilla que nunca se cierra. Allí se inventó la escritura cuneiforme, hecha con marcas en tablillas de barro, y el rey Hammurabi escribió uno de los primeros códigos de leyes.
+M: ¿Qué significa Mesopotamia? | Tierra entre ríos | Tierra del sol | Tierra de montañas | Tierra del mar | Estaba entre el Tigris y el Éufrates.
+M: ¿Entre qué ríos estaba Mesopotamia? | Tigris y Éufrates | Nilo y Amazonas | Río de la Plata y Uruguay | Danubio y Rin | Los dos ríos daban agua para cultivar.
+M: ¿Para qué eran importantes los ríos? | Para tener agua y cultivar | Para esquiar | Para hacer fábricas | Para separar países | Sin agua no hay cultivos.
+M: ¿Cómo era la escritura cuneiforme? | Marcas en tablillas de barro | Letras en papel | Dibujos en la arena | Mensajes en computadora | Usaban un palito para marcar el barro.
+M: ¿Qué hizo Hammurabi? | Escribió un código de leyes | Construyó las pirámides | Descubrió América | Inventó la rueda | Las leyes escritas eran iguales para todos los que las leían.
+M: ¿En qué país actual estaba Mesopotamia? | Irak | Uruguay | España | China | Hoy es mayormente Irak.
+V: Mesopotamia estaba entre dos ríos. | V |
+V: La escritura cuneiforme se hacía en papel. | F | Se hacía en tablillas de barro.
+V: Hammurabi escribió un código de leyes. | V |
+V: Los ríos no servían para cultivar. | F | Daban agua para los cultivos.
+V: Mesopotamia estaba en lo que hoy es Irak. | V |
+V: En Mesopotamia se inventó una forma de escritura. | V |
+V: El río Nilo pasaba por Mesopotamia. | F | El Nilo está en Egipto.
+V: Las tablillas eran de barro. | V |
+B: Mesopotamia significa tierra entre [ríos]. Estaba entre el [Tigris] y el [Éufrates]. Allí se inventó la escritura [cuneiforme], hecha en tablillas de [barro]. El rey [Hammurabi] escribió un código de leyes.
+A: ¿Por qué eran importantes los ríos en Mesopotamia? | Los ríos eran importantes porque… | Menciona el agua para cultivar o para vivir.
+A: ¿Qué inventaron en Mesopotamia? | En Mesopotamia inventaron… | Nombra la escritura (cuneiforme) o el código de leyes.
+A: ¿Qué hizo Hammurabi? | Hammurabi… | Dice que escribió leyes / un código.
+
+## El antiguo Egipto | 1º | nilo faraón pirámides momias jeroglíficos
+R: El antiguo Egipto creció a orillas del río Nilo. Cada año el Nilo crecía y dejaba la tierra húmeda y fértil, como cuando regás una maceta y la planta crece mejor. El rey se llamaba faraón y era considerado un dios. Construyeron pirámides como tumbas, momificaban a los muertos y escribían con jeroglíficos, que eran dibujos.
+M: ¿Qué río fue clave para Egipto? | El Nilo | El Tigris | El Amazonas | El Uruguay | Sus crecidas hacían fértil la tierra.
+M: ¿Cómo se llamaba el rey de Egipto? | Faraón | Emperador | Presidente | Cacique | Lo consideraban un dios.
+M: ¿Para qué se construían las pirámides? | Como tumbas de los faraones | Como escuelas | Como mercados | Como cuarteles | Allí guardaban el cuerpo del faraón.
+M: ¿Qué eran los jeroglíficos? | Una escritura con dibujos | Un tipo de pirámide | Un río | Una comida | Cada dibujo representaba una idea o un sonido.
+M: ¿Qué pasaba cuando el Nilo crecía? | La tierra quedaba fértil para cultivar | Se secaban los campos | Se terminaba el año | Se iban los faraones | El agua dejaba barro bueno para sembrar.
+M: ¿Qué es una momia? | Un cuerpo conservado después de morir | Un dios egipcio | Un tipo de barco | Una pirámide chica | Los egipcios creían en la vida después de la muerte.
+V: Egipto creció a orillas del río Nilo. | V |
+V: El faraón era considerado un dios. | V |
+V: Las pirámides eran escuelas. | F | Eran tumbas.
+V: Los jeroglíficos son una escritura con dibujos. | V |
+V: Las crecidas del Nilo arruinaban siempre los cultivos. | F | Dejaban la tierra fértil.
+V: Los egipcios momificaban a sus muertos. | V |
+V: Egipto estaba en América. | F | Está en África.
+V: El faraón era el rey de Egipto. | V |
+B: Egipto creció junto al río [Nilo]. El rey se llamaba [faraón]. Las [pirámides] eran tumbas. Escribían con [jeroglíficos] y conservaban los cuerpos como [momias]. Las crecidas dejaban la tierra [fértil].
+A: ¿Por qué el Nilo era importante para Egipto? | El Nilo era importante porque… | Menciona agua, crecidas o tierra fértil para cultivar.
+A: ¿Para qué servían las pirámides? | Las pirámides servían para… | Dice que eran tumbas de los faraones.
+A: ¿Qué eran los jeroglíficos? | Los jeroglíficos eran… | Dice que eran escritura con dibujos.
+
+## La Grecia antigua | 1º | atenas esparta democracia polis olimpiadas
+R: La Grecia antigua estaba formada por ciudades-estado llamadas polis. Cada polis tenía su propio gobierno, como si cada barrio tuviera sus propias reglas. Las más conocidas fueron Atenas y Esparta. En Atenas nació la democracia: los ciudadanos votaban las decisiones. Esparta se dedicaba a la guerra. Los griegos también crearon los Juegos Olímpicos.
+M: ¿Cómo se llamaban las ciudades-estado griegas? | Polis | Aldeas | Provincias | Departamentos | Cada polis tenía su gobierno.
+M: ¿Dónde nació la democracia? | En Atenas | En Esparta | En Egipto | En Roma | Los ciudadanos votaban.
+M: ¿A qué se dedicaba sobre todo Esparta? | A la guerra | Al teatro | A la pesca | Al comercio de libros | Los espartanos se entrenaban desde chicos.
+M: ¿Qué significa democracia? | Gobierno del pueblo | Gobierno de un rey | Gobierno de los dioses | Gobierno del ejército | Demos es pueblo y kratos es poder.
+M: ¿Qué crearon los griegos? | Los Juegos Olímpicos | El fútbol | La televisión | Las pirámides | Se hacían en Olimpia.
+M: ¿Quiénes votaban en Atenas? | Los ciudadanos | Todas las personas, también esclavos | Solo el rey | Solo los niños | Mujeres y esclavos no votaban.
+V: Grecia estaba formada por polis. | V |
+V: La democracia nació en Esparta. | F | Nació en Atenas.
+V: Esparta se dedicaba a la guerra. | V |
+V: En la democracia ateniense votaban los ciudadanos. | V |
+V: Los griegos crearon los Juegos Olímpicos. | V |
+V: Cada polis tenía su propio gobierno. | V |
+V: En Atenas votaban también los esclavos. | F | Los esclavos no votaban.
+V: Democracia quiere decir gobierno del pueblo. | V |
+B: Grecia estaba formada por ciudades llamadas [polis]. En [Atenas] nació la [democracia], donde los [ciudadanos] votaban. [Esparta] se dedicaba a la guerra. Los griegos crearon los Juegos [Olímpicos].
+A: ¿Qué es la democracia? | La democracia es… | Dice que el pueblo o los ciudadanos deciden/votan.
+A: ¿En qué eran diferentes Atenas y Esparta? | Atenas… y Esparta… | Atenas con democracia; Esparta con la guerra.
+A: ¿Qué era una polis? | Una polis era… | Ciudad-estado con su propio gobierno.
+
+## Roma antigua | 1º | república imperio césar senado latín acueductos
+R: Roma empezó como una pequeña ciudad en Italia y llegó a ser un gran imperio. Primero fue una república gobernada por el Senado y luego un imperio con un emperador. Los romanos construyeron caminos, puentes y acueductos para llevar agua, como las cañerías de una casa. Su idioma, el latín, dio origen al español.
+M: ¿Dónde empezó Roma? | En Italia | En Grecia | En Egipto | En España | Era una ciudad pequeña al principio.
+M: ¿Quién gobernaba en la República romana? | El Senado | Un faraón | Un cacique | El pueblo griego | Luego llegó el emperador.
+M: ¿Qué era un acueducto? | Una construcción para llevar agua | Un tipo de barco | Un templo | Una moneda | Funcionaba como una cañería.
+M: ¿Qué idioma hablaban los romanos? | Latín | Inglés | Griego moderno | Árabe | Del latín viene el español.
+M: ¿Quién gobernaba en el Imperio? | El emperador | El Senado solo | Los esclavos | Los ciudadanos de Atenas | En el Imperio mandaba una persona.
+M: ¿Qué construyeron los romanos? | Caminos, puentes y acueductos | Pirámides | Rascacielos | Satélites | Muchas obras todavía existen.
+V: Roma empezó en Italia. | V |
+V: El español viene del latín. | V |
+V: Los acueductos llevaban agua. | V |
+V: En la República mandaba un faraón. | F | Gobernaba el Senado.
+V: Roma llegó a ser un gran imperio. | V |
+V: Los romanos no construían caminos. | F | Construyeron muchos caminos.
+V: En el Imperio gobernaba un emperador. | V |
+V: Los romanos hablaban inglés. | F | Hablaban latín.
+B: Roma empezó en [Italia]. Primero fue una [república] gobernada por el [Senado] y luego un [imperio]. Construyeron [acueductos] para llevar agua. Su idioma era el [latín].
+A: ¿Para qué servían los acueductos? | Los acueductos servían para… | Llevar agua.
+A: ¿Qué diferencia hay entre república e imperio en Roma? | En la república… y en el imperio… | Senado vs emperador.
+A: ¿Por qué el latín es importante para nosotros? | El latín es importante porque… | Dice que el español viene del latín.
+
+## La Edad Media | 2º | feudalismo señor feudal vasallo castillo iglesia siervos
+R: La Edad Media va desde la caída de Roma (año 476) hasta el siglo XV. La tierra estaba en manos de señores feudales que vivían en castillos. Los campesinos, llamados siervos, trabajaban la tierra a cambio de protección, como un trato: yo te cuido y vos trabajás. La Iglesia era muy poderosa.
+M: ¿Con qué hecho empieza la Edad Media? | La caída de Roma | La Revolución Francesa | La llegada a la Luna | La invención de la escritura | Fue en el año 476.
+M: ¿Dónde vivían los señores feudales? | En castillos | En rascacielos | En pirámides | En barcos | El castillo también servía para defenderse.
+M: ¿Qué hacían los siervos? | Trabajaban la tierra del señor | Gobernaban el reino | Escribían leyes | Eran reyes | A cambio recibían protección.
+M: ¿Qué recibían los siervos a cambio de trabajar? | Protección | Mucho dinero | Un castillo | Un título de rey | Era un trato de protección.
+M: ¿Qué institución era muy poderosa? | La Iglesia | La ONU | El Mercosur | La escuela pública | Tenía tierras y mucha influencia.
+M: ¿Cómo se llama el sistema de señores y vasallos? | Feudalismo | Democracia | Capitalismo | República | Se basaba en la tierra y la protección.
+V: La Edad Media empieza con la caída de Roma. | V |
+V: Los señores feudales vivían en castillos. | V |
+V: Los siervos eran los dueños de la tierra. | F | La tierra era del señor.
+V: La Iglesia tenía mucho poder. | V |
+V: Los siervos trabajaban a cambio de protección. | V |
+V: En la Edad Media había democracia como en Atenas. | F |
+V: El sistema se llama feudalismo. | V |
+V: La Edad Media terminó en el año 476. | F | Empezó en el 476.
+B: La Edad Media empieza con la caída de [Roma]. Los señores [feudales] vivían en [castillos]. Los [siervos] trabajaban la tierra a cambio de [protección]. La [Iglesia] era muy poderosa.
+A: ¿Cuál era el trato entre el señor feudal y los siervos? | El trato era que… | Siervos trabajan, señor protege.
+A: ¿Dónde vivían los señores feudales y para qué servía? | Los señores vivían en… | Castillo; defensa/protección.
+A: ¿Qué institución tenía mucho poder en la Edad Media? | En la Edad Media tenía mucho poder… | La Iglesia.
+
+## La Revolución Francesa | 3º | 1789 bastilla luis xvi derechos libertad igualdad fraternidad
+R: En 1789 el pueblo de Francia estaba cansado: pagaba muchos impuestos y tenía hambre, mientras el rey Luis XVI vivía con lujos. Fue como una olla a presión: el enojo subió hasta que explotó. El 14 de julio el pueblo tomó la Bastilla, una prisión del rey. Su lema fue libertad, igualdad y fraternidad.
+M: ¿En qué año empezó la Revolución Francesa? | 1789 | 1810 | 1492 | 1830 | La Bastilla se tomó el 14 de julio de 1789.
+M: ¿Quién era el rey de Francia? | Luis XVI | Napoleón | Artigas | Carlos V | Vivía con lujos.
+M: ¿Qué era la Bastilla? | Una prisión del rey | Un mercado | Una iglesia | Un puerto | Era un símbolo del poder del rey.
+M: En la olla a presión, ¿qué representa la presión? | El enojo del pueblo | La comida del rey | El agua del río | El ejército | El enojo subió hasta explotar.
+M: ¿Cuál fue el lema de la Revolución? | Libertad, igualdad y fraternidad | Orden y progreso | Paz y amor | Patria o muerte | Todavía es el lema de Francia.
+M: ¿Por qué estaba enojado el pueblo? | Pagaba muchos impuestos y tenía hambre | Ganó una guerra | Tenía demasiada comida | El rey era pobre | Mientras el rey vivía con lujos.
+V: El pueblo pagaba muchos impuestos. | V |
+V: El rey vivía en la pobreza. | F | Vivía con lujos.
+V: La Bastilla se tomó el 14 de julio. | V |
+V: La Revolución Francesa pasó en Uruguay. | F | Pasó en Francia.
+V: El lema era libertad, igualdad y fraternidad. | V |
+V: El pueblo tenía hambre. | V |
+V: La Bastilla era una escuela. | F | Era una prisión.
+V: La revolución empezó en 1789. | V |
+B: En [1789] el pueblo de [Francia] tenía [hambre] y pagaba muchos [impuestos]. El rey [Luis XVI] vivía con lujos. El pueblo tomó la [Bastilla].
+A: ¿Por qué decimos que la Revolución fue como una olla a presión? | Fue como una olla a presión porque… | El enojo/malestar fue creciendo hasta explotar.
+A: ¿Por qué estaba enojado el pueblo francés? | El pueblo estaba enojado porque… | Impuestos, hambre o lujos del rey.
+A: ¿Qué pasó el 14 de julio de 1789? | El 14 de julio de 1789… | Tomaron la Bastilla.
+
+## La Revolución Industrial | 3º | máquina de vapor fábricas inglaterra obreros carbón
+R: La Revolución Industrial empezó en Inglaterra a fines del siglo XVIII. Se pasó de hacer las cosas a mano a hacerlas con máquinas en fábricas. La gran invención fue la máquina de vapor, que funcionaba con carbón, como una pava que hierve y empuja la tapa. Muchas personas se fueron del campo a la ciudad para trabajar como obreros.
+M: ¿Dónde empezó la Revolución Industrial? | En Inglaterra | En Uruguay | En Egipto | En China | A fines del siglo XVIII.
+M: ¿Qué gran invento la impulsó? | La máquina de vapor | La computadora | El celular | La rueda | El vapor movía las máquinas.
+M: ¿Con qué funcionaba la máquina de vapor? | Con carbón | Con electricidad solar | Con nafta | Con baterías | El carbón calentaba el agua.
+M: ¿Qué cambió en la forma de trabajar? | Se pasó de hacer a mano a usar máquinas | Se volvió a la caza | Se dejó de trabajar | Se trabajaba solo en el campo | Aparecieron las fábricas.
+M: ¿Cómo se llamaba a quienes trabajaban en las fábricas? | Obreros | Faraones | Siervos | Senadores | Trabajaban muchas horas.
+M: ¿A dónde se mudaron muchas personas? | Del campo a la ciudad | De la ciudad al campo | A la Luna | A los castillos | Las fábricas estaban en las ciudades.
+V: La Revolución Industrial empezó en Inglaterra. | V |
+V: La máquina de vapor funcionaba con carbón. | V |
+V: Con la Revolución Industrial se dejó de usar máquinas. | F |
+V: Muchas personas se fueron a vivir a la ciudad. | V |
+V: Los obreros trabajaban en fábricas. | V |
+V: La máquina de vapor funcionaba con celulares. | F |
+V: Antes muchas cosas se hacían a mano. | V |
+V: Las fábricas estaban en los castillos. | F |
+B: La Revolución Industrial empezó en [Inglaterra]. Se inventó la máquina de [vapor], que usaba [carbón]. Aparecieron las [fábricas] y los [obreros]. Muchos se mudaron del campo a la [ciudad].
+A: ¿Por qué la máquina de vapor es como una pava que hierve? | Se parece a una pava porque… | El agua caliente/vapor empuja o mueve algo.
+A: ¿Qué cambió en el trabajo con la Revolución Industrial? | Con la Revolución Industrial el trabajo… | Máquinas, fábricas, de mano a máquina.
+A: ¿Por qué la gente se mudó a las ciudades? | La gente se mudó porque… | Para trabajar en las fábricas.
+
+## Artigas y la Revolución Oriental | 3º | artigas 1811 las piedras éxodo instrucciones del año xiii banda oriental
+R: José Artigas fue el líder de la Revolución Oriental, que empezó en 1811 en la Banda Oriental, el territorio que hoy es Uruguay. Ganó la batalla de Las Piedras. Cuando tuvo que retirarse, miles de personas lo siguieron en el Éxodo del Pueblo Oriental, como una familia que se muda toda junta. En las Instrucciones del Año XIII pidió libertad e igualdad para las provincias.
+M: ¿Quién lideró la Revolución Oriental? | José Artigas | Luis XVI | Napoleón | Hammurabi | Es el prócer de Uruguay.
+M: ¿Cómo se llamaba el territorio que hoy es Uruguay? | Banda Oriental | Mesopotamia | Polis | Provincia de Buenos Aires | Estaba al este del río Uruguay.
+M: ¿Qué batalla ganó Artigas en 1811? | Las Piedras | La Bastilla | Waterloo | Maratón | Fue el 18 de mayo de 1811.
+M: ¿Qué fue el Éxodo del Pueblo Oriental? | Miles de personas siguieron a Artigas | Una fiesta | Una ley de impuestos | Un barco | Se fueron juntos como una gran familia.
+M: ¿Qué pidió en las Instrucciones del Año XIII? | Libertad e igualdad para las provincias | Un rey para todos | Más impuestos | Volver a España | Fue en 1813.
+M: ¿En qué año empezó la Revolución Oriental? | 1811 | 1789 | 1492 | 1930 | Empezó con el Grito de Asencio.
+V: Artigas lideró la Revolución Oriental. | V |
+V: La Banda Oriental es hoy Uruguay. | V |
+V: Artigas perdió la batalla de Las Piedras. | F | La ganó.
+V: En el Éxodo mucha gente siguió a Artigas. | V |
+V: Las Instrucciones del Año XIII pedían un rey. | F | Pedían libertad e igualdad.
+V: La Revolución Oriental empezó en 1811. | V |
+V: Artigas era el rey de Francia. | F |
+V: El Éxodo fue como una gran mudanza todos juntos. | V |
+B: [Artigas] lideró la revolución en la Banda [Oriental]. En [1811] ganó la batalla de Las [Piedras]. Miles lo siguieron en el [Éxodo]. En las [Instrucciones] del Año XIII pidió libertad e igualdad.
+A: ¿Qué fue el Éxodo del Pueblo Oriental? | El Éxodo fue… | Mucha gente siguió a Artigas / se fue con él.
+A: ¿Qué pidió Artigas en las Instrucciones del Año XIII? | Artigas pidió… | Libertad, igualdad o autonomía para las provincias.
+A: ¿Quién fue José Artigas? | José Artigas fue… | Líder de la Revolución Oriental / prócer.

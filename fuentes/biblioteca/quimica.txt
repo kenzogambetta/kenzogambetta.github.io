@@ -1,0 +1,131 @@
+@materia Química
+@acs-temario La materia y sus propiedades; Estados de la materia y cambios de estado; Mezclas homogéneas y heterogéneas; Soluciones: soluto y solvente; Métodos de separación; El átomo; La tabla periódica; Cambios físicos y químicos
+@acs-area Reconocer las propiedades y estados de la materia; Diferenciar sustancias y mezclas; Comprender la estructura básica del átomo; Distinguir cambios físicos y químicos en situaciones cotidianas
+@acs-adaptados Identificar el estado de la materia de objetos cotidianos; Reconocer si una mezcla es homogénea o heterogénea a partir de ejemplos de cocina; Nombrar soluto y solvente en una solución conocida; Ubicar protones, neutrones y electrones en un dibujo del átomo; Clasificar ejemplos de cambios físicos y químicos con apoyo
+@acs-estrategias Consignas cortas y de a una; Ejemplos de la cocina como anclaje en todas las actividades; Dibujos y esquemas rotulados; Preguntas de reconocimiento y clasificación; Opción de respuesta oral; Tiempo extra
+
+## Estados de la materia | 1º | sólido líquido gaseoso fusión evaporación hielo
+R: La materia puede estar en tres estados: sólido, líquido y gaseoso. El agua es el mejor ejemplo: el hielo es sólido, el agua de la canilla es líquida y el vapor de la olla es gas. Si calentamos el hielo se derrite (fusión); si calentamos el agua se evapora (evaporación). Si enfriamos el vapor, vuelve a ser líquido (condensación).
+M: ¿Cuáles son los tres estados de la materia? | Sólido, líquido y gaseoso | Frío, tibio y caliente | Grande, mediano y chico | Duro, blando y suave | El agua puede estar en los tres.
+M: ¿En qué estado está el hielo? | Sólido | Líquido | Gaseoso | Ninguno | Tiene forma propia.
+M: ¿Qué pasa cuando calentamos el hielo? | Se derrite | Se evapora enseguida | Se vuelve piedra | No cambia | Ese cambio se llama fusión.
+M: ¿Qué es el vapor de la olla? | Agua en estado gaseoso | Humo de fuego | Hielo | Aceite | Es agua evaporada.
+M: ¿Cómo se llama el paso de líquido a gas? | Evaporación | Fusión | Solidificación | Mezcla | Pasa cuando hierve el agua.
+M: ¿Qué pasa si enfriamos el vapor? | Vuelve a ser líquido | Se vuelve hielo enseguida | Desaparece | Se vuelve fuego | Se llama condensación, como las gotitas en la tapa.
+V: El hielo es agua en estado sólido. | V |
+V: El vapor es agua en estado gaseoso. | V |
+V: Al calentar el hielo, se derrite. | V |
+V: La evaporación es pasar de sólido a líquido. | F | Es pasar de líquido a gas.
+V: El agua de la canilla es líquida. | V |
+V: La materia tiene cinco estados comunes. | F | En la vida diaria vemos tres.
+V: Las gotitas en la tapa de la olla son condensación. | V |
+V: La fusión es cuando el hielo se derrite. | V |
+B: El [hielo] es sólido, el agua es [líquida] y el vapor es [gas]. Cuando el hielo se derrite hay [fusión]. Cuando el agua hierve hay [evaporación]. Las gotitas en la tapa son [condensación].
+A: ¿Qué pasa con el agua cuando la calentamos en una olla? | Cuando calentamos el agua… | Se evapora / se hace vapor / hierve.
+A: Nombrá los tres estados con el ejemplo del agua. | El agua es sólida cuando… | Hielo, agua líquida y vapor.
+A: ¿Qué es la fusión? | La fusión es… | Cuando un sólido se derrite / pasa a líquido.
+
+## Mezclas homogéneas y heterogéneas | 1º | mezcla homogénea heterogénea fases
+R: Una mezcla es juntar dos o más sustancias. Si no se distinguen las partes, es homogénea: el agua con azúcar bien revuelta se ve igual en todos lados. Si se ven las partes, es heterogénea: en una ensalada o en agua con aceite se ven los ingredientes separados.
+M: ¿Qué es una mezcla? | Juntar dos o más sustancias | Una sola sustancia pura | Un tipo de átomo | Un estado de la materia | Como cocinar con ingredientes.
+M: ¿Cómo es una mezcla homogénea? | No se distinguen las partes | Se ven las partes | Siempre es sólida | Siempre tiene aceite | Se ve igual en todos lados.
+M: El agua con azúcar bien revuelta es una mezcla… | Homogénea | Heterogénea | Sólida | Pura | No se ve el azúcar.
+M: ¿Qué mezcla es heterogénea? | Una ensalada | Agua con sal disuelta | Jugo en polvo bien mezclado | Aire | Se ven los ingredientes.
+M: El agua con aceite es una mezcla… | Heterogénea | Homogénea | Pura | Gaseosa | El aceite queda arriba.
+M: ¿Qué tienen las mezclas heterogéneas? | Partes que se ven | Una sola parte | Solo líquidos | Solo gases | Se llaman fases.
+V: En una mezcla homogénea no se ven las partes. | V |
+V: La ensalada es una mezcla homogénea. | F | Es heterogénea.
+V: El agua con aceite es heterogénea. | V |
+V: El agua con azúcar revuelta es homogénea. | V |
+V: Una mezcla tiene dos o más sustancias. | V |
+V: En una mezcla heterogénea se ven las partes. | V |
+V: El agua con aceite se mezcla y no se distingue. | F | El aceite queda separado.
+V: Cocinar una ensalada es hacer una mezcla. | V |
+B: Una [mezcla] junta dos o más sustancias. Si no se ven las partes es [homogénea], como agua con [azúcar]. Si se ven es [heterogénea], como una [ensalada] o agua con [aceite].
+A: ¿Por qué la ensalada es una mezcla heterogénea? | La ensalada es heterogénea porque… | Se ven las partes/ingredientes.
+A: Da un ejemplo de mezcla homogénea de la cocina. | Un ejemplo es… | Agua con azúcar/sal, jugo, café, mate, etc.
+A: ¿Qué diferencia hay entre homogénea y heterogénea? | En la homogénea… y en la heterogénea… | Se ven o no se ven las partes.
+
+## Soluto y solvente | 1º | solución soluto solvente disolver concentración
+R: Una solución es una mezcla homogénea. Tiene dos partes: el solvente, que es lo que hay en mayor cantidad y disuelve, y el soluto, que es lo que se disuelve. En el mate cocido con azúcar, el agua es el solvente y el azúcar es el soluto. Si ponés más azúcar, queda más concentrado (más dulce).
+M: ¿Qué es una solución? | Una mezcla homogénea | Una mezcla con partes que se ven | Un sólido puro | Un átomo | Como agua con azúcar.
+M: En agua con azúcar, ¿cuál es el solvente? | El agua | El azúcar | La taza | La cuchara | El agua disuelve el azúcar.
+M: En agua con azúcar, ¿cuál es el soluto? | El azúcar | El agua | La taza | El calor | Es lo que se disuelve.
+M: ¿Qué es el solvente? | Lo que está en mayor cantidad y disuelve | Lo que se disuelve | Lo que flota | Lo que se ve | Suele ser el agua.
+M: ¿Qué pasa si ponés más azúcar? | Queda más concentrado | Queda menos dulce | Se vuelve heterogéneo siempre | Desaparece el agua | Concentrado es que tiene más soluto.
+M: ¿Cuál es un ejemplo de solución? | Agua con sal disuelta | Agua con piedras | Arena con agua | Ensalada | No se ve la sal.
+V: Una solución es una mezcla homogénea. | V |
+V: El soluto es lo que disuelve. | F | El solvente es lo que disuelve.
+V: En el mate cocido con azúcar, el azúcar es el soluto. | V |
+V: El agua suele ser el solvente. | V |
+V: Más soluto hace la solución más concentrada. | V |
+V: Arena con agua es una solución. | F | Se ve la arena: es heterogénea.
+V: El solvente está en mayor cantidad. | V |
+V: La sal se puede disolver en agua. | V |
+B: Una [solución] es una mezcla homogénea. El [solvente] disuelve y el [soluto] se disuelve. En agua con azúcar, el [agua] es el solvente y el [azúcar] es el soluto. Con más azúcar queda más [concentrado].
+A: En el mate cocido con azúcar, ¿cuál es el soluto y cuál el solvente? | El soluto es… y el solvente es… | Azúcar soluto, agua solvente.
+A: ¿Qué quiere decir que una solución está concentrada? | Está concentrada cuando… | Tiene mucho soluto / más azúcar.
+A: ¿Qué es una solución? | Una solución es… | Mezcla homogénea / soluto disuelto en solvente.
+
+## El átomo | 2º | protones neutrones electrones núcleo carga
+R: Todo lo que nos rodea está hecho de átomos, partículas tan chicas que no se ven. Un átomo es como un sistema solar en miniatura: en el centro está el núcleo, con protones (carga positiva) y neutrones (sin carga), y alrededor giran los electrones (carga negativa).
+M: ¿De qué está hecha la materia? | De átomos | De células siempre | De luz | De sonido | Hasta el aire tiene átomos.
+M: ¿Qué hay en el núcleo del átomo? | Protones y neutrones | Solo electrones | Agua | Células | El núcleo está en el centro.
+M: ¿Qué carga tienen los protones? | Positiva | Negativa | Ninguna | Doble | Se marcan con un +.
+M: ¿Qué partículas giran alrededor del núcleo? | Los electrones | Los protones | Los neutrones | Las células | Como planetas alrededor del sol.
+M: ¿Qué carga tienen los neutrones? | No tienen carga | Positiva | Negativa | Muy fuerte | Son neutros.
+M: En el ejemplo del sistema solar, ¿qué es el sol? | El núcleo | El electrón | El neutrón | La célula | Está en el centro.
+V: Todo está hecho de átomos. | V |
+V: Los electrones están en el núcleo. | F | Giran alrededor del núcleo.
+V: Los protones tienen carga positiva. | V |
+V: Los neutrones no tienen carga. | V |
+V: Los electrones tienen carga negativa. | V |
+V: Los átomos se ven a simple vista. | F | Son demasiado chicos.
+V: El núcleo está en el centro del átomo. | V |
+V: El átomo se parece a un sistema solar en miniatura. | V |
+B: La materia está hecha de [átomos]. En el [núcleo] hay [protones] y [neutrones]. Alrededor giran los [electrones], que tienen carga [negativa].
+A: ¿Por qué el átomo se parece a un sistema solar? | Se parece porque… | Núcleo al centro y electrones girando alrededor.
+A: ¿Qué partículas tiene el átomo? | El átomo tiene… | Nombra protones, neutrones y/o electrones.
+A: ¿Dónde están los protones y neutrones? | Los protones y neutrones están… | En el núcleo / en el centro.
+
+## Cambios físicos y químicos | 1º | cambio físico cambio químico reacción nueva sustancia
+R: En un cambio físico la sustancia sigue siendo la misma: el hielo que se derrite sigue siendo agua, el papel cortado sigue siendo papel. En un cambio químico se forma una sustancia nueva: cuando se quema una tostada o se hace un huevo frito, ya no se puede volver atrás.
+M: ¿Qué pasa en un cambio físico? | La sustancia sigue siendo la misma | Se forma una sustancia nueva | Todo desaparece | Siempre hay fuego | El hielo derretido sigue siendo agua.
+M: ¿Qué pasa en un cambio químico? | Se forma una sustancia nueva | Nada cambia | Solo cambia la forma | Solo cambia el tamaño | No se puede volver atrás.
+M: Derretir hielo es un cambio… | Físico | Químico | Nuclear | Imposible | Sigue siendo agua.
+M: Quemar una tostada es un cambio… | Químico | Físico | Sin cambio | De estado | Se forma algo nuevo.
+M: Cortar papel es un cambio… | Físico | Químico | Biológico | Mágico | Sigue siendo papel.
+M: Freír un huevo es un cambio… | Químico | Físico | Reversible | De estado solamente | No vuelve a ser crudo.
+V: Derretir hielo es un cambio físico. | V |
+V: Quemar papel es un cambio físico. | F | Es químico.
+V: En un cambio químico se forma algo nuevo. | V |
+V: Cortar papel es un cambio químico. | F | Es físico.
+V: Freír un huevo es un cambio químico. | V |
+V: En un cambio físico la sustancia sigue igual. | V |
+V: Una tostada quemada puede volver a ser pan blando. | F |
+V: Romper un vaso es un cambio físico. | V |
+B: En un cambio [físico] la sustancia sigue igual, como el [hielo] derretido. En un cambio [químico] se forma una sustancia [nueva], como la [tostada] quemada o el [huevo] frito.
+A: ¿Por qué freír un huevo es un cambio químico? | Es químico porque… | Se forma algo nuevo / no se puede volver atrás.
+A: Da un ejemplo de cambio físico. | Un ejemplo de cambio físico es… | Derretir hielo, cortar papel, romper, doblar, etc.
+A: ¿Qué diferencia hay entre cambio físico y químico? | En el cambio físico… y en el químico… | Misma sustancia vs sustancia nueva.
+
+## La tabla periódica | 2º | elementos símbolos oxígeno hidrógeno carbono metales
+R: La tabla periódica ordena todos los elementos químicos, como un estante bien ordenado de la cocina. Cada elemento tiene un símbolo de una o dos letras: H es hidrógeno, O es oxígeno, C es carbono, Na es sodio y Fe es hierro. El agua está formada por hidrógeno y oxígeno: H2O.
+M: ¿Qué ordena la tabla periódica? | Los elementos químicos | Los planetas | Los animales | Las comidas | Como un estante ordenado.
+M: ¿Qué símbolo tiene el oxígeno? | O | Ox | H | C | Es una sola letra.
+M: ¿Qué elemento es H? | Hidrógeno | Hierro | Helio | Oro | Es el más liviano.
+M: ¿De qué está formada el agua? | Hidrógeno y oxígeno | Carbono y hierro | Sodio y cloro | Oro y plata | Por eso es H2O.
+M: ¿Qué símbolo tiene el hierro? | Fe | Hi | H | Ir | Viene del latín ferrum.
+M: ¿Cuántas letras tiene un símbolo químico? | Una o dos | Siempre cinco | Ninguna | Diez | La primera va en mayúscula.
+V: La tabla periódica ordena los elementos. | V |
+V: El símbolo del oxígeno es O. | V |
+V: El agua es H2O. | V |
+V: El símbolo del hierro es Hi. | F | Es Fe.
+V: C es el símbolo del carbono. | V |
+V: La tabla periódica ordena animales. | F |
+V: Na es el símbolo del sodio. | V |
+V: El agua tiene hidrógeno y oxígeno. | V |
+B: La tabla [periódica] ordena los [elementos]. H es [hidrógeno], O es [oxígeno] y Fe es [hierro]. El agua es [H2O].
+A: ¿Por qué la tabla periódica es como un estante ordenado? | Es como un estante porque… | Ordena los elementos.
+A: ¿De qué está formada el agua? | El agua está formada por… | Hidrógeno y oxígeno.
+A: ¿Qué es un símbolo químico? | Un símbolo químico es… | Una o dos letras que representan un elemento.

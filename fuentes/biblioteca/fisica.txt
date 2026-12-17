@@ -1,0 +1,131 @@
+@materia Física
+@acs-temario Movimiento y velocidad; Fuerzas; Energía y sus transformaciones; Circuitos eléctricos; Conductores y aislantes; El sonido; La luz; Calor y temperatura
+@acs-area Describir fenómenos físicos de la vida cotidiana; Relacionar magnitudes físicas con sus unidades; Comprender transformaciones de energía; Realizar experiencias sencillas y registrar resultados
+@acs-adaptados Reconocer ejemplos de fuerza, movimiento y energía en situaciones cotidianas; Calcular velocidad en problemas de un paso con apoyo de la fórmula escrita; Identificar las partes de un circuito simple en un dibujo; Clasificar materiales en conductores y aislantes; Explicar con un inicio de frase una transformación de energía
+@acs-estrategias Consignas cortas y de a una; Ejemplos de la vida diaria y experiencias concretas; Fórmulas y unidades escritas a la vista; Problemas de un solo paso; Opción de respuesta oral; Tiempo extra y uso de calculadora
+
+## Velocidad | 2º | velocidad distancia tiempo km/h movimiento
+R: La velocidad dice qué tan rápido se mueve algo: cuánta distancia recorre en un tiempo. Se calcula dividiendo la distancia por el tiempo: v = d ÷ t. Si un ómnibus recorre 60 km en 1 hora, va a 60 km/h. Si recorre 120 km en 2 horas, también va a 60 km/h.
+M: ¿Qué dice la velocidad? | Qué tan rápido se mueve algo | Cuánto pesa algo | De qué color es | Qué temperatura tiene | Es distancia en un tiempo.
+M: ¿Cómo se calcula la velocidad? | Distancia dividido tiempo | Distancia por tiempo | Tiempo menos distancia | Distancia más tiempo | v = d ÷ t.
+M: Un ómnibus recorre 60 km en 1 hora. ¿A qué velocidad va? | 60 km/h | 1 km/h | 600 km/h | 6 km/h | 60 ÷ 1 = 60.
+M: Recorre 120 km en 2 horas. ¿A qué velocidad va? | 60 km/h | 240 km/h | 120 km/h | 2 km/h | 120 ÷ 2 = 60.
+M: ¿En qué unidad se mide la velocidad del ómnibus? | km/h | kg | litros | grados | Kilómetros por hora.
+M: Una bici recorre 30 km en 2 horas. ¿A qué velocidad va? | 15 km/h | 60 km/h | 32 km/h | 28 km/h | 30 ÷ 2 = 15.
+V: La velocidad es distancia dividido tiempo. | V |
+V: 60 km en 1 hora es 60 km/h. | V |
+V: La velocidad se mide en kilogramos. | F | Se mide en km/h o m/s.
+V: 120 km en 2 horas es 60 km/h. | V |
+V: Más velocidad es recorrer más distancia en el mismo tiempo. | V |
+V: 30 km en 2 horas es 60 km/h. | F | Es 15 km/h.
+V: km/h quiere decir kilómetros por hora. | V |
+V: Un auto quieto tiene velocidad cero. | V |
+B: La [velocidad] dice qué tan rápido se mueve algo. Se calcula dividiendo la [distancia] por el [tiempo]. Un ómnibus que hace [60] km en una [hora] va a 60 [km/h].
+A: ¿Cómo calculás la velocidad del ómnibus? | Para calcular la velocidad… | Divide distancia por tiempo (60 ÷ 1).
+A: ¿Qué quiere decir 60 km/h? | 60 km/h quiere decir… | Recorre 60 km en una hora.
+A: ¿Qué necesitás saber para calcular una velocidad? | Necesito saber… | Distancia y tiempo.
+
+## Las fuerzas | 2º | fuerza empujar tirar newton peso rozamiento
+R: Una fuerza es un empujón o un tirón. Las fuerzas pueden mover un objeto, frenarlo o cambiarle la forma. Cuando empujás un carrito del súper, hacés fuerza. El peso es la fuerza con que la Tierra nos atrae. El rozamiento es la fuerza que frena, como cuando una pelota se va parando en el pasto. Se mide en newtons (N).
+M: ¿Qué es una fuerza? | Un empujón o un tirón | Un color | Una temperatura | Un sonido | Puede mover o frenar.
+M: ¿Qué puede hacer una fuerza? | Mover, frenar o deformar un objeto | Cambiar el color | Hacer que algo tenga olor | Nada | Por ejemplo, aplastar una lata.
+M: ¿Qué es el peso? | La fuerza con que la Tierra nos atrae | Lo alto que somos | Lo rápido que vamos | Un tipo de energía | Por eso las cosas caen.
+M: ¿Qué hace el rozamiento? | Frena | Acelera siempre | Ilumina | Calienta el agua | La pelota se para en el pasto.
+M: ¿En qué unidad se miden las fuerzas? | Newton | Metro | Litro | Grado | Se escribe N.
+M: Empujar un carrito del súper es… | Hacer una fuerza | Hacer una mezcla | Hacer un circuito | Hacer fotosíntesis | Lo empujás para moverlo.
+V: Una fuerza es un empujón o un tirón. | V |
+V: El rozamiento ayuda a que las cosas aceleren siempre. | F | El rozamiento frena.
+V: El peso es una fuerza. | V |
+V: Las fuerzas se miden en newtons. | V |
+V: Una fuerza puede cambiar la forma de un objeto. | V |
+V: Empujar un carrito no es una fuerza. | F |
+V: La pelota se frena en el pasto por el rozamiento. | V |
+V: La Tierra nos atrae con el peso. | V |
+B: Una [fuerza] es un empujón o un [tirón]. El [peso] es la fuerza con que nos atrae la [Tierra]. El [rozamiento] frena. Las fuerzas se miden en [newtons].
+A: ¿Por qué la pelota se va parando en el pasto? | La pelota se para porque… | Rozamiento / fuerza que frena.
+A: ¿Qué puede hacer una fuerza? | Una fuerza puede… | Mover, frenar o deformar.
+A: ¿Qué es el peso? | El peso es… | Fuerza con que la Tierra atrae.
+
+## La energía | 2º | energía transformación eléctrica térmica luminosa movimiento
+R: La energía es lo que permite que las cosas funcionen o se muevan. La energía no se crea ni se destruye: se transforma. Una tostadora transforma energía eléctrica en energía térmica (calor). Una lamparita transforma energía eléctrica en luz. Al andar en bici, la energía de los alimentos se transforma en movimiento.
+M: ¿Qué es la energía? | Lo que permite que las cosas funcionen o se muevan | Un tipo de comida | Un color | Un líquido | Está en todos lados.
+M: ¿Qué pasa con la energía? | Se transforma | Se destruye | Desaparece | Se crea de la nada | Cambia de una forma a otra.
+M: La tostadora transforma energía eléctrica en… | Calor | Sonido solamente | Movimiento | Agua | Calienta el pan.
+M: La lamparita transforma energía eléctrica en… | Luz | Comida | Viento | Frío | También da algo de calor.
+M: Al andar en bici, ¿qué energía usás? | La de los alimentos | La de la lamparita | La del enchufe | Ninguna | Se transforma en movimiento.
+M: ¿Qué es la energía térmica? | Calor | Luz | Sonido | Movimiento | La de la tostadora.
+V: La energía se transforma. | V |
+V: La tostadora transforma electricidad en calor. | V |
+V: La energía se puede destruir. | F | Solo se transforma.
+V: La lamparita da luz. | V |
+V: Los alimentos nos dan energía. | V |
+V: La energía térmica es luz. | F | Es calor.
+V: Andar en bici usa energía. | V |
+V: Un ventilador transforma electricidad en movimiento. | V |
+B: La [energía] no se crea ni se destruye: se [transforma]. La [tostadora] da calor. La [lamparita] da [luz]. Los [alimentos] nos dan energía para movernos.
+A: ¿Qué transformación de energía hace una tostadora? | La tostadora transforma… | Eléctrica en térmica/calor.
+A: ¿Qué quiere decir que la energía se transforma? | Quiere decir que… | Cambia de una forma a otra / no desaparece.
+A: Da un ejemplo de energía de la vida diaria. | Un ejemplo es… | Cualquier aparato o actividad con su energía.
+
+## Circuitos eléctricos | 3º | pila cable lamparita interruptor circuito cerrado abierto
+R: Un circuito eléctrico es un camino cerrado por donde pasa la corriente. Un circuito simple tiene una pila (da la energía), cables (el camino) y una lamparita (usa la energía). El interruptor es como una puerta: si está cerrado, la corriente pasa y la luz prende; si está abierto, la corriente no pasa y la luz se apaga.
+M: ¿Qué es un circuito eléctrico? | Un camino cerrado por donde pasa la corriente | Un tipo de pila | Una lamparita rota | Un enchufe solo | La corriente da la vuelta.
+M: ¿Qué hace la pila? | Da la energía | Usa la energía | Corta la corriente | Da luz | Es la fuente.
+M: ¿Para qué sirven los cables? | Son el camino de la corriente | Dan luz | Guardan energía | Hacen sonido | Unen las partes.
+M: ¿Qué es el interruptor? | Una puerta que deja o no pasar la corriente | Una pila | Una lamparita | Un cable roto | Prende y apaga.
+M: ¿Qué pasa si el circuito está abierto? | La corriente no pasa y la luz se apaga | La luz prende más fuerte | La pila explota | No cambia nada | El camino está cortado.
+M: ¿Qué hace la lamparita en el circuito? | Usa la energía y da luz | Da la energía | Corta el circuito | Guarda la corriente | Es el receptor.
+V: La pila da la energía al circuito. | V |
+V: Con el circuito abierto la luz prende. | F | Se apaga.
+V: Los cables son el camino de la corriente. | V |
+V: El interruptor funciona como una puerta. | V |
+V: Un circuito es un camino cerrado. | V |
+V: La lamparita da la energía. | F | La usa.
+V: Con el interruptor cerrado pasa la corriente. | V |
+V: Un circuito simple tiene pila, cables y lamparita. | V |
+B: Un [circuito] es un camino [cerrado]. La [pila] da energía, los [cables] son el camino y la [lamparita] da luz. El [interruptor] prende y apaga.
+A: ¿Por qué el interruptor es como una puerta? | Es como una puerta porque… | Deja o no deja pasar la corriente.
+A: ¿Qué pasa si se corta un cable? | Si se corta un cable… | El circuito se abre / la luz se apaga.
+A: Nombrá las partes de un circuito simple. | Un circuito simple tiene… | Pila, cables, lamparita (e interruptor).
+
+## Conductores y aislantes | 3º | conductor aislante metal plástico madera electricidad calor
+R: Los conductores dejan pasar la electricidad o el calor; los aislantes no. Los metales, como el cobre de los cables o una cuchara de acero, son buenos conductores. El plástico, la madera y la goma son aislantes. Por eso el mango de la sartén es de plástico o madera: para no quemarnos.
+M: ¿Qué hace un conductor? | Deja pasar la electricidad o el calor | No deja pasar nada | Da luz | Hace sonido | Los metales son conductores.
+M: ¿Qué hace un aislante? | No deja pasar la electricidad o el calor | Deja pasar todo | Da energía | Se derrite | El plástico es aislante.
+M: ¿Cuál es un buen conductor? | El cobre | El plástico | La madera | La goma | Por eso los cables son de cobre.
+M: ¿Cuál es un aislante? | La goma | El hierro | El cobre | El aluminio | Las botas de goma aíslan.
+M: ¿Por qué el mango de la sartén es de plástico o madera? | Para no quemarnos | Para que pese más | Para que dé luz | Porque es más lindo | Son aislantes del calor.
+M: ¿De qué están cubiertos los cables? | De plástico | De cobre | De agua | De papel mojado | El plástico aísla.
+V: Los metales son buenos conductores. | V |
+V: La madera es un buen conductor de la electricidad. | F | Es aislante.
+V: Los cables tienen cobre adentro. | V |
+V: El plástico es aislante. | V |
+V: El mango de la sartén es aislante para no quemarnos. | V |
+V: La goma conduce muy bien la electricidad. | F | Es aislante.
+V: Una cuchara de metal se calienta en la sopa. | V | Porque el metal conduce el calor.
+V: Los aislantes no dejan pasar el calor. | V |
+B: Los [conductores] dejan pasar la electricidad y el calor, como el [cobre] y los [metales]. Los [aislantes] no, como el [plástico] y la [madera].
+A: ¿Por qué la cuchara de metal se calienta en la sopa caliente? | La cuchara se calienta porque… | El metal es conductor del calor.
+A: ¿Por qué los cables están cubiertos de plástico? | Están cubiertos de plástico porque… | El plástico es aislante / para no electrocutarse.
+A: Da un ejemplo de conductor y uno de aislante. | Un conductor es… y un aislante es… | Metal/cobre y plástico/madera/goma.
+
+## El sonido | 2º | vibración ondas eco aire volumen
+R: El sonido se produce cuando algo vibra, como la cuerda de una guitarra. Esa vibración viaja por el aire en forma de ondas, como las ondas que se forman al tirar una piedra al agua, y llega a nuestros oídos. El sonido necesita un medio para viajar: en el espacio, sin aire, no hay sonido. El eco es el sonido que rebota.
+M: ¿Cómo se produce el sonido? | Cuando algo vibra | Cuando algo se enfría | Cuando hay luz | Cuando algo se derrite | Como la cuerda de la guitarra.
+M: ¿Cómo viaja el sonido? | En ondas por el aire | En línea por cables | Solo por el agua de lluvia | No viaja | Como ondas en el agua.
+M: ¿Qué es el eco? | El sonido que rebota | Un sonido muy bajo | Una luz | Un tipo de guitarra | Rebota en una pared o montaña.
+M: ¿Por qué no hay sonido en el espacio? | Porque no hay aire | Porque hace frío | Porque es oscuro | Porque está lejos | El sonido necesita un medio.
+M: ¿Qué vibra en una guitarra? | Las cuerdas | La madera solamente | El aire de afuera | Nada | Al tocarlas, vibran.
+M: ¿A dónde llega el sonido? | A nuestros oídos | A nuestros ojos | A nuestra nariz | A la boca | El oído capta las ondas.
+V: El sonido se produce cuando algo vibra. | V |
+V: En el espacio se escucha todo muy fuerte. | F | Sin aire no hay sonido.
+V: El sonido viaja en ondas. | V |
+V: El eco es un sonido que rebota. | V |
+V: Las cuerdas de la guitarra vibran. | V |
+V: El sonido no necesita aire ni otro medio. | F |
+V: El oído capta el sonido. | V |
+V: Las ondas del sonido se parecen a las ondas en el agua. | V |
+B: El sonido se produce cuando algo [vibra], como la [guitarra]. Viaja en [ondas] por el [aire] hasta los [oídos]. El [eco] es un sonido que rebota.
+A: ¿Cómo se produce el sonido en una guitarra? | En una guitarra el sonido se produce… | Las cuerdas vibran.
+A: ¿Por qué en el espacio no hay sonido? | En el espacio no hay sonido porque… | No hay aire / medio.
+A: ¿Qué es el eco? | El eco es… | Sonido que rebota.

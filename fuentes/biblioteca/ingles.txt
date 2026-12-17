@@ -1,0 +1,110 @@
+@materia Inglés
+@acs-temario Greetings and personal information; Verb to be; Present simple and daily routines; There is / there are; Food and likes; Past simple; Can for ability
+@acs-area Comprender y producir textos orales y escritos breves en inglés (nivel A1-A2); Usar estructuras gramaticales básicas; Ampliar el vocabulario de la vida cotidiana; Participar en intercambios orales simples
+@acs-adaptados Reconocer saludos y presentaciones en diálogos breves; Elegir la forma correcta del verbo to be en oraciones cortas; Relacionar acciones de la rutina con imágenes; Completar oraciones con un banco de palabras; Responder oralmente preguntas personales simples
+@acs-estrategias Consignas en español y ejemplos en inglés; Vocabulario con imágenes; Frases modelo para copiar y completar; Preguntas de reconocimiento; Opción de respuesta oral; Tiempo extra
+
+## Verb to be | 1º | am is are i you he she they
+R: El verbo "to be" significa ser o estar. Tiene tres formas en presente: "am" con I (I am Juan), "is" con he, she, it (She is my sister) y "are" con you, we, they (They are happy). Pensalo como una llave que cambia según la puerta: I va con am, he y she van con is, y you, we y they van con are.
+M: I ___ a student. | am | is | are | be | I siempre va con am.
+M: She ___ my sister. | is | am | are | be | She va con is.
+M: They ___ happy. | are | is | am | be | They va con are.
+M: ¿Qué significa "to be"? | Ser o estar | Tener | Comer | Ir | I am = yo soy / yo estoy.
+M: He ___ from Uruguay. | is | are | am | be | He va con is.
+M: We ___ friends. | are | is | am | be | We va con are.
+V: "I is happy" está bien escrito. | F | Es "I am happy".
+V: "She is my sister" está bien escrito. | V |
+V: "They are happy" está bien escrito. | V |
+V: "To be" significa ser o estar. | V |
+V: "We is friends" está bien escrito. | F | Es "We are friends".
+V: He va con is. | V |
+V: You va con are. | V |
+V: "I am Juan" quiere decir "yo soy Juan". | V |
+B: El verbo to be significa ser o [estar]. Con I usamos [am], con she usamos [is] y con they usamos [are]. "I am Juan" quiere decir yo [soy] Juan. "She is my [sister]" es ella es mi hermana.
+A: Escribí una oración sobre vos con "I am". | I am… | Oración correcta con I am.
+A: ¿Por qué decimos "She is" y no "She are"? | Decimos she is porque… | She (he, it) va con is.
+A: Traducí: "They are happy". | Quiere decir… | Ellos/ellas están felices/contentos.
+
+## Daily routine (present simple) | 1º | wake up have breakfast go to school every day
+R: Para hablar de la rutina usamos el presente simple: I wake up at 7 (me despierto a las 7), I have breakfast (desayuno), I go to school (voy al liceo). Con he o she el verbo lleva una -s: She goes to school, He wakes up at 8. Es como una regla de la casa: con he y she, se agrega la -s.
+M: ¿Qué significa "I wake up at 7"? | Me despierto a las 7 | Me acuesto a las 7 | Como a las 7 | Juego a las 7 | Wake up es despertarse.
+M: ¿Qué significa "I have breakfast"? | Desayuno | Almuerzo | Ceno | Duermo | Breakfast es el desayuno.
+M: She ___ to school. | goes | go | going | gos | Con she se agrega -s (goes).
+M: He ___ up at 8. | wakes | wake | waking | woke up | Con he se agrega -s.
+M: ¿Para qué se usa el presente simple? | Para hablar de rutinas | Para hablar del pasado | Para el futuro lejano | Para dar órdenes | Lo que hacés todos los días.
+M: I ___ to school every day. | go | goes | going | gone | Con I no se agrega -s.
+V: "I wake up at 7" significa me despierto a las 7. | V |
+V: "She go to school" está bien. | F | Es "She goes to school".
+V: El presente simple sirve para rutinas. | V |
+V: Con he se agrega -s al verbo. | V |
+V: "Breakfast" es la cena. | F | Es el desayuno.
+V: "I go to school" significa voy al liceo. | V |
+V: "He wakes up at 8" está bien escrito. | V |
+V: Con I el verbo lleva -s. | F | Con I no lleva -s.
+B: Para la rutina usamos el presente [simple]. "I [wake] up at 7" es me despierto a las 7. "I have [breakfast]" es desayuno. Con she se agrega [-s]: She [goes] to school. Con [I] no se agrega.
+A: Escribí una cosa que hacés todos los días, en inglés. | Every day I… | Oración en presente simple.
+A: ¿Por qué decimos "She goes" y no "She go"? | Porque… | Con she/he se agrega -s.
+A: Traducí: "I have breakfast at 8". | Quiere decir… | Desayuno a las 8.
+
+## There is / there are | 1º | there is there are hay singular plural
+R: "There is" y "there are" significan "hay". Usamos "there is" para una sola cosa: There is a cat in the kitchen (hay un gato en la cocina). Usamos "there are" para varias: There are two chairs (hay dos sillas). Una sola cosa: is. Muchas cosas: are.
+M: ¿Qué significa "there is"? | Hay (una cosa) | Hay muchas cosas | Es | Tengo | Para singular.
+M: There ___ a cat in the kitchen. | is | are | am | be | Un solo gato.
+M: There ___ two chairs. | are | is | am | be | Dos sillas: plural.
+M: ¿Qué significa "There are two chairs"? | Hay dos sillas | Hay una silla | Son dos gatos | Tengo dos sillas | Chairs es sillas.
+M: There ___ three books on the table. | are | is | am | be | Varios libros.
+M: There ___ an apple. | is | are | am | be | Una manzana.
+V: "There is" se usa para una sola cosa. | V |
+V: "There is two chairs" está bien. | F | Es "There are two chairs".
+V: "There are" significa hay, para varias cosas. | V |
+V: "There is a cat" significa hay un gato. | V |
+V: "There are an apple" está bien. | F | Es "There is an apple".
+V: "Chairs" significa sillas. | V |
+V: "There are three books" está bien escrito. | V |
+V: "Kitchen" significa cocina. | V |
+B: "There is" y "there are" significan [hay]. Para una cosa usamos there [is]: There is a [cat]. Para varias usamos there [are]: There are two [chairs]. "Kitchen" es [cocina].
+A: Escribí qué hay en tu cuarto usando "there is". | There is… | Oración con there is + singular.
+A: ¿Cuándo usamos "there are"? | Usamos there are cuando… | Para varias cosas / plural.
+A: Traducí: "There is a cat in the kitchen". | Quiere decir… | Hay un gato en la cocina.
+
+## Food and likes | 1º | like don't like food pizza apples chicken
+R: Para decir lo que nos gusta usamos "I like": I like pizza (me gusta la pizza). Para lo que no nos gusta, "I don't like": I don't like fish (no me gusta el pescado). Palabras útiles: apple (manzana), chicken (pollo), bread (pan), milk (leche), water (agua).
+M: ¿Qué significa "I like pizza"? | Me gusta la pizza | No me gusta la pizza | Como pizza ayer | Quiero pizza mañana | Like es gustar.
+M: ¿Qué significa "I don't like fish"? | No me gusta el pescado | Me gusta el pescado | Tengo un pez | Pesco | Don't like es no me gusta.
+M: ¿Qué es "chicken"? | Pollo | Pan | Leche | Manzana | Chicken es pollo.
+M: ¿Qué es "bread"? | Pan | Agua | Pollo | Queso | Bread es pan.
+M: ¿Qué es "milk"? | Leche | Miel | Manteca | Carne | Milk es leche.
+M: ¿Cómo decís "me gustan las manzanas"? | I like apples | I don't like apples | I am apples | There are apples | Apple es manzana.
+V: "I like pizza" significa me gusta la pizza. | V |
+V: "Bread" significa leche. | F | Significa pan.
+V: "I don't like" se usa para lo que no nos gusta. | V |
+V: "Chicken" significa pollo. | V |
+V: "Water" significa agua. | V |
+V: "I like fish" significa no me gusta el pescado. | F |
+V: "Apple" significa manzana. | V |
+V: "Milk" significa leche. | V |
+B: Para decir lo que nos gusta usamos "I [like]". Para lo que no, "I [don't] like". [Apple] es manzana, [chicken] es pollo, [bread] es pan y [milk] es leche.
+A: Escribí una comida que te gusta y una que no, en inglés. | I like… I don't like… | Dos oraciones correctas.
+A: Traducí: "I don't like fish". | Quiere decir… | No me gusta el pescado.
+A: ¿Cómo se dice "pan" y "agua" en inglés? | Pan se dice… y agua… | Bread y water.
+
+## Past simple | 2º | yesterday played watched went ed
+R: El pasado simple sirve para contar lo que ya pasó: yesterday (ayer), last week (la semana pasada). Muchos verbos agregan -ed: play → played (jugué), watch → watched (miré). Otros son irregulares y cambian: go → went (fui), eat → ate (comí). Ejemplo: Yesterday I played football and I went to the park.
+M: ¿Para qué sirve el pasado simple? | Para contar lo que ya pasó | Para rutinas | Para el futuro | Para dar órdenes | Yesterday, last week.
+M: ¿Cuál es el pasado de "play"? | played | plays | playing | plaied | Se agrega -ed.
+M: ¿Cuál es el pasado de "go"? | went | goed | goes | gone | Es irregular.
+M: ¿Qué significa "yesterday"? | Ayer | Mañana | Hoy | Siempre | Se usa con el pasado.
+M: ¿Cuál es el pasado de "watch"? | watched | watchs | watching | wotch | Se agrega -ed.
+M: ¿Qué significa "I went to the park"? | Fui al parque | Voy al parque | Iré al parque | Me gusta el parque | Went es el pasado de go.
+V: El pasado simple cuenta lo que ya pasó. | V |
+V: El pasado de "play" es "plaied". | F | Es "played".
+V: "Went" es el pasado de "go". | V |
+V: "Yesterday" significa mañana. | F | Significa ayer.
+V: "Watched" es el pasado de "watch". | V |
+V: Algunos verbos son irregulares en pasado. | V |
+V: "I played football" significa jugué al fútbol. | V |
+V: "Ate" es el pasado de "eat". | V |
+B: El pasado simple cuenta lo que ya [pasó], por ejemplo [yesterday]. Muchos verbos agregan [-ed]: play → [played]. Otros son [irregulares]: go → [went].
+A: Escribí qué hiciste ayer, en inglés. | Yesterday I… | Oración en pasado simple.
+A: ¿Cómo se forma el pasado de "play"? | Se forma… | Agregando -ed: played.
+A: Traducí: "Yesterday I went to the park". | Quiere decir… | Ayer fui al parque.

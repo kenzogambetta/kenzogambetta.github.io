@@ -1,0 +1,110 @@
+@materia Idioma Español
+@acs-temario Clases de palabras: sustantivo, adjetivo y verbo; La oración: sujeto y predicado; Acentuación: agudas, graves y esdrújulas; Tipos de texto; El texto narrativo; La noticia; El texto instructivo; Signos de puntuación
+@acs-area Comprender y producir textos de distintos tipos; Reconocer clases de palabras y su función; Aplicar normas básicas de ortografía y puntuación; Desarrollar la expresión oral y escrita
+@acs-adaptados Reconocer sustantivos, adjetivos y verbos en oraciones cortas; Identificar sujeto y predicado preguntando ¿quién? y ¿qué hace?; Clasificar palabras conocidas según la sílaba tónica con apoyo de palmas; Reconocer el tipo de texto a partir de ejemplos breves; Completar textos breves con un banco de palabras
+@acs-estrategias Consignas cortas y de a una; Textos breves y con letra grande; Ejemplos de la vida diaria (mensajes, recetas, noticias); Preguntas de reconocimiento; Opción de respuesta oral; Tiempo extra
+
+## Sustantivo, adjetivo y verbo | 1º | clases de palabras sustantivo adjetivo verbo
+R: Las palabras se agrupan en clases. El sustantivo nombra cosas, personas, animales o lugares: perro, mesa, Juan. El adjetivo dice cómo es el sustantivo: grande, rojo, alegre. El verbo dice qué se hace: correr, comer, jugar. En "El perro grande corre", perro es sustantivo, grande es adjetivo y corre es verbo.
+M: ¿Qué hace el sustantivo? | Nombra cosas, personas, animales o lugares | Dice qué se hace | Dice cómo es algo | Une palabras | Por ejemplo perro.
+M: ¿Qué hace el adjetivo? | Dice cómo es el sustantivo | Nombra cosas | Dice qué se hace | Indica el lugar siempre | Por ejemplo grande.
+M: ¿Qué hace el verbo? | Dice qué se hace | Nombra cosas | Dice cómo es algo | Es un número | Por ejemplo corre.
+M: En "El perro grande corre", ¿cuál es el verbo? | corre | perro | grande | el | Es la acción.
+M: En "El perro grande corre", ¿cuál es el adjetivo? | grande | corre | perro | el | Dice cómo es el perro.
+M: ¿Cuál es un sustantivo? | mesa | rápido | saltar | azul | Nombra una cosa.
+V: "Perro" es un sustantivo. | V |
+V: "Correr" es un adjetivo. | F | Es un verbo.
+V: "Grande" es un adjetivo. | V |
+V: El verbo dice qué se hace. | V |
+V: "Mesa" es un verbo. | F | Es un sustantivo.
+V: El adjetivo dice cómo es el sustantivo. | V |
+V: "Jugar" es un verbo. | V |
+V: "Alegre" es un adjetivo. | V |
+B: El [sustantivo] nombra cosas, como [perro]. El [adjetivo] dice cómo es, como [grande]. El [verbo] dice qué se hace, como [corre].
+A: En "El perro grande corre", decí qué clase de palabra es cada una. | Perro es… | Perro sustantivo, grande adjetivo, corre verbo.
+A: ¿Qué es un adjetivo? Da un ejemplo. | Un adjetivo es… por ejemplo… | Dice cómo es + ejemplo correcto.
+A: Escribí un verbo que hagas todos los días. | Todos los días yo… | Cualquier verbo.
+
+## Sujeto y predicado | 1º | oración sujeto predicado quién qué hace
+R: La oración tiene dos partes: el sujeto, que es quién hace la acción, y el predicado, que es lo que se dice del sujeto. Para encontrarlos preguntamos: ¿quién? para el sujeto y ¿qué hace? para el predicado. En "Mi hermana juega al fútbol", el sujeto es "Mi hermana" y el predicado es "juega al fútbol".
+M: ¿Qué es el sujeto? | Quién hace la acción | Lo que hace | El lugar | El tiempo | Se encuentra preguntando ¿quién?
+M: ¿Qué es el predicado? | Lo que se dice del sujeto | Quién hace la acción | Un adjetivo suelto | El punto final | Se encuentra preguntando ¿qué hace?
+M: En "Mi hermana juega al fútbol", ¿cuál es el sujeto? | Mi hermana | juega al fútbol | fútbol | juega | ¿Quién juega? Mi hermana.
+M: En "Mi hermana juega al fútbol", ¿cuál es el predicado? | juega al fútbol | Mi hermana | Mi | hermana | ¿Qué hace? Juega al fútbol.
+M: ¿Qué pregunta ayuda a encontrar el sujeto? | ¿Quién? | ¿Cuándo? | ¿Cuánto? | ¿Dónde? | ¿Quién hace la acción?
+M: En "Los chicos comen pizza", ¿cuál es el sujeto? | Los chicos | comen pizza | pizza | comen | ¿Quién come? Los chicos.
+V: La oración tiene sujeto y predicado. | V |
+V: El sujeto es lo que hace la acción. | F | El sujeto es quién la hace.
+V: En "Mi hermana juega al fútbol" el sujeto es "Mi hermana". | V |
+V: Preguntamos ¿qué hace? para encontrar el predicado. | V |
+V: En "Los chicos comen pizza" el predicado es "Los chicos". | F | El predicado es "comen pizza".
+V: El verbo está en el predicado. | V |
+V: Preguntamos ¿quién? para encontrar el sujeto. | V |
+V: "Juega al fútbol" es un predicado. | V |
+B: La oración tiene [sujeto] y [predicado]. Para el sujeto preguntamos [quién] y para el predicado preguntamos qué [hace]. En "Mi [hermana] juega al [fútbol]", el sujeto es Mi hermana.
+A: Separá en sujeto y predicado: "Los chicos comen pizza". | El sujeto es… y el predicado es… | Los chicos / comen pizza.
+A: ¿Cómo encontrás el sujeto de una oración? | Para encontrar el sujeto… | Pregunta ¿quién?
+A: Escribí una oración sobre tu familia y marcá el sujeto. | Mi oración es… y el sujeto es… | Oración con sujeto bien identificado.
+
+## Agudas, graves y esdrújulas | 2º | acentuación sílaba tónica tilde
+R: La sílaba tónica es la que suena más fuerte. Según dónde está, las palabras son agudas (la última: ca-fé, re-loj), graves (la penúltima: me-sa, ár-bol) o esdrújulas (la antepenúltima: mú-si-ca, pá-ja-ro). Las esdrújulas llevan tilde siempre. Podés encontrar la sílaba fuerte aplaudiendo más fuerte en ella.
+M: ¿Qué es la sílaba tónica? | La que suena más fuerte | La primera siempre | La última siempre | La que tiene más letras | Se marca aplaudiendo fuerte.
+M: "Café" es una palabra… | Aguda | Grave | Esdrújula | Sin sílabas | Suena fuerte la última: ca-FÉ.
+M: "Mesa" es una palabra… | Grave | Aguda | Esdrújula | Sin acento | ME-sa.
+M: "Música" es una palabra… | Esdrújula | Aguda | Grave | Sin acento | MÚ-si-ca.
+M: ¿Qué palabras llevan tilde siempre? | Las esdrújulas | Las graves | Las agudas | Ninguna | Como pájaro y música.
+M: En "reloj", ¿cuál es la sílaba tónica? | loj | re | ninguna | las dos | Es aguda sin tilde.
+V: La sílaba tónica es la que suena más fuerte. | V |
+V: "Café" es grave. | F | Es aguda.
+V: Las esdrújulas llevan tilde siempre. | V |
+V: "Mesa" es grave. | V |
+V: "Pájaro" es aguda. | F | Es esdrújula.
+V: "Árbol" es grave. | V |
+V: Aplaudir ayuda a encontrar la sílaba fuerte. | V |
+V: "Música" lleva tilde. | V |
+B: La sílaba [tónica] suena más fuerte. Si es la última, la palabra es [aguda], como [café]. Si es la penúltima es [grave], como mesa. Si es la antepenúltima es [esdrújula], como [música].
+A: ¿Por qué "pájaro" lleva tilde? | Lleva tilde porque… | Es esdrújula / las esdrújulas siempre llevan.
+A: ¿Qué tipo de palabra es "café"? Explicá. | Café es… porque… | Aguda, suena fuerte la última.
+A: ¿Cómo encontrás la sílaba tónica? | Para encontrarla… | Aplaudir / ver cuál suena más fuerte.
+
+## La noticia | 2º | noticia titular copete cuerpo qué quién cuándo dónde
+R: La noticia es un texto que informa un hecho real y reciente. Tiene titular (el título que llama la atención), copete (un resumen corto) y cuerpo (el desarrollo). Una buena noticia responde: ¿qué pasó?, ¿quién?, ¿cuándo?, ¿dónde?, ¿cómo? y ¿por qué? Por ejemplo: "Llovió 100 mm en Montevideo el martes y se inundaron calles".
+M: ¿Qué es una noticia? | Un texto que informa un hecho real y reciente | Un cuento inventado | Una receta | Un poema | Se publica en diarios.
+M: ¿Qué es el titular? | El título que llama la atención | El final | El autor | La foto | Va arriba y en letra grande.
+M: ¿Qué es el copete? | Un resumen corto de la noticia | El título | El final | La firma | Va debajo del titular.
+M: ¿Qué preguntas responde una noticia? | Qué, quién, cuándo, dónde, cómo y por qué | Solo cuántos | Ninguna | Solo quién | Las preguntas básicas.
+M: En "Llovió 100 mm en Montevideo el martes", ¿dónde pasó? | En Montevideo | El martes | 100 mm | Llovió | Es el lugar.
+M: En esa noticia, ¿cuándo pasó? | El martes | En Montevideo | 100 mm | Se inundaron | Es el tiempo.
+V: La noticia informa un hecho real. | V |
+V: La noticia es un cuento inventado. | F | Informa hechos reales.
+V: El titular es el título de la noticia. | V |
+V: El copete es un resumen corto. | V |
+V: Una noticia responde qué, quién, cuándo y dónde. | V |
+V: El cuerpo es el desarrollo de la noticia. | V |
+V: Las noticias cuentan hechos de hace mil años. | F | Cuentan hechos recientes.
+V: "El martes" responde a ¿cuándo? | V |
+B: La [noticia] informa un hecho [real]. Tiene [titular], [copete] y [cuerpo]. Responde qué pasó, quién, [cuándo] y dónde.
+A: ¿Qué partes tiene una noticia? | Una noticia tiene… | Titular, copete, cuerpo.
+A: En la noticia de la lluvia, ¿qué pasó, dónde y cuándo? | Pasó que… en… el… | Llovió/inundación, Montevideo, martes.
+A: ¿En qué se diferencia una noticia de un cuento? | La noticia… y el cuento… | Hecho real vs inventado.
+
+## El texto instructivo | 1º | receta instrucciones pasos materiales verbos
+R: El texto instructivo explica cómo hacer algo, paso a paso. Una receta es un texto instructivo: tiene ingredientes (lo que necesitás) y pasos numerados (lo que tenés que hacer en orden). Usa verbos como mezclar, batir, cortar o colocar. Si cambiás el orden, el resultado puede salir mal.
+M: ¿Qué explica un texto instructivo? | Cómo hacer algo paso a paso | Una historia inventada | Una noticia | Un sentimiento | Por ejemplo una receta.
+M: ¿Cuál es un texto instructivo? | Una receta | Un cuento | Un poema | Una noticia | Tiene ingredientes y pasos.
+M: ¿Qué son los ingredientes en una receta? | Lo que necesitás | Los pasos | El título | El final | Se ponen primero.
+M: ¿Cómo van los pasos? | En orden y numerados | Desordenados | Sin verbos | En rima | El orden importa.
+M: ¿Qué verbo es típico de una receta? | Mezclar | Soñar | Llorar | Recordar | Indica una acción para hacer.
+M: ¿Qué pasa si cambiás el orden de los pasos? | El resultado puede salir mal | Sale mejor siempre | No importa nada | Se vuelve un cuento | Por eso van numerados.
+V: Una receta es un texto instructivo. | V |
+V: Los pasos de una receta pueden ir en cualquier orden. | F | Van en orden.
+V: Los ingredientes son lo que necesitás. | V |
+V: El texto instructivo usa verbos como mezclar o cortar. | V |
+V: Un cuento es un texto instructivo. | F |
+V: Los pasos suelen ir numerados. | V |
+V: El texto instructivo explica cómo hacer algo. | V |
+V: El manual de un juego es un texto instructivo. | V |
+B: El texto [instructivo] explica cómo hacer algo. Una [receta] tiene [ingredientes] y [pasos] en [orden]. Usa verbos como [mezclar].
+A: ¿Qué partes tiene una receta? | Una receta tiene… | Ingredientes y pasos.
+A: ¿Por qué los pasos van en orden? | Van en orden porque… | Si no, sale mal.
+A: Escribí el primer paso para hacer un mate o un té. | Primero… | Un paso con verbo de acción.

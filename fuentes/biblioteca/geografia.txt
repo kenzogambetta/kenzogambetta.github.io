@@ -1,0 +1,110 @@
+@materia Geografía
+@acs-temario Orientación y puntos cardinales; Coordenadas geográficas; El relieve; El clima y el tiempo atmosférico; Los continentes y océanos; Uruguay: departamentos y regiones; La población; Recursos naturales
+@acs-area Orientarse y ubicar lugares en mapas; Reconocer las formas del relieve y los tipos de clima; Comprender la relación entre la sociedad y el ambiente; Conocer el territorio uruguayo
+@acs-adaptados Ubicar los puntos cardinales con apoyo de la salida del sol; Reconocer continentes y océanos en un mapa rotulado; Diferenciar tiempo atmosférico y clima con ejemplos del pronóstico; Identificar formas de relieve en imágenes; Ubicar Montevideo y su departamento en un mapa de Uruguay
+@acs-estrategias Consignas cortas y de a una; Mapas grandes y rotulados en todas las actividades; Ejemplos del barrio y del pronóstico del tiempo; Preguntas de reconocimiento sobre el mapa; Opción de respuesta oral señalando en el mapa; Tiempo extra
+
+## Puntos cardinales | 1º | norte sur este oeste orientación sol brújula
+R: Los puntos cardinales son cuatro: norte, sur, este y oeste. Sirven para orientarnos. El sol sale por el este y se pone por el oeste. Si te parás con el brazo derecho hacia donde sale el sol (este), tenés el norte adelante, el sur atrás y el oeste a la izquierda. La brújula siempre apunta al norte.
+M: ¿Cuántos son los puntos cardinales? | Cuatro | Dos | Seis | Ocho | Norte, sur, este y oeste.
+M: ¿Por dónde sale el sol? | Por el este | Por el oeste | Por el norte | Por el sur | Y se pone por el oeste.
+M: ¿Por dónde se pone el sol? | Por el oeste | Por el este | Por el norte | Por el sur | Al atardecer.
+M: ¿A dónde apunta la brújula? | Al norte | Al sur | Al este | Al oeste | Tiene una aguja imantada.
+M: Si el brazo derecho apunta al este, ¿qué tenés adelante? | El norte | El sur | El oeste | El este | Atrás queda el sur.
+M: ¿Para qué sirven los puntos cardinales? | Para orientarnos | Para medir la temperatura | Para contar | Para cocinar | Saber hacia dónde ir.
+V: Los puntos cardinales son cuatro. | V |
+V: El sol sale por el oeste. | F | Sale por el este.
+V: La brújula apunta al norte. | V |
+V: El sol se pone por el oeste. | V |
+V: Los puntos cardinales sirven para orientarse. | V |
+V: Con el brazo derecho al este, el norte queda atrás. | F | Queda adelante.
+V: Norte y sur son opuestos. | V |
+V: Este y oeste son opuestos. | V |
+B: Los puntos cardinales son [norte], [sur], [este] y [oeste]. El sol sale por el [este]. La [brújula] apunta al norte.
+A: ¿Cómo podés encontrar el norte usando el sol? | Para encontrar el norte… | Brazo derecho al este (donde sale el sol), adelante el norte.
+A: ¿Por dónde sale y se pone el sol? | El sol sale por… y se pone por… | Este y oeste.
+A: ¿Para qué sirve una brújula? | Una brújula sirve para… | Orientarse / encontrar el norte.
+
+## Tiempo atmosférico y clima | 1º | clima tiempo pronóstico temperatura lluvia
+R: El tiempo atmosférico es cómo está el aire hoy: si llueve, si hace frío o calor. Es lo que dice el pronóstico. El clima es cómo suele ser el tiempo en un lugar durante muchos años. Uruguay tiene clima templado: veranos calurosos e inviernos frescos, con lluvias todo el año.
+M: ¿Qué es el tiempo atmosférico? | Cómo está el aire hoy | Cómo es un lugar durante muchos años | La hora del día | Un mapa | Lo dice el pronóstico.
+M: ¿Qué es el clima? | Cómo suele ser el tiempo en un lugar por muchos años | Lo que pasa hoy | Una nube | Un río | Se estudia en muchos años.
+M: "Hoy llueve en Montevideo" habla de… | El tiempo atmosférico | El clima | El relieve | La población | Es lo de hoy.
+M: ¿Qué clima tiene Uruguay? | Templado | Polar | Desértico | Tropical seco | Veranos calurosos e inviernos frescos.
+M: ¿Dónde se informa el tiempo atmosférico? | En el pronóstico | En un mapa político | En la tabla periódica | En un cuento | Por ejemplo en la tele o el celular.
+M: "En Uruguay llueve en todas las estaciones" habla de… | El clima | El tiempo de hoy | La hora | La brújula | Es lo habitual durante años.
+V: El pronóstico informa el tiempo atmosférico. | V |
+V: El clima es lo que pasa solo hoy. | F | Es lo habitual durante muchos años.
+V: Uruguay tiene clima templado. | V |
+V: "Hoy hace calor" habla del tiempo atmosférico. | V |
+V: En Uruguay los inviernos son muy calurosos. | F | Son frescos.
+V: El clima se estudia durante muchos años. | V |
+V: El tiempo atmosférico cambia de un día a otro. | V |
+V: Tiempo atmosférico y clima son exactamente lo mismo. | F |
+B: El [tiempo] atmosférico es cómo está el aire [hoy]. Lo informa el [pronóstico]. El [clima] es cómo suele ser durante muchos [años]. Uruguay tiene clima [templado].
+A: ¿Qué diferencia hay entre tiempo y clima? | El tiempo… y el clima… | Hoy vs muchos años.
+A: ¿Cómo es el clima de Uruguay? | El clima de Uruguay es… | Templado / veranos calurosos, inviernos frescos.
+A: ¿"Mañana va a llover" es tiempo o clima? Explicá. | Es… porque… | Tiempo, habla de un día.
+
+## Continentes y océanos | 1º | américa europa áfrica asia oceanía antártida atlántico pacífico
+R: En la escuela se suelen contar seis continentes: América, Europa, África, Asia, Oceanía y la Antártida. Los océanos son grandes masas de agua salada: el Pacífico (el más grande), el Atlántico, el Índico, el Ártico y el Antártico. Uruguay está en América del Sur y su costa da al océano Atlántico.
+M: ¿En qué continente está Uruguay? | América | Europa | África | Asia | En América del Sur.
+M: ¿A qué océano da la costa de Uruguay? | Atlántico | Pacífico | Índico | Ártico | Por ejemplo en Rocha y Maldonado.
+M: ¿Cuál es el océano más grande? | El Pacífico | El Atlántico | El Índico | El Ártico | Ocupa casi un tercio de la Tierra.
+M: ¿Qué es un océano? | Una gran masa de agua salada | Un río grande | Un continente | Una montaña | Cubre gran parte de la Tierra.
+M: ¿Cuál es un continente? | África | Atlántico | Pacífico | Río de la Plata | Es una gran masa de tierra.
+M: ¿Qué continente está en el polo sur? | La Antártida | Europa | Asia | Oceanía | Está cubierto de hielo.
+V: Uruguay está en América del Sur. | V |
+V: La costa de Uruguay da al océano Pacífico. | F | Da al Atlántico.
+V: El Pacífico es el océano más grande. | V |
+V: África es un continente. | V |
+V: Los océanos son de agua dulce. | F | Son de agua salada.
+V: La Antártida está cubierta de hielo. | V |
+V: El Atlántico es un continente. | F | Es un océano.
+V: Asia es un continente. | V |
+B: Uruguay está en [América] del Sur. Su costa da al océano [Atlántico]. El océano más grande es el [Pacífico]. La [Antártida] está en el polo sur. Los océanos son de agua [salada].
+A: ¿Dónde está Uruguay en el mundo? | Uruguay está en… | América del Sur, junto al Atlántico.
+A: ¿Qué diferencia hay entre continente y océano? | Un continente es… y un océano es… | Tierra vs agua salada.
+A: Nombrá dos continentes. | Dos continentes son… | Dos de los seis.
+
+## Uruguay: departamentos | 1º | 19 departamentos montevideo capital río de la plata
+R: Uruguay está dividido en 19 departamentos. La capital es Montevideo, que también es el departamento más chico y el que tiene más habitantes. Uruguay limita con Brasil al norte y al este, con Argentina al oeste (separados por el río Uruguay) y al sur está el Río de la Plata.
+M: ¿Cuántos departamentos tiene Uruguay? | 19 | 10 | 25 | 5 | Cada uno tiene su intendencia.
+M: ¿Cuál es la capital de Uruguay? | Montevideo | Salto | Rivera | Punta del Este | Está sobre el Río de la Plata.
+M: ¿Con qué país limita Uruguay al norte? | Brasil | Argentina | Chile | Paraguay | También al este.
+M: ¿Qué río separa Uruguay de Argentina? | El río Uruguay | El Nilo | El Amazonas | El Tigris | Le da nombre al país.
+M: ¿Qué hay al sur de Uruguay? | El Río de la Plata | Brasil | La Antártida pegada | Chile | Montevideo está en su costa.
+M: ¿Qué departamento tiene más habitantes? | Montevideo | Artigas | Flores | Treinta y Tres | Casi la mitad de la población vive allí.
+V: Uruguay tiene 19 departamentos. | V |
+V: La capital de Uruguay es Salto. | F | Es Montevideo.
+V: Uruguay limita con Brasil. | V |
+V: El río Uruguay separa Uruguay de Argentina. | V |
+V: Uruguay limita con Chile. | F | Limita con Brasil y Argentina.
+V: Montevideo es el departamento con más habitantes. | V |
+V: Al sur está el Río de la Plata. | V |
+V: Montevideo es el departamento más grande en tamaño. | F | Es el más chico.
+B: Uruguay tiene [19] departamentos. La capital es [Montevideo]. Limita con [Brasil] y con [Argentina], separados por el río [Uruguay]. Al sur está el Río de la [Plata].
+A: ¿Con qué países limita Uruguay? | Uruguay limita con… | Brasil y Argentina.
+A: ¿Qué tiene de especial Montevideo? | Montevideo es… | Capital / más habitantes / más chico.
+A: ¿En qué departamento vivís y dónde queda? | Vivo en… y queda… | Nombra un departamento y una referencia de ubicación.
+
+## El relieve | 1º | montaña llanura meseta valle cuchilla
+R: El relieve son las formas de la superficie de la Tierra. Las montañas son muy altas, como la cordillera de los Andes. Las llanuras son planas. Las mesetas son altas y planas arriba, como una mesa. Los valles son zonas bajas entre montañas. En Uruguay el relieve es suave: hay penillanuras y cuchillas, que son lomadas bajas.
+M: ¿Qué es el relieve? | Las formas de la superficie de la Tierra | El clima | Los ríos solamente | La población | Montañas, llanuras, etc.
+M: ¿Cómo es una llanura? | Plana | Muy alta | En forma de pozo | Llena de hielo | Ideal para cultivar.
+M: ¿Qué forma de relieve se parece a una mesa? | La meseta | El valle | La llanura | La montaña con pico | Alta y plana arriba.
+M: ¿Qué es un valle? | Una zona baja entre montañas | Una montaña muy alta | Un océano | Un desierto | Muchas veces tiene un río.
+M: ¿Cómo es el relieve de Uruguay? | Suave, con cuchillas y penillanuras | Con montañas altísimas | Todo desierto | Con volcanes activos | Las cuchillas son lomadas bajas.
+M: ¿Qué es una cuchilla en Uruguay? | Una lomada baja | Un cuchillo de cocina | Un río | Un volcán | Por ejemplo la Cuchilla Grande.
+V: El relieve son las formas de la superficie terrestre. | V |
+V: Una llanura es muy alta y con picos. | F | Es plana.
+V: La meseta es alta y plana arriba. | V |
+V: Un valle es una zona baja entre montañas. | V |
+V: Uruguay tiene montañas tan altas como los Andes. | F | Su relieve es suave.
+V: Las cuchillas son lomadas bajas. | V |
+V: Los Andes son una cordillera. | V |
+V: El relieve de Uruguay es suave. | V |
+B: El [relieve] son las formas de la Tierra. Las [montañas] son altas, las [llanuras] son planas y la [meseta] es como una mesa. En Uruguay hay [cuchillas] y el relieve es [suave].
+A: ¿Por qué decimos que la meseta es como una mesa? | Es como una mesa porque… | Alta y plana arriba.
+A: ¿Cómo es el relieve de Uruguay? | El relieve de Uruguay es… | Suave, cuchillas, penillanuras.
+A: ¿Qué diferencia hay entre montaña y llanura? | La montaña… y la llanura… | Alta vs plana.

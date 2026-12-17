@@ -1,0 +1,131 @@
+@materia Matemática
+@acs-temario Números naturales y operaciones; Números enteros; Fracciones; Números decimales; Porcentajes; Proporcionalidad; Ecuaciones de primer grado; Perímetro y área; Ángulos
+@acs-area Resolver problemas con números naturales, enteros, fraccionarios y decimales; Reconocer relaciones de proporcionalidad; Plantear y resolver ecuaciones sencillas; Calcular perímetros y áreas de figuras planas
+@acs-adaptados Resolver operaciones de un paso con apoyo de calculadora y ejemplo resuelto; Representar fracciones con dibujos; Calcular porcentajes sencillos (10 %, 25 %, 50 %) en situaciones de compra; Resolver ecuaciones de un paso; Calcular perímetro y área de rectángulos con la fórmula a la vista
+@acs-estrategias Consignas cortas y de a una; Un ejemplo resuelto antes de cada tipo de ejercicio; Situaciones con plata y compras como anclaje; Uso de calculadora y tabla a la vista; Menos ejercicios por hoja; Tiempo extra y opción de explicar oralmente el procedimiento
+
+## Fracciones | 1º | numerador denominador mitad cuarto pizza
+R: Una fracción representa partes de un entero. Si cortás una pizza en 8 porciones iguales y comés 3, comiste 3/8. El número de abajo (denominador) dice en cuántas partes se cortó; el de arriba (numerador) dice cuántas partes tomás. La mitad es 1/2 y un cuarto es 1/4.
+M: Una pizza se corta en 8 porciones y comés 3. ¿Qué fracción comiste? | 3/8 | 8/3 | 3/5 | 5/8 | 3 de 8 porciones.
+M: ¿Qué indica el denominador? | En cuántas partes se divide el entero | Cuántas partes tomás | El total de pizzas | El precio | Es el número de abajo.
+M: ¿Qué indica el numerador? | Cuántas partes tomás | En cuántas partes se divide | El tamaño de la pizza | Nada | Es el número de arriba.
+M: ¿Qué fracción es la mitad? | 1/2 | 1/4 | 2/1 | 1/3 | Una de dos partes.
+M: Si la pizza tiene 4 porciones y comés 1, ¿qué fracción es? | 1/4 | 4/1 | 1/2 | 3/4 | Un cuarto.
+M: Si comés las 8 porciones de 8, ¿cuánto comiste? | La pizza entera (8/8) | La mitad | Nada | 1/8 | 8/8 es un entero.
+V: En 3/8 el denominador es 8. | V |
+V: La mitad es 1/4. | F | La mitad es 1/2.
+V: El numerador está arriba. | V |
+V: 4/4 es un entero. | V |
+V: Si cortás en 6 partes iguales, el denominador es 6. | V |
+V: En 2/5 el numerador es 5. | F | El numerador es 2.
+V: Un cuarto se escribe 1/4. | V |
+V: Las partes de una fracción deben ser iguales. | V |
+B: Una [fracción] representa partes de un [entero]. En 3/8, el 8 es el [denominador] y el 3 es el [numerador]. La [mitad] es 1/2 y un [cuarto] es 1/4.
+A: Si comés 2 porciones de una pizza cortada en 8, ¿qué fracción comiste? Explicá. | Comí… porque… | 2/8 y explica partes tomadas sobre total.
+A: ¿Qué indica el denominador? | El denominador indica… | En cuántas partes iguales se dividió el entero.
+A: ¿Qué fracción es la mitad y por qué? | La mitad es… | 1/2, una de dos partes iguales.
+
+## Porcentajes | 2º | por ciento descuento 10% 50% 25% compras
+R: El porcentaje (%) es una parte de 100. El 50 % es la mitad, el 25 % es la cuarta parte y el 10 % es dividir entre 10. En una tienda, si unas championes cuestan $2000 y tienen 10 % de descuento, te descuentan $200 y pagás $1800.
+M: ¿Qué es el 50 % de 2000? | 1000 | 200 | 500 | 50 | El 50 % es la mitad.
+M: ¿Qué es el 10 % de 2000? | 200 | 20 | 1000 | 10 | Dividís entre 10.
+M: Championes de $2000 con 10 % de descuento. ¿Cuánto pagás? | $1800 | $1990 | $200 | $2200 | 2000 − 200 = 1800.
+M: ¿Qué es el 25 % de 400? | 100 | 25 | 200 | 40 | Es la cuarta parte.
+M: ¿Qué significa porcentaje? | Una parte de 100 | Una parte de 10 | El total | Un precio | Por ciento.
+M: ¿Qué es el 50 % de 600? | 300 | 60 | 50 | 1200 | La mitad.
+V: El 50 % es la mitad. | V |
+V: El 10 % de 2000 es 20. | F | Es 200.
+V: El 25 % es la cuarta parte. | V |
+V: Con 10 % de descuento, $2000 queda en $1800. | V |
+V: Porcentaje significa parte de 100. | V |
+V: El 50 % de 600 es 60. | F | Es 300.
+V: El 100 % es el total. | V |
+V: Para calcular el 10 % se divide entre 10. | V |
+B: El [porcentaje] es una parte de [100]. El 50 % es la [mitad]. El 10 % es dividir entre [10]. Championes de $2000 con 10 % de [descuento] cuestan [$1800].
+A: ¿Cómo calculás el 10 % de $2000? | Para calcular el 10 %… | Divide entre 10 = 200.
+A: ¿Cuánto pagás por championes de $2000 con 10 % de descuento? | Pago… porque… | $1800, resta el descuento de $200.
+A: ¿Qué quiere decir 50 %? | 50 % quiere decir… | La mitad.
+
+## Ecuaciones de primer grado | 2º | incógnita x igualdad despejar balanza
+R: Una ecuación es una igualdad con un número escondido, la incógnita (x). Es como una balanza en equilibrio: lo que hacés de un lado lo tenés que hacer del otro. En x + 5 = 12, para encontrar x le restás 5 a los dos lados: x = 7. En 3x = 15, dividís entre 3: x = 5.
+M: ¿Qué es la incógnita? | El número que no conocemos | El resultado siempre | Un signo | Una fracción | Se escribe x.
+M: Resolvé x + 5 = 12 | x = 7 | x = 17 | x = 5 | x = 12 | 12 − 5 = 7.
+M: Resolvé 3x = 15 | x = 5 | x = 45 | x = 12 | x = 3 | 15 ÷ 3 = 5.
+M: ¿A qué se parece una ecuación? | A una balanza en equilibrio | A una pizza | A un circuito | A un mapa | Los dos lados valen lo mismo.
+M: Resolvé x − 4 = 10 | x = 14 | x = 6 | x = 40 | x = 4 | Sumás 4 a los dos lados.
+M: Resolvé 2x = 18 | x = 9 | x = 36 | x = 16 | x = 20 | 18 ÷ 2 = 9.
+V: En x + 5 = 12, x vale 7. | V |
+V: En 3x = 15, x vale 45. | F | x vale 5.
+V: Lo que hacés de un lado lo hacés del otro. | V |
+V: La incógnita es el número escondido. | V |
+V: En x − 4 = 10, x vale 14. | V |
+V: Una ecuación no tiene signo igual. | F | Siempre tiene =.
+V: En 2x = 18, x vale 9. | V |
+V: La ecuación se parece a una balanza. | V |
+B: Una [ecuación] tiene un número escondido llamado [incógnita]. Es como una [balanza] en equilibrio. En x + 5 = 12 restamos [5] y queda x = [7]. En 3x = 15 dividimos entre [3].
+A: ¿Cómo resolvés x + 5 = 12? | Para resolverla… | Resta 5 a los dos lados, x = 7.
+A: ¿Por qué una ecuación es como una balanza? | Es como una balanza porque… | Los dos lados son iguales / equilibrio.
+A: Resolvé 2x = 18 y explicá. | x vale… porque… | 9, divide entre 2.
+
+## Perímetro y área | 1º | perímetro área rectángulo cuadrado metros cuadrados
+R: El perímetro es la medida del borde de una figura: es como el alambrado alrededor de un patio. Se calcula sumando todos los lados. El área es lo que ocupa adentro: es como el pasto que cubre el patio. En un rectángulo, el área es base por altura. Un patio de 5 m por 3 m tiene perímetro 16 m y área 15 m².
+M: ¿Qué es el perímetro? | La medida del borde | Lo que ocupa adentro | La altura | El peso | Como el alambrado del patio.
+M: ¿Qué es el área? | Lo que ocupa adentro | El borde | Un lado | Una esquina | Como el pasto que cubre el patio.
+M: Un patio de 5 m por 3 m, ¿qué perímetro tiene? | 16 m | 15 m | 8 m | 30 m | 5 + 3 + 5 + 3 = 16.
+M: Un patio de 5 m por 3 m, ¿qué área tiene? | 15 m² | 16 m² | 8 m² | 2 m² | 5 × 3 = 15.
+M: ¿Cómo se calcula el área de un rectángulo? | Base por altura | Base más altura | Sumando todo dos veces | Base menos altura | A = b × h.
+M: Un cuadrado de 4 m de lado, ¿qué perímetro tiene? | 16 m | 8 m | 4 m | 12 m | 4 + 4 + 4 + 4.
+V: El perímetro se calcula sumando los lados. | V |
+V: El área es el borde de la figura. | F | El área es lo de adentro.
+V: Un patio de 5 m por 3 m tiene área 15 m². | V |
+V: El área de un rectángulo es base por altura. | V |
+V: El perímetro del patio de 5 m por 3 m es 15 m. | F | Es 16 m.
+V: El área se mide en metros cuadrados. | V |
+V: Un cuadrado de 4 m de lado tiene perímetro 16 m. | V |
+V: El alambrado del patio es como el perímetro. | V |
+B: El [perímetro] es el borde, como el [alambrado]. El [área] es lo de adentro, como el [pasto]. El área del rectángulo es [base] por altura. Un patio de 5 m por 3 m tiene área de [15] m².
+A: ¿Qué diferencia hay entre perímetro y área? | El perímetro… y el área… | Borde vs lo de adentro.
+A: Calculá el perímetro de un patio de 5 m por 3 m. | El perímetro es… | 16 m sumando los 4 lados.
+A: ¿Para qué sirve saber el área de un patio? | Sirve para saber… | Cuánto pasto/piso/baldosa se necesita.
+
+## Números enteros | 1º | negativos positivos cero temperatura recta numérica
+R: Los números enteros incluyen los positivos, los negativos y el cero. Los negativos aparecen en la vida diaria: si en invierno hace −2 °C, hace 2 grados bajo cero. En la recta numérica, a la derecha del cero están los positivos y a la izquierda los negativos. −5 es menor que −2 porque está más a la izquierda.
+M: ¿Qué incluyen los números enteros? | Positivos, negativos y el cero | Solo positivos | Solo fracciones | Solo decimales | Por ejemplo −3, 0, 4.
+M: ¿Qué quiere decir −2 °C? | 2 grados bajo cero | 2 grados de calor | 20 grados | Cero grados | Hace mucho frío.
+M: ¿Dónde están los negativos en la recta numérica? | A la izquierda del cero | A la derecha del cero | Arriba | No están | Los positivos van a la derecha.
+M: ¿Cuál es menor? | −5 | −2 | 0 | 3 | Está más a la izquierda.
+M: Si hace −1 °C y sube 3 grados, ¿qué temperatura hace? | 2 °C | −4 °C | 3 °C | −2 °C | −1 + 3 = 2.
+M: ¿Cuál es mayor? | 1 | −10 | −1 | −3 | Los positivos son mayores que los negativos.
+V: −2 °C es bajo cero. | V |
+V: Los negativos están a la derecha del cero. | F | Están a la izquierda.
+V: −5 es menor que −2. | V |
+V: El cero es un número entero. | V |
+V: Si hace −1 °C y sube 3 grados, hace 2 °C. | V |
+V: −10 es mayor que 1. | F |
+V: Los positivos están a la derecha del cero. | V |
+V: Los números negativos se usan para temperaturas bajo cero. | V |
+B: Los números [enteros] son positivos, [negativos] y el [cero]. −2 °C es bajo [cero]. En la recta, los negativos están a la [izquierda]. −5 es [menor] que −2.
+A: ¿Qué quiere decir que hace −2 °C? | Quiere decir que… | Hace 2 grados bajo cero / frío.
+A: ¿Cuál es menor, −5 o −2? ¿Por qué? | Es menor… porque… | −5, está más a la izquierda / más frío.
+A: Si hace −1 °C y sube 3 grados, ¿cuánto hace? | Hace… | 2 °C.
+
+## Proporcionalidad | 2º | regla de tres proporcional doble triple receta
+R: Dos cantidades son proporcionales si, cuando una se duplica, la otra también. En una receta de panqueques para 4 personas se usan 2 huevos; para 8 personas (el doble) se usan 4 huevos. Si un alfajor cuesta $50, 3 alfajores cuestan $150.
+M: Para 4 personas se usan 2 huevos. ¿Cuántos para 8 personas? | 4 huevos | 2 huevos | 8 huevos | 6 huevos | El doble de personas, el doble de huevos.
+M: Un alfajor cuesta $50. ¿Cuánto cuestan 3? | $150 | $53 | $100 | $500 | 50 × 3 = 150.
+M: ¿Qué significa que dos cantidades son proporcionales? | Si una se duplica, la otra también | Que son iguales siempre | Que una baja y otra sube siempre | Que no se relacionan | Crecen juntas.
+M: Para 4 personas se usan 2 huevos. ¿Cuántos para 2 personas? | 1 huevo | 2 huevos | 4 huevos | 3 huevos | La mitad de personas, la mitad de huevos.
+M: 2 alfajores cuestan $100. ¿Cuánto cuesta 1? | $50 | $100 | $200 | $25 | 100 ÷ 2 = 50.
+M: Si 1 kg de pan cuesta $80, ¿cuánto cuestan 2 kg? | $160 | $82 | $40 | $800 | El doble.
+V: Para 8 personas se usan 4 huevos si para 4 se usan 2. | V |
+V: 3 alfajores de $50 cuestan $100. | F | Cuestan $150.
+V: Si una cantidad se duplica, la proporcional también. | V |
+V: 2 kg de pan de $80 el kilo cuestan $160. | V |
+V: Para 2 personas se usan 4 huevos. | F | Se usa 1 huevo.
+V: El precio de los alfajores es proporcional a la cantidad. | V |
+V: Una receta para el doble de personas lleva el doble de ingredientes. | V |
+V: 1 alfajor de $50 y 2 alfajores también cuestan $50. | F |
+B: Dos cantidades son [proporcionales] si cuando una se [duplica] la otra también. Para 4 personas van 2 [huevos]; para [8] personas van [4]. Tres alfajores de $50 cuestan [$150].
+A: ¿Cuántos huevos necesitás para 8 personas? Explicá. | Necesito… porque… | 4, el doble de personas.
+A: ¿Cuánto cuestan 3 alfajores de $50? | Cuestan… | $150 (50 × 3).
+A: ¿Qué quiere decir proporcional? | Proporcional quiere decir… | Si una cantidad aumenta (doble), la otra también.
