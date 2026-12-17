@@ -1,0 +1,57 @@
+@materia Ciencias Sociales
+@nivel Primaria
+@acs-temario La familia; El barrio; Uruguay y sus departamentos; Los símbolos patrios; Las fechas patrias; Los pueblos originarios; Artigas; Los puntos cardinales
+@acs-area Conocer el entorno cercano y el país; Ubicarse en el espacio; Reconocer hechos importantes de la historia nacional
+@acs-adaptados Reconocer símbolos patrios en imágenes; Ubicar Montevideo y su departamento en un mapa de Uruguay; Ordenar hechos en una línea de tiempo con imágenes; Nombrar los puntos cardinales con apoyo de la rosa de los vientos
+@acs-estrategias Mapas e imágenes grandes; Líneas de tiempo con dibujos; Consignas cortas; Opción de respuesta oral; Tiempo extra
+
+## Los símbolos patrios | 1º a 3º Primaria | bandera, escudo, himno, símbolos, Uruguay
+R: Los símbolos patrios de Uruguay son la bandera, el escudo y el himno. La bandera tiene nueve franjas blancas y celestes y un sol. El himno nacional es la canción de Uruguay y empieza diciendo «Orientales, la Patria o la tumba».
+M: ¿Cuáles son los símbolos patrios? | La bandera, el escudo y el himno | La pelota, el mate y el asado | El sol, la luna y las estrellas | La escuela, el liceo y el club | Son tres.
+M: ¿De qué colores son las franjas de la bandera? | Blancas y celestes | Rojas y verdes | Negras y amarillas | Azules y rojas | Nueve franjas blancas y celestes.
+M: ¿Qué dibujo tiene la bandera uruguaya? | Un sol | Una luna | Un árbol | Un caballo | El sol está arriba a la izquierda.
+M: ¿Qué es el himno nacional? | La canción de Uruguay | Un cuadro | Una bandera | Un baile | Se canta en los actos.
+M: ¿Cuántas franjas tiene la bandera? | Nueve | Tres | Dos | Veinte | Cinco blancas y cuatro celestes.
+V: La bandera, el escudo y el himno son símbolos patrios. | V | Sí.
+V: La bandera uruguaya tiene un sol. | V | Sí.
+V: Las franjas de la bandera son rojas. | F | Son blancas y celestes.
+V: El himno es la canción de Uruguay. | V | Sí.
+V: La bandera tiene nueve franjas. | V | Sí.
+V: El escudo es una canción. | F | El escudo es un dibujo.
+B: Los símbolos [patrios] son la bandera, el escudo y el himno. La [bandera] tiene un sol. Sus franjas son blancas y [celestes]. Tiene [nueve] franjas. El [himno] es la canción de Uruguay. El [escudo] es otro símbolo.
+A: ¿Cuáles son los símbolos patrios? | Los símbolos patrios son | Nombra bandera, escudo e himno (vale con 2).
+A: ¿Cómo es la bandera de Uruguay? | La bandera tiene | Menciona el sol o las franjas blancas y celestes.
+
+## Uruguay y sus departamentos | 3º y 4º Primaria | departamentos, mapa, Montevideo, capital, 19
+R: Uruguay está dividido en 19 departamentos. La capital del país es Montevideo, que también es un departamento. Al norte está Brasil y al oeste está Argentina. Al sur está el Río de la Plata y al este el océano Atlántico.
+M: ¿En cuántos departamentos está dividido Uruguay? | 19 | 5 | 50 | 2 | Son 19 departamentos.
+M: ¿Cuál es la capital de Uruguay? | Montevideo | Salto | Buenos Aires | Rivera | Montevideo es la capital.
+M: ¿Qué país está al norte de Uruguay? | Brasil | Argentina | Chile | Paraguay | Al norte está Brasil.
+M: ¿Qué país está al oeste de Uruguay? | Argentina | Brasil | Perú | Bolivia | Al oeste está Argentina.
+M: ¿Qué hay al este de Uruguay? | El océano Atlántico | Brasil | La cordillera | Un desierto | Las playas de Rocha dan al océano.
+V: Uruguay tiene 19 departamentos. | V | Sí.
+V: Montevideo es la capital de Uruguay. | V | Sí.
+V: Brasil está al sur de Uruguay. | F | Está al norte.
+V: Argentina está al oeste de Uruguay. | V | Sí.
+V: Montevideo es un departamento. | V | Además de ser la capital.
+V: Uruguay tiene 5 departamentos. | F | Tiene 19.
+B: Uruguay tiene [19] departamentos. La capital es [Montevideo]. Al norte está [Brasil]. Al oeste está [Argentina]. Al sur está el Río de la [Plata]. Al este está el océano [Atlántico].
+A: ¿Cuál es la capital de Uruguay? | La capital es | Responde Montevideo.
+A: ¿Con qué países limita Uruguay? | Uruguay limita con | Nombra Brasil y Argentina (vale con uno).
+
+## José Artigas | 4º a 6º Primaria | Artigas, prócer, Éxodo, Las Piedras, orientales
+R: José Artigas es el héroe más importante de Uruguay. Nació en Montevideo en 1764. En 1811 ganó la batalla de Las Piedras. Después guió el Éxodo del pueblo oriental, cuando muchas familias lo siguieron. Defendía que los pueblos se gobernaran a sí mismos.
+M: ¿Quién es el héroe más importante de Uruguay? | José Artigas | Luis Suárez | Cristóbal Colón | San Martín | Le dicen «el prócer».
+M: ¿Qué batalla ganó Artigas en 1811? | Las Piedras | Sarandí | Waterloo | Maracaná | La batalla de Las Piedras.
+M: ¿Qué fue el Éxodo del pueblo oriental? | Cuando muchas familias siguieron a Artigas | Un partido de fútbol | Una fiesta de carnaval | Un viaje en barco a Europa | El pueblo se fue con él.
+M: ¿Dónde nació Artigas? | En Montevideo | En Buenos Aires | En Madrid | En Salto | Nació en Montevideo en 1764.
+M: ¿Qué defendía Artigas? | Que los pueblos se gobernaran a sí mismos | Que mandara un rey | Que no hubiera escuelas | Que todos se fueran a vivir a Europa | Defendía la libertad de los pueblos.
+V: Artigas es el héroe más importante de Uruguay. | V | Sí.
+V: Artigas ganó la batalla de Las Piedras. | V | En 1811.
+V: Artigas nació en Buenos Aires. | F | Nació en Montevideo.
+V: En el Éxodo muchas familias siguieron a Artigas. | V | Sí.
+V: Artigas quería que mandara un rey. | F | Quería que los pueblos se gobernaran.
+V: Artigas nació en 1764. | V | Sí.
+B: [Artigas] es el héroe más importante de Uruguay. Nació en [Montevideo]. En 1811 ganó la batalla de Las [Piedras]. Muchas familias lo siguieron en el [Éxodo]. Defendía que los [pueblos] se gobernaran solos. Al pueblo de Uruguay le decían [oriental].
+A: ¿Quién fue José Artigas? | Artigas fue | Dice que es el héroe o prócer de Uruguay.
+A: ¿Qué fue el Éxodo? | El Éxodo fue | Dice que muchas familias siguieron a Artigas.

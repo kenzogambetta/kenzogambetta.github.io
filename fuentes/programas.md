@@ -26,5 +26,8 @@ El texto: superestructura, macroestructura, microestructura; oralidad y escritur
 ### Inglés — [programa](https://www.anep.edu.uy/sites/default/files/images/Archivos/programas-ems/finales/tab-1/Ingl%C3%A9s%20-%20DGETP.v3.pdf)
 Apunta a B1 (para alumnos con adecuación, bajar a A2). Present simple y continuous; past simple y continuous; present perfect (for, since, already, yet); futuro con going to y will; modales (can, could, must, might, have to, may); imperativo; condicionales 0, 1 y 2; conectores. Vocabulario: viajes y turismo, estilos de vida, ciencia y tecnología, medios y series, mundo del trabajo (CV, entrevista).
 
+## Primaria (1º a 6º)
+Los archivos fuentes/biblioteca/primaria-*.txt llevan `@nivel Primaria` y se muestran en el botón «Primaria» del buscador. Materias: Matemática, Lengua, Ciencias Naturales, Ciencias Sociales. En "curso" usar "1º Primaria" a "6º Primaria" (o un rango, "3º y 4º Primaria"). Los primeros 12 temas (17/12) son de contenidos clásicos de escuela, todavía sin cotejar con el programa oficial.
+
 ## Pendiente de relevar
-Física 1º EMS; programas de EBI 7º-9º; programas de Primaria (6 grados).
+Programas oficiales de Primaria (EBI 1er y 2º ciclo, Tramos 1 a 4); Física 1º EMS; programas de EBI 7º-9º. Al relevar uno, sumarlo arriba con su link.

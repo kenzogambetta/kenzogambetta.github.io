@@ -1,0 +1,57 @@
+@materia Lengua
+@nivel Primaria
+@acs-temario Las letras y las sílabas; Leer palabras y oraciones; Mayúsculas y punto; El sustantivo; El verbo; El adjetivo; El cuento; Textos instructivos
+@acs-area Leer y comprender textos breves; Escribir oraciones con sentido; Reconocer clases de palabras
+@acs-adaptados Leer palabras y oraciones cortas con apoyo de imágenes; Escribir oraciones de hasta 6 palabras con inicio de frase; Reconocer sustantivos y verbos en oraciones simples; Identificar inicio, desarrollo y final de un cuento con imágenes
+@acs-estrategias Textos cortos con letra grande; Imágenes que acompañan el texto; Inicios de frase; Lectura en voz alta con el adulto; Tiempo extra
+
+## Mayúscula y punto | 1º y 2º Primaria | mayúscula, punto, oración, nombre
+R: Una oración empieza con mayúscula y termina con punto. Los nombres de personas, como Ana o Juan, también van con mayúscula. El punto nos dice que la oración terminó.
+M: ¿Con qué empieza una oración? | Con mayúscula | Con punto | Con un número | Con una coma | La primera letra va en mayúscula.
+M: ¿Con qué termina una oración? | Con punto | Con mayúscula | Con una letra chica | Con un dibujo | El punto marca el final.
+M: ¿Cuál está bien escrita? | Ana come pan. | ana come pan | Ana come pan | ana come pan. | Mayúscula al principio y punto al final.
+M: ¿Qué palabras van siempre con mayúscula? | Los nombres de personas | Todas las palabras | Los números | Las palabras cortas | Ana, Juan, Sofía.
+M: ¿Qué nos dice el punto? | Que la oración terminó | Que hay que gritar | Que es una pregunta | Que empieza la oración | El punto es el final.
+V: Una oración empieza con mayúscula. | V | Sí.
+V: Una oración termina con punto. | V | Sí.
+V: «juan» se escribe con letra chica. | F | Es un nombre: Juan.
+V: El punto va al principio de la oración. | F | Va al final.
+V: «Ana come pan.» está bien escrita. | V | Tiene mayúscula y punto.
+V: Los nombres de personas van con mayúscula. | V | Ana, Juan.
+B: Una oración empieza con [mayúscula]. Una oración termina con [punto]. Los [nombres] de personas van con mayúscula. El punto nos dice que la oración [terminó]. Ana se escribe con [A] mayúscula. Juan se escribe con [J] mayúscula.
+A: ¿Cómo empieza y cómo termina una oración? | Una oración empieza con | Dice mayúscula al principio y punto al final.
+A: Escribí tu nombre con mayúscula. | Mi nombre es | Escribe su nombre con la primera letra en mayúscula.
+
+## El sustantivo y el verbo | 3º y 4º Primaria | sustantivo, verbo, nombre, acción, palabras
+R: El sustantivo es la palabra que nombra cosas, personas o animales, como perro, mesa o Ana. El verbo es la palabra que dice una acción, lo que se hace, como correr, comer o saltar. En «El perro corre», perro es el sustantivo y corre es el verbo.
+M: ¿Qué es un sustantivo? | La palabra que nombra cosas, personas o animales | La palabra que dice una acción | Un signo | Un número | Perro, mesa, Ana.
+M: ¿Qué es un verbo? | La palabra que dice una acción | La palabra que nombra un animal | Una letra | Un punto | Correr, comer, saltar.
+M: En «El perro corre», ¿cuál es el verbo? | corre | perro | el | punto | Correr es una acción.
+M: ¿Cuál de estas palabras es un sustantivo? | mesa | saltar | comer | correr | Mesa nombra una cosa.
+M: ¿Cuál de estas palabras es un verbo? | saltar | gato | casa | Ana | Saltar es una acción.
+V: «Perro» es un sustantivo. | V | Nombra un animal.
+V: «Comer» es un verbo. | V | Es una acción.
+V: «Mesa» es un verbo. | F | Mesa es un sustantivo.
+V: El verbo dice una acción. | V | Lo que se hace.
+V: En «El perro corre», corre es el sustantivo. | F | Corre es el verbo.
+V: «Ana» es un sustantivo. | V | Nombra a una persona.
+B: El [sustantivo] nombra cosas, personas o animales. El [verbo] dice una acción. Perro y [mesa] son sustantivos. Correr y [comer] son verbos. En «El perro corre», [perro] es el sustantivo y [corre] es el verbo.
+A: ¿Qué diferencia hay entre un sustantivo y un verbo? | El sustantivo nombra y el verbo | Dice que el sustantivo nombra cosas y el verbo dice acciones.
+A: Escribí una oración con un animal y una acción. | El | Escribe una oración con un sustantivo y un verbo, por ejemplo «El gato duerme».
+
+## Las partes del cuento | 3º a 6º Primaria | cuento, inicio, nudo, desenlace, personajes
+R: Un cuento tiene tres partes. En el inicio conocemos a los personajes y el lugar. En el nudo aparece un problema. En el desenlace se resuelve el problema y termina el cuento. En «Caperucita Roja», el problema es el lobo y el final es cuando la salvan.
+M: ¿Cuántas partes tiene un cuento? | Tres | Una | Diez | Ninguna | Inicio, nudo y desenlace.
+M: ¿Qué pasa en el inicio? | Conocemos a los personajes y el lugar | Se resuelve el problema | Termina el cuento | Aparece la palabra fin | Es la presentación.
+M: ¿Qué aparece en el nudo? | Un problema | El final | Los créditos | El índice | El nudo es el problema.
+M: ¿Qué pasa en el desenlace? | Se resuelve el problema | Aparece el problema | Conocemos el lugar | Empieza el cuento | Es el final.
+M: En «Caperucita Roja», ¿cuál es el problema? | El lobo | La canasta | La abuela cocinando | El bosque lindo | El lobo engaña a Caperucita.
+V: Un cuento tiene inicio, nudo y desenlace. | V | Son las tres partes.
+V: En el nudo aparece un problema. | V | Sí.
+V: El desenlace es el principio del cuento. | F | Es el final.
+V: En el inicio conocemos a los personajes. | V | Sí.
+V: En «Caperucita Roja» el problema es la abuela. | F | El problema es el lobo.
+V: En el desenlace se resuelve el problema. | V | Sí.
+B: Un cuento tiene tres [partes]. En el [inicio] conocemos a los personajes. En el [nudo] aparece un problema. En el [desenlace] se resuelve el problema. Los [personajes] son quienes viven la historia. En Caperucita, el problema es el [lobo].
+A: ¿Cuáles son las partes de un cuento? | Las partes son | Nombra inicio, nudo y desenlace.
+A: ¿Qué pasa en el nudo de un cuento? | En el nudo | Dice que aparece un problema.

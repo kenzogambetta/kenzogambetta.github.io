@@ -1,0 +1,57 @@
+@materia Matemática
+@nivel Primaria
+@acs-temario Números hasta el 100; Suma y resta; Números hasta el 1000; Multiplicación; División; Fracciones; Medidas; Figuras geométricas
+@acs-area Resolver problemas con números naturales; Comprender las operaciones básicas; Reconocer figuras y medidas
+@acs-adaptados Contar y comparar cantidades con material concreto; Resolver sumas y restas con apoyo de dibujos; Reconocer la multiplicación como suma repetida; Identificar fracciones simples con dibujos
+@acs-estrategias Material concreto (fichas, palitos, dinero de juguete); Consignas cortas y de a una; Ejemplo resuelto antes de cada ejercicio; Tiempo extra; Opción de respuesta oral
+
+## Sumar y restar | 1º y 2º Primaria | suma, resta, más, menos, juntar, quitar
+R: Sumar es juntar cosas. Si tengo 3 caramelos y me dan 2, tengo 5. Restar es quitar. Si tengo 5 caramelos y como 2, me quedan 3.
+M: ¿Qué hacemos cuando sumamos? | Juntamos cosas | Quitamos cosas | Repartimos cosas | Rompemos cosas | Sumar es juntar.
+M: Tengo 3 caramelos y me dan 2. ¿Cuántos tengo? | 5 | 1 | 6 | 32 | 3 + 2 = 5.
+M: Tengo 5 caramelos y como 2. ¿Cuántos me quedan? | 3 | 7 | 2 | 52 | 5 − 2 = 3.
+M: ¿Qué signo usamos para sumar? | + | − | = | × | El signo más es +.
+M: ¿Qué hacemos cuando restamos? | Quitamos cosas | Juntamos cosas | Pintamos cosas | Contamos hasta 100 | Restar es quitar.
+V: Sumar es juntar cosas. | V | Sí, juntamos.
+V: 3 + 2 = 5. | V | Tres más dos es cinco.
+V: Restar es juntar cosas. | F | Restar es quitar.
+V: 5 − 2 = 3. | V | Cinco menos dos es tres.
+V: El signo − es para sumar. | F | El signo − es para restar.
+V: Si como caramelos, me quedan menos. | V | Al quitar, quedan menos.
+B: Sumar es [juntar]. Restar es [quitar]. Para sumar usamos el signo [más]. Para restar usamos el signo [menos]. Si tengo 3 y me dan 2, tengo [5]. Si tengo 5 y como 2, me quedan [3].
+A: ¿Qué es sumar? | Sumar es | Dice que es juntar o agregar cosas.
+A: ¿Qué es restar? | Restar es | Dice que es quitar o sacar cosas.
+
+## La multiplicación | 3º Primaria | multiplicar, tablas, por, veces, suma repetida
+R: Multiplicar es sumar el mismo número muchas veces. Si hay 3 platos con 2 galletitas cada uno, hay 2 + 2 + 2 = 6 galletitas. Eso es 3 × 2 = 6. El signo de multiplicar es ×.
+M: ¿Qué es multiplicar? | Sumar el mismo número muchas veces | Quitar cosas | Repartir en partes | Contar hacia atrás | Es una suma repetida.
+M: Hay 3 platos con 2 galletitas cada uno. ¿Cuántas galletitas hay? | 6 | 5 | 32 | 1 | 2 + 2 + 2 = 6.
+M: ¿Qué signo usamos para multiplicar? | × | + | − | = | El signo × se lee «por».
+M: ¿Cómo se escribe 2 + 2 + 2 como multiplicación? | 3 × 2 | 2 + 3 | 2 − 2 | 3 + 2 | El 2 aparece 3 veces.
+M: ¿Cuánto es 4 × 2? | 8 | 6 | 42 | 2 | 2 + 2 + 2 + 2 = 8.
+V: Multiplicar es sumar el mismo número muchas veces. | V | Es una suma repetida.
+V: 3 × 2 = 6. | V | 2 + 2 + 2 = 6.
+V: El signo × se lee «más». | F | Se lee «por».
+V: 2 + 2 + 2 es lo mismo que 3 × 2. | V | El 2 aparece 3 veces.
+V: Multiplicar es quitar cosas. | F | Quitar es restar.
+V: 4 × 2 = 8. | V | 2 + 2 + 2 + 2 = 8.
+B: Multiplicar es [sumar] el mismo número muchas veces. El signo de multiplicar es [×] y se lee [por]. Hay 3 [platos] con 2 galletitas cada uno. En total hay [6] galletitas. Se escribe 3 × 2 = [6].
+A: ¿Qué es multiplicar? | Multiplicar es | Dice que es sumar el mismo número varias veces.
+A: ¿Cuántas galletitas hay en 3 platos con 2 cada uno? | Hay | Responde 6, con o sin la cuenta.
+
+## Las fracciones | 4º y 5º Primaria | fracción, mitad, cuarto, partes iguales, pizza
+R: Una fracción es una parte de algo que se corta en partes iguales. Si cortamos una pizza en 2 partes iguales, cada parte es un medio (1/2). Si la cortamos en 4 partes iguales, cada parte es un cuarto (1/4). El número de abajo dice en cuántas partes cortamos.
+M: ¿Qué es una fracción? | Una parte de algo cortado en partes iguales | Un número muy grande | Una suma | Una figura redonda | Las partes tienen que ser iguales.
+M: Cortamos una pizza en 2 partes iguales. ¿Cómo se llama cada parte? | Un medio | Un cuarto | Un tercio | Un entero | 1/2 es un medio.
+M: Cortamos una pizza en 4 partes iguales. ¿Cómo se llama cada parte? | Un cuarto | Un medio | Un quinto | Dos enteros | 1/4 es un cuarto.
+M: En 1/4, ¿qué dice el número de abajo? | En cuántas partes cortamos | Cuántas pizzas hay | Cuánto cuesta | La hora | El de abajo es el denominador.
+M: ¿Cómo se escribe «un medio»? | 1/2 | 2/1 | 1/4 | 12 | Una parte de dos.
+V: Para hacer fracciones, las partes tienen que ser iguales. | V | Si no, no son fracciones.
+V: Un medio se escribe 1/2. | V | Una parte de dos.
+V: Un cuarto es más grande que un medio. | F | Si cortamos en más partes, cada parte es más chica.
+V: Si corto una pizza en 4 partes iguales, cada una es 1/4. | V | Un cuarto.
+V: El número de abajo dice cuántas pizzas hay. | F | Dice en cuántas partes cortamos.
+V: Dos medios forman una pizza entera. | V | 1/2 + 1/2 = 1.
+B: Una [fracción] es una parte de algo cortado en partes [iguales]. Si cortamos una pizza en 2 partes, cada una es un [medio]. Si la cortamos en 4 partes, cada una es un [cuarto]. El número de [abajo] dice en cuántas partes cortamos. Un medio se escribe [1/2].
+A: ¿Qué es una fracción? | Una fracción es | Dice que es una parte de algo dividido en partes iguales.
+A: ¿Qué es un cuarto de pizza? | Un cuarto es | Dice que es una de las 4 partes iguales.

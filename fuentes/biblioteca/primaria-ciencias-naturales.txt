@@ -1,0 +1,57 @@
+@materia Ciencias Naturales
+@nivel Primaria
+@acs-temario Seres vivos y no vivos; Las plantas; Los animales; El cuerpo humano; Los sentidos; El agua y sus estados; El sistema solar; La alimentación saludable
+@acs-area Reconocer características de los seres vivos; Conocer el cuerpo humano y cuidarlo; Observar fenómenos de la naturaleza
+@acs-adaptados Diferenciar seres vivos y no vivos con imágenes; Nombrar partes de una planta en un dibujo rotulado; Reconocer los cinco sentidos y su órgano; Identificar los estados del agua con ejemplos de la cocina
+@acs-estrategias Imágenes y dibujos rotulados; Experiencias concretas (cocina, patio, huerta); Consignas cortas; Opción de respuesta oral; Tiempo extra
+
+## Seres vivos y no vivos | 1º y 2º Primaria | vivo, no vivo, nacer, crecer, morir
+R: Los seres vivos nacen, crecen, se alimentan y mueren. Un perro, una planta y una persona son seres vivos. Una piedra, una mesa y una pelota no son seres vivos, porque no nacen ni crecen.
+M: ¿Qué hacen los seres vivos? | Nacen, crecen, se alimentan y mueren | Nada | Solo se rompen | Se pintan | Así se reconocen.
+M: ¿Cuál es un ser vivo? | Un perro | Una piedra | Una mesa | Una pelota | El perro nace y crece.
+M: ¿Cuál NO es un ser vivo? | Una piedra | Una planta | Un gato | Una persona | La piedra no nace ni crece.
+M: ¿Por qué una pelota no es un ser vivo? | Porque no nace ni crece | Porque es redonda | Porque es de colores | Porque rebota | No hace lo de los seres vivos.
+M: ¿Una planta es un ser vivo? | Sí, porque nace y crece | No, porque no camina | No, porque es verde | No, porque no habla | Las plantas crecen y se alimentan.
+V: Un perro es un ser vivo. | V | Nace, crece y se alimenta.
+V: Una piedra es un ser vivo. | F | No nace ni crece.
+V: Las plantas son seres vivos. | V | Nacen y crecen.
+V: Los seres vivos se alimentan. | V | Sí.
+V: Una mesa crece. | F | No es un ser vivo.
+V: Las personas somos seres vivos. | V | Nacemos y crecemos.
+B: Los seres [vivos] nacen, crecen y mueren. Un [perro] es un ser vivo. Una [planta] también es un ser vivo. Una [piedra] no es un ser vivo. Los seres vivos se [alimentan]. Una mesa no [crece].
+A: ¿Cómo sabemos si algo es un ser vivo? | Es un ser vivo si | Dice que nace, crece, se alimenta o muere.
+A: Nombrá un ser vivo y algo que no sea vivo. | Un ser vivo es | Nombra uno de cada, por ejemplo perro y piedra.
+
+## Los cinco sentidos | 1º a 3º Primaria | sentidos, vista, oído, olfato, gusto, tacto
+R: Tenemos cinco sentidos. Con la vista vemos, usando los ojos. Con el oído escuchamos, usando las orejas. Con el olfato olemos, usando la nariz. Con el gusto sentimos los sabores, usando la lengua. Con el tacto sentimos si algo es suave o áspero, usando la piel.
+M: ¿Cuántos sentidos tenemos? | Cinco | Dos | Diez | Uno | Vista, oído, olfato, gusto y tacto.
+M: ¿Con qué olemos? | Con la nariz | Con los ojos | Con las orejas | Con la lengua | El olfato está en la nariz.
+M: ¿Con qué sentido escuchamos música? | El oído | El gusto | El olfato | El tacto | Escuchamos con las orejas.
+M: ¿Con qué sentimos si la torta es dulce? | Con la lengua | Con los ojos | Con la nariz | Con el pelo | El gusto está en la lengua.
+M: ¿Qué parte del cuerpo usa el tacto? | La piel | La nariz | Los ojos | Las orejas | Sentimos con la piel.
+V: Tenemos cinco sentidos. | V | Sí.
+V: Vemos con los ojos. | V | Es la vista.
+V: Olemos con las orejas. | F | Olemos con la nariz.
+V: El gusto está en la lengua. | V | Sí.
+V: Con el tacto sentimos si algo es suave. | V | Con la piel.
+V: Escuchamos con la nariz. | F | Escuchamos con las orejas.
+B: Tenemos cinco [sentidos]. Vemos con los [ojos]. Escuchamos con las [orejas]. Olemos con la [nariz]. Sentimos los sabores con la [lengua]. Con la [piel] sentimos si algo es suave.
+A: ¿Qué sentido usamos para oler una flor? | Usamos el | Responde olfato o nariz.
+A: Nombrá los cinco sentidos. | Los sentidos son | Nombra vista, oído, olfato, gusto y tacto (vale con 3 o más).
+
+## Los estados del agua | 3º a 5º Primaria | agua, sólido, líquido, gaseoso, hielo, vapor
+R: El agua puede estar en tres estados. Sólida, como el hielo del congelador. Líquida, como el agua de la canilla. Gaseosa, como el vapor que sale de la olla cuando hierve. Con frío el agua se congela y con calor se evapora.
+M: ¿En cuántos estados puede estar el agua? | Tres | Uno | Cinco | Diez | Sólido, líquido y gaseoso.
+M: ¿En qué estado está el hielo? | Sólido | Líquido | Gaseoso | Ninguno | El hielo es agua sólida.
+M: ¿Qué es el vapor que sale de la olla? | Agua en estado gaseoso | Humo de fuego | Hielo | Aire frío | El agua hierve y se evapora.
+M: ¿Qué le pasa al agua en el congelador? | Se congela y se hace hielo | Se evapora | Desaparece | Se vuelve leche | Con frío se congela.
+M: ¿Cómo está el agua de la canilla? | Líquida | Sólida | Gaseosa | Congelada | Corre y moja.
+V: El hielo es agua en estado sólido. | V | Sí.
+V: El agua de la canilla es líquida. | V | Sí.
+V: El vapor es agua en estado sólido. | F | Es gaseoso.
+V: Con frío el agua se congela. | V | Se hace hielo.
+V: Con calor el agua se evapora. | V | Se hace vapor.
+V: El hielo es gaseoso. | F | Es sólido.
+B: El agua tiene tres [estados]. El hielo es agua [sólida]. El agua de la canilla es [líquida]. El vapor es agua [gaseosa]. Con frío el agua se [congela]. Con calor el agua se [evapora].
+A: ¿Qué pasa con el agua cuando la ponemos en el congelador? | En el congelador el agua | Dice que se congela o se hace hielo.
+A: ¿Cuáles son los tres estados del agua? | Los estados son | Nombra sólido, líquido y gaseoso, o hielo, agua y vapor.

@@ -51,7 +51,7 @@
         <label><input type="radio" name="tipo" value="deber"><b>Tarea del día</b><small>Una página, práctica diaria</small></label>
         <label><input type="radio" name="tipo" value="escrito"><b>Escrito</b><small>Repaso a fondo, varias páginas</small></label>
         <label><input type="radio" name="tipo" value="ficha"><b>Ficha para estudiar</b><small>Resumen visual del tema, una página</small></label>
-        <label><input type="radio" name="tipo" value="acs"><b>Adecuación curricular</b><small>Formato ACS para el liceo</small></label>
+        <label><input type="radio" name="tipo" value="acs"><b>Adecuación curricular</b><small>Formato ACS, liceo o escuela</small></label>
         <label><input type="radio" name="tipo" value="cierre"><b>Cierre de la semana</b><small>Hoja lista para imprimir</small></label>
       </div>
     </section>
@@ -59,6 +59,7 @@
     <section class="paso" id="pasoBiblio">
       <h2><span class="n">3</span>Elegí el tema</h2>
       <p class="ayuda" id="biblioAyuda">Buscá lo que están dando en clase. La hoja se completa sola y después la podés ajustar.</p>
+      <div class="chips nivel" id="bNivel"></div>
       <input type="text" id="bBuscar" placeholder="Ej.: célula, Revolución Francesa, fracciones…" autocomplete="off" aria-label="Buscar tema">
       <div class="chips" id="bMaterias"></div>
       <ul class="temas" id="bResultados"></ul>

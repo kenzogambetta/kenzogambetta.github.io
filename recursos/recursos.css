@@ -186,3 +186,4 @@ body.imprimiendo #zona-impresion { display: block; }
 .hoja .f-tarj small{font-size:.82em;color:#333;line-height:1.3}
 .hoja .f-int{border:1px dashed var(--c);border-radius:8px;padding:5px 10px;margin-top:8px;font-size:.95em}
 .hoja .f-nom{white-space:nowrap;margin-left:auto}
+.chips.nivel{margin-bottom:.4rem}.chips.nivel label{font-weight:600;padding:.45rem 1.1rem}
