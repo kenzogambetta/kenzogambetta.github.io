@@ -72,7 +72,7 @@
     img.src = "img/web/pez-" + (1 + Math.floor(Math.random() * 3)) + ".svg";
     el.appendChild(img); capa.appendChild(el);
     var dir = Math.random() < 0.5 ? 1 : -1, ph = rnd(0, 6.28);
-    var f = { el: el, w: w, dir: dir, x: dir > 0 ? -w : W + w, y: rnd(H * 0.1, H * 0.92), base: 0, spd: rnd(38, 78), ph: ph,
+    var f = { el: el, w: w, dir: dir, x: dir > 0 ? -w : W + w, y: rnd(H * 0.1, H * 0.92), base: 0, spd: rnd(20, 40), ph: ph,
               leaving: !!ambient, linger: 0, food: null, state: "swim", eatT: 0, tilt: 0 };
     f.base = f.y; fish.push(f); place(f); return f;
   }
@@ -150,7 +150,7 @@
         place(f); return;
       }
       if (f.state === "chase" && f.food) {
-        var dx = f.food.x - f.x, dy = f.food.y - f.y, d = Math.hypot(dx, dy), sp = f.spd * 2.6 * dt;
+        var dx = f.food.x - f.x, dy = f.food.y - f.y, d = Math.hypot(dx, dy), sp = f.spd * 2.2 * dt;
         if (d < 12) { var cf = f.food; f.food = null; removeFood(cf); f.state = "eat"; f.eatT = 0; f.linger = now + rnd(5000, 9000); }
         else { f.x += dx / d * Math.min(sp, d); f.y += dy / d * Math.min(sp, d); if (Math.abs(dx) > 4) f.dir = dx > 0 ? 1 : -1; f.tilt = Math.max(-16, Math.min(16, dy / d * 16 * f.dir)); }
       } else if (f.state === "eat") {

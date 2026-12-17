@@ -18,8 +18,9 @@
   function bg(el) { var c = getComputedStyle(el).backgroundColor; return c && c !== "rgba(0, 0, 0, 0)" && c !== "transparent" ? c : null; }
   var secs = document.querySelectorAll("main > *, body > section, body > div");
   document.querySelectorAll("section.sec").forEach(function (s, i) {
-    var p = s.previousElementSibling; while (p && !bg(p)) p = p.previousElementSibling;
-    if (!p) return; var col = bg(p); if (!col || col === bg(s)) return;
+    var host = s.parentElement && s.parentElement.classList.contains("mar-zona") ? s.parentElement : s;
+    var p = host.previousElementSibling; while (p && !bg(p)) p = p.previousElementSibling;
+    if (!p) return; var col = bg(p); if (!col || col === bg(host)) return;
     var d = document.createElement("div"); d.className = "ola"; d.style.setProperty("--t", (18 + (i % 3) * 5) + "s");
     d.innerHTML = svg(col, false) + svg(col, false);
     if (getComputedStyle(s).position === "static") s.style.position = "relative";
