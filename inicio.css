@@ -200,13 +200,9 @@ summary:focus-visible{outline:2px solid rgba(20,35,63,.45);outline-offset:4px;bo
 .mar-hint.ya{opacity:0}
 @media (prefers-reduced-motion:reduce){.mar-hint{display:none}}
 
-/* Las tarjetas de "capaz esto te resuena" asoman por un hueco que la arena va abriendo desde el centro hacia los bordes */
-@property --ab{syntax:"<percentage>";inherits:true;initial-value:0%}
-.tile.rv{opacity:1;transform:none;--ab:0%;transition:--ab 2.2s cubic-bezier(.3,.1,.2,1) var(--d,0s),transform .35s cubic-bezier(.2,.8,.2,1)}
-.tile.rv.in{--ab:112%}
-.tile::after,.tile::before{content:"";position:absolute;inset:0;pointer-events:none;border-radius:var(--radio);z-index:3}
-.tile::after{background:radial-gradient(circle at 20% 30%,#D9C79B 0 1.2px,transparent 1.6px) 0 0/9px 9px,radial-gradient(circle at 70% 60%,#CDB887 0 1px,transparent 1.4px) 0 0/6px 7px,radial-gradient(circle at 45% 80%,#E6D9B8 0 1.4px,transparent 1.8px) 0 0/11px 10px,#EEE3C6;-webkit-mask-image:radial-gradient(ellipse 100% 100% at 50% 50%,transparent calc(var(--ab) - 8%),#000 var(--ab));mask-image:radial-gradient(ellipse 100% 100% at 50% 50%,transparent calc(var(--ab) - 8%),#000 var(--ab))}
-.tile::before{background:radial-gradient(ellipse 100% 100% at 50% 50%,transparent calc(var(--ab) - 20%),rgba(70,52,26,.28) calc(var(--ab) - 9%),transparent calc(var(--ab) + 1%));opacity:.9}
-.tile.in::before{animation:ab-fin 2.6s ease-out forwards}
-@keyframes ab-fin{0%,70%{opacity:.9}100%{opacity:0}}
-@media (prefers-reduced-motion:reduce){.tile.rv{--ab:112%;transition:none}.tile::after,.tile::before{display:none}}
+/* Las tarjetas de "capaz esto te resuena": las cubre arena que se desmorona y cae con gravedad (iconos.js) */
+.tile.rv{opacity:1;transform:none;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.tile.rv::after{content:"";position:absolute;inset:0;z-index:3;pointer-events:none;background:#E7D7AE}
+.tile.rv.arena-lista::after{display:none}
+.tile .arena-cv{position:absolute;inset:0;width:100%;height:100%;z-index:3;pointer-events:none}
+@media (prefers-reduced-motion:reduce){.tile.rv::after{display:none}}
