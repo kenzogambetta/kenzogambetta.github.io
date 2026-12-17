@@ -200,9 +200,3 @@ summary:focus-visible{outline:2px solid rgba(20,35,63,.45);outline-offset:4px;bo
 .mar-hint.ya{opacity:0}
 @media (prefers-reduced-motion:reduce){.mar-hint{display:none}}
 
-/* Las tarjetas de "capaz esto te resuena": las cubre arena que se desmorona y cae con gravedad (iconos.js) */
-.tile.rv{opacity:1;transform:none;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
-.tile.rv::after{content:"";position:absolute;inset:0;z-index:3;pointer-events:none;background:#EEF0F3}
-.tile.rv.arena-lista::after{display:none}
-.tile .arena-cv{position:absolute;inset:0;width:100%;height:100%;z-index:3;pointer-events:none}
-@media (prefers-reduced-motion:reduce){.tile.rv::after{display:none}}
