@@ -48,14 +48,14 @@
 })();
 
 (function () {
-  // Mar en toda la sección final: peces por atrás, un pulpo cada tanto, y comida con el clic.
-  // Muchas migas atraen a muchos peces. Solo se animan transform y opacity; pausa cuando no se ve.
+  // Mar en toda la sección final: peces por atrás y migas de comida que caen con el clic.
+  // Cada clic suelta de 2 a 5 migas que se hunden despacio; los peces las agarran en el agua. Solo se animan transform y opacity; pausa cuando no se ve.
   var sec = document.getElementById("contacto"), capa = document.getElementById("mar");
   if (!sec || !capa) return;
   if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   var hint = document.getElementById("mar-hint");
-  var W = 0, H = 0, visible = false, raf = 0, last = 0, nextAmb = 0, nextSwarm = 0, nextOct = 0, firstSeen = true;
-  var fish = [], foods = [], oct = null;
+  var W = 0, H = 0, visible = false, raf = 0, last = 0, nextAmb = 0, nextSwarm = 0, firstSeen = true;
+  var fish = [], foods = [];
   function rnd(a, b) { return a + Math.random() * (b - a); }
   function size() { W = sec.clientWidth; H = sec.clientHeight; }
   size(); addEventListener("resize", size);
@@ -76,35 +76,31 @@
     f.base = f.y; fish.push(f); place(f); return f;
   }
   function removeFish(f) { if (f.el.parentNode) f.el.parentNode.removeChild(f.el); fish.splice(fish.indexOf(f), 1); }
-  function spawnOct() {
-    if (oct) return;
-    var w = Math.max(96, Math.min(150, W * 0.12));
-    var el = document.createElement("div"); el.className = "mar-p"; el.style.width = w.toFixed(0) + "px";
-    var inn = document.createElement("span"); inn.className = "mar-pulso";
-    var img = document.createElement("img"); img.alt = ""; img.draggable = false; img.src = "img/web/pulpo.svg";
-    inn.appendChild(img); el.appendChild(inn); capa.appendChild(el);
-    var dir = Math.random() < 0.5 ? 1 : -1;
-    oct = { el: el, w: w, dir: dir, x: dir > 0 ? -w : W + w, y: rnd(H * 0.45, H * 0.8), base: 0, ph: rnd(0, 6.28), t: 0, life: rnd(20, 28), food: null, eatT: 0, tilt: 0 };
-    oct.base = oct.y; place(oct);
-  }
+  var TONOS = ["#F3B56B", "#D98E4A", "#E9CFA0", "#C97F3F"];
   function dropFood(x, y) {
-    var el = document.createElement("i"); el.className = "mar-comida"; capa.appendChild(el);
-    var fd = { el: el, x: x, y: y, bites: 3, age: 0, eaters: 0 };
-    el.style.transform = "translate3d(" + x + "px," + y + "px,0)"; foods.push(fd);
+    var n = 2 + Math.floor(Math.random() * 4);
+    for (var i = 0; i < n; i++) {
+      var s = rnd(2, 3.6), el = document.createElement("i"); el.className = "mar-comida";
+      el.style.width = el.style.height = s.toFixed(1) + "px"; el.style.margin = (-s / 2).toFixed(1) + "px 0 0 " + (-s / 2).toFixed(1) + "px";
+      el.style.background = TONOS[Math.floor(Math.random() * TONOS.length)];
+      capa.appendChild(el);
+      var fd = { el: el, x: x + rnd(-16, 16), y: y + rnd(-8, 8), vy: rnd(26, 46), vx: rnd(-5, 5), ph: rnd(0, 6.28), claim: null };
+      el.style.transform = "translate3d(" + fd.x.toFixed(1) + "px," + fd.y.toFixed(1) + "px,0)"; foods.push(fd);
+    }
     if (hint) hint.classList.add("ya");
     if (!raf && visible) { last = performance.now(); raf = requestAnimationFrame(tick); }
   }
   function removeFood(fd) {
-    if (fd.el.parentNode) fd.el.parentNode.removeChild(fd.el); foods.splice(foods.indexOf(fd), 1);
-    fish.forEach(function (f) { if (f.food === fd) { f.food = null; f.state = "swim"; f.linger = performance.now() + rnd(6000, 11000); f.base = f.y; } });
-    if (oct && oct.food === fd) oct.food = null;
+    if (fd.el.parentNode) fd.el.parentNode.removeChild(fd.el); var i = foods.indexOf(fd); if (i >= 0) foods.splice(i, 1);
+    fish.forEach(function (f) { if (f.food === fd) { f.food = null; if (f.state === "chase") { f.state = "swim"; f.base = f.y; } } });
   }
-  function nearestFood(o, cap) {
+  function nearestFood(o) {
     var best = null, bd = 1e9;
     foods.forEach(function (fd) {
-      if (fd.bites <= 0 || fd.eaters >= cap) return;
+      if (fd.claim && fd.claim !== o && fd.claim.food === fd) return;
       var d = Math.abs(fd.x - o.x) + Math.abs(fd.y - o.y); if (d < bd) { bd = d; best = fd; }
     });
+    if (best) best.claim = o;
     return best;
   }
   sec.addEventListener("click", function (e) {
@@ -115,61 +111,41 @@
   function tick(now) {
     raf = 0; if (!visible) return;
     var dt = Math.min(0.05, (now - last) / 1000); last = now;
-    // comida: cae despacio, se come entre varios
+    // migas: se hunden despacio, con un leve vaivén; si llegan al fondo, desaparecen
     foods.slice().forEach(function (fd) {
-      fd.age += dt; fd.eaters = 0;
-      var floor = H - 18; if (fd.y < floor) fd.y = Math.min(floor, fd.y + 18 * dt);
+      fd.y += fd.vy * dt; fd.x += (fd.vx + Math.sin(now / 700 + fd.ph) * 6) * dt;
+      if (fd.y > H + 8) { removeFood(fd); return; }
+      fd.el.style.transform = "translate3d(" + fd.x.toFixed(1) + "px," + fd.y.toFixed(1) + "px,0)";
     });
     // peces
     fish.slice().forEach(function (f) {
       var t = now / 1000;
       if (f.state === "swim" && !f.leaving && f.linger && now > f.linger) f.leaving = true;
-      if (f.state === "swim" && f.leaving === false && !f.food) {
-        var nf = nearestFood(f, 5); if (nf) { f.food = nf; f.state = "chase"; }
-      } else if (f.state === "swim" && !f.food && foods.length) {
-        var nf2 = nearestFood(f, 5); if (nf2 && !f.leaving) { f.food = nf2; f.state = "chase"; }
-      }
+      if (f.state === "swim" && !f.food && foods.length && !f.leaving) { var nf = nearestFood(f); if (nf) { f.food = nf; f.state = "chase"; } }
       if (f.state === "chase" && f.food) {
-        var dx = f.food.x - f.x, dy = f.food.y - f.y, d = Math.hypot(dx, dy), sp = f.spd * 2.4 * dt;
-        if (d < 14) { f.state = "eat"; f.eatT = 0; }
-        else { f.x += dx / d * Math.min(sp, d); f.y += dy / d * Math.min(sp, d); if (Math.abs(dx) > 4) f.dir = dx > 0 ? 1 : -1; f.tilt = Math.max(-14, Math.min(14, dy / d * 14 * f.dir)); }
-      } else if (f.state === "eat" && f.food) {
-        f.food.eaters++; f.food.bites -= dt * 0.9; f.eatT += dt;
-        f.x += Math.sin(t * 9 + f.ph) * 0.35; f.y += Math.cos(t * 7 + f.ph) * 0.25; f.tilt = 12 * f.dir;
-        if (f.food.bites <= 0) removeFood(f.food);
+        var dx = f.food.x - f.x, dy = f.food.y - f.y, d = Math.hypot(dx, dy), sp = f.spd * 2.6 * dt;
+        if (d < 12) { var cf = f.food; f.food = null; removeFood(cf); f.state = "eat"; f.eatT = 0; f.linger = now + rnd(5000, 9000); }
+        else { f.x += dx / d * Math.min(sp, d); f.y += dy / d * Math.min(sp, d); if (Math.abs(dx) > 4) f.dir = dx > 0 ? 1 : -1; f.tilt = Math.max(-16, Math.min(16, dy / d * 16 * f.dir)); }
+      } else if (f.state === "eat") {
+        f.eatT += dt; f.tilt = 10 * f.dir; f.x += Math.sin(now / 70) * 0.3;
+        if (f.eatT > 0.35) { f.state = "swim"; f.base = f.y; }
       } else {
-        f.state = "swim"; f.x += f.dir * f.spd * dt; f.base += (Math.random() - 0.5) * 0; f.y = f.base + Math.sin(t * 1.5 + f.ph) * 10; f.tilt *= 0.9;
+        f.state = "swim"; f.x += f.dir * f.spd * dt; f.y = f.base + Math.sin(now / 1000 * 1.5 + f.ph) * 10; f.tilt *= 0.9;
         if (!f.leaving) {
           if (f.x > W - f.w * 0.4) f.dir = -1; else if (f.x < f.w * 0.4) f.dir = 1;
         } else if (f.x < -f.w * 1.6 || f.x > W + f.w * 1.6) { removeFish(f); return; }
       }
       place(f);
     });
-    // pulpo
-    if (oct) {
-      var o = oct, t2 = now / 1000; o.t += dt;
-      if (!o.food && foods.length) o.food = nearestFood(o, 3);
-      if (o.food && o.food.bites > 0) {
-        var ddx = o.food.x - o.x, ddy = o.food.y - 12 - o.y, dd = Math.hypot(ddx, ddy);
-        if (dd < 20) { o.food.eaters++; o.food.bites -= dt * 0.5; if (o.food.bites <= 0) removeFood(o.food); }
-        else { var s2 = 46 * dt; o.x += ddx / dd * Math.min(s2, dd); o.y += ddy / dd * Math.min(s2, dd); o.dir = ddx > 0 ? 1 : -1; }
-      } else {
-        o.food = null;
-        if (o.t < o.life) { o.x += o.dir * 26 * dt; o.y = o.base + Math.sin(t2 * 0.9 + o.ph) * 22; if (o.x > W + o.w * 0.5) o.dir = -1; else if (o.x < -o.w * 0.5 && o.t > 2) o.dir = 1; }
-        else { o.x += o.dir * 40 * dt; o.y -= 6 * dt; }
-      }
-      o.tilt = Math.sin(t2 * 0.9 + o.ph) * 4; place(o);
-      if (o.t > o.life && (o.x < -o.w * 1.2 || o.x > W + o.w * 1.2)) { if (o.el.parentNode) o.el.parentNode.removeChild(o.el); oct = null; nextOct = now + rnd(30000, 50000); }
-    } else if (now > nextOct) { spawnOct(); }
     // nuevos peces: ambientales cada tanto; con comida, se arma un cardumen
-    var target = Math.min(14, foods.length ? 2 + foods.length * 2 : 0);
+    var target = Math.min(12, foods.length ? 1 + Math.ceil(foods.length * 0.8) : 0);
     if (fish.length < target && now > nextSwarm) { spawnFish(false).linger = performance.now() + 20000; nextSwarm = now + 260; }
     if (!foods.length && fish.length < 3 && now > nextAmb) { spawnFish(true); nextAmb = now + rnd(5000, 10000); }
-    if (fish.length || foods.length || oct || true) raf = requestAnimationFrame(tick);
+    raf = requestAnimationFrame(tick);
   }
   function arranca() {
     var n = performance.now();
-    if (firstSeen) { firstSeen = false; nextAmb = n + 1500; nextOct = n + 9000; }
+    if (firstSeen) { firstSeen = false; nextAmb = n + 1500; }
     if (!raf) { last = n; raf = requestAnimationFrame(tick); }
   }
   if ("IntersectionObserver" in window) {
