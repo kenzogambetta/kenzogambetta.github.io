@@ -31,15 +31,15 @@ function guardarDoc() { ALMACEN.guardar('doc.' + TIPO, DOC); }
 function pintarPerfil() {
   const chips = (cont, lista, sel, clave) => {
     $(cont).innerHTML = lista.map(x => '<label><input type="checkbox" value="' + esc(x) + '"' + (sel.includes(x) ? ' checked' : '') + '> ' + esc(x) + '</label>').join('');
-    $(cont).querySelectorAll('input').forEach(i => i.onchange = () => { PERFIL[clave] = [...$(cont).querySelectorAll('input:checked')].map(x => x.value); guardarPerfil(); });
+    $(cont).querySelectorAll('input').forEach(i => i.onchange = () => { PERFIL[clave] = [...$(cont).querySelectorAll('input:checked')].map(x => x.value); guardarPerfil(); pintarEfectos(); });
   };
   chips('pCuesta', CUESTA, PERFIL.cuesta, 'cuesta');
   chips('pFunciona', FUNCIONA, PERFIL.funciona, 'funciona');
   $('pNombre').value = PERFIL.nombre; $('pCurso').value = PERFIL.curso; $('pIntereses').value = PERFIL.intereses;
-  $('pLetra').value = PERFIL.letra; $('pColor').value = PERFIL.color; $('pClave').checked = !!PERFIL.claveEnHoja;
+  $('pTam').value = PERFIL.tam || 'n'; $('pClave').checked = !!PERFIL.claveEnHoja;
   [['pNombre', 'nombre'], ['pCurso', 'curso'], ['pIntereses', 'intereses']].forEach(([id, k]) => $(id).oninput = () => { PERFIL[k] = $(id).value; guardarPerfil(); });
-  $('pLetra').onchange = () => { PERFIL.letra = $('pLetra').value; guardarPerfil(); };
-  $('pColor').onchange = () => { PERFIL.color = $('pColor').value; guardarPerfil(); };
+  $('pTam').onchange = () => { PERFIL.tam = $('pTam').value; guardarPerfil(); };
+  pintarEfectos();
   $('pClave').onchange = () => { PERFIL.claveEnHoja = $('pClave').checked; guardarPerfil(); };
   const pa = $('perfilActivo');
   if (PERFIL.bloqueado) {
@@ -47,6 +47,33 @@ function pintarPerfil() {
     $('bSalirPerfil').onclick = () => { ALMACEN.borrar('perfil'); PERFIL = Object.assign({}, PERFIL_BASE); pintarPerfil(); refrescar(); };
   } else pa.innerHTML = '';
   if (!PERFIL.cuesta.length && !PERFIL.funciona.length && !PERFIL.bloqueado) $('pasoPerfil').open = true;
+}
+/* Qué cambia en la hoja según el perfil */
+function ajustes() {
+  const c = PERFIL.cuesta || [], f = PERFIL.funciona || [], tam = PERFIL.tam || 'n';
+  return {
+    pocos: c.includes('Atención') || f.includes('Menos ejercicios juntos') || tam === 'mg',
+    acordate: c.includes('Memoria de trabajo'),
+    resumenCorto: c.includes('Leer textos largos'),
+    escribirMenos: c.includes('Escribir'),
+    pasos: c.includes('Organizarse') || f.includes('Consignas cortas y de a una'),
+    ejemplo: c.includes('Comprensión de consignas') || f.includes('Ejemplo resuelto'),
+    ubicar: c.includes('Ubicarse en la hoja'),
+    visual: f.includes('Apoyo visual'),
+    oral: f.includes('Responder en voz alta'),
+    tiempo: f.includes('Tiempo extra'),
+    tam
+  };
+}
+const EFECTOS = {
+  pocos: 'menos ejercicios por sección', acordate: 'un recordatorio del tema arriba de cada sección', resumenCorto: 'un resumen más corto',
+  escribirMenos: 'menos líneas para escribir y siempre un inicio de frase', pasos: 'las secciones numeradas como pasos, con consignas cortas',
+  ejemplo: 'un ejemplo resuelto antes de cada tipo de ejercicio', ubicar: 'cada sección en su propio recuadro, con más aire',
+  visual: 'las palabras clave del resumen en negrita', oral: 'la opción de contestar en voz alta', tiempo: 'un aviso de que puede tomarse más tiempo'
+};
+function pintarEfectos() {
+  const a = ajustes(), l = Object.keys(EFECTOS).filter(k => a[k]).map(k => EFECTOS[k]);
+  $('pEfectos').textContent = l.length ? 'Con esto la hoja va a tener: ' + l.join(', ') + '.' : '';
 }
 function guardarPerfil() { ALMACEN.guardar('perfil', PERFIL); refrescarPronto(); }
 
@@ -133,8 +160,15 @@ function seccionesHoja() {
   const nombre = PERFIL.nombre ? esc(PERFIL.nombre) : '______________________________';
   if (TIPO === 'cierre') return seccionesCierre(hoy);
   if (TIPO === 'acs') return seccionesACS(hoy);
-  const esEsc = TIPO === 'escrito', n = CANT[TIPO];
-  const mc = DOC.mc.filter(q => q.p.trim()), vf = DOC.vf.filter(q => q.a.trim()), ab = DOC.ab.filter(q => q.p.trim());
+  const esEsc = TIPO === 'escrito', n = CANT[TIPO], A = ajustes();
+  let mc = DOC.mc.filter(q => q.p.trim()), vf = DOC.vf.filter(q => q.a.trim()), ab = DOC.ab.filter(q => q.p.trim());
+  if (A.pocos) { const tope = esEsc ? 6 : 3; mc = mc.slice(0, tope); vf = vf.slice(0, tope); if (esEsc) ab = ab.slice(0, 2); }
+  const frases = String(DOC.resumen || '').match(/[^.!?]+[.!?]*/g) || [];
+  const resumen = A.resumenCorto ? frases.slice(0, 2).join(' ').trim() : DOC.resumen;
+  const ancla = (frases[0] || '').trim();
+  const acordate = () => A.acordate && ancla ? '<div class="acordate">Acordate: ' + esc(ancla) + '</div>' : '';
+  const nSec = [resumen.trim(), mc.length, vf.length, (DOC.banco || '').includes('['), ab.length].filter(Boolean).length;
+  let paso = 0; const tit = (largo, corto) => A.pasos ? 'Paso ' + (++paso) + ' de ' + nSec + ' · ' + corto : largo;
   const huecos = [...(DOC.banco || '').matchAll(/\[([^\]]+)\]/g)].map(m => m[1].trim());
   const ptsAb = n.ptsAb, total = mc.length + vf.length + huecos.length + ab.length * ptsAb;
   const entrega = new Date(hoy.getTime() + 7 * 864e5);
@@ -143,10 +177,16 @@ function seccionesHoja() {
     (esEsc ? '<div>Fecha: ' + fechaCorta(hoy) + '</div>' : '<div class="ent">' + esc(PERFIL.entrega || 'Fecha de entrega') + ': ' + fechaLarga(entrega) + '</div>') +
     '<div>' + (esEsc ? 'Tenés el tiempo que necesites. Leé cada consigna con calma.' : 'Fecha de emisión: ' + fechaCorta(hoy)) + '</div>' +
     '<div class="nota">Nota final: ___/' + total + '</div></div>');
-  if (DOC.resumen.trim()) sec.push('<div class="sc"><div class="th">¿Qué vimos hoy?</div><div class="caja">' + esc(DOC.resumen) + '</div></div>');
+  if (resumen.trim()) {
+    let txt = esc(resumen);
+    if (A.visual) [...(DOC.banco || '').matchAll(/\[([^\]]+)\]/g)].map(m => m[1].trim()).filter(w => w.length > 3)
+      .forEach(w => { txt = txt.replace(new RegExp('(^|[^\\wáéíóúñ])(' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')(?![\\wáéíóúñ])', 'i'), '$1<b>$2</b>'); });
+    sec.push('<div class="sc"><div class="th">' + tit('¿Qué vimos hoy?', 'Leé lo que vimos') + '</div><div class="caja">' + txt + '</div>' + (A.tiempo ? '<div class="crit">Podés tomarte el tiempo que necesites.</div>' : '') + '</div>');
+  }
   let num = 0;
   if (mc.length) {
-    let h = '<div class="sc"><div class="th"><span>Opción múltiple · Marcá con una X la respuesta correcta</span>' + corr(mc.length) + '</div>';
+    let h = '<div class="sc"><div class="th"><span>' + tit('Opción múltiple · Marcá con una X la respuesta correcta', 'Marcá con una X la correcta') + '</span>' + corr(mc.length) + '</div>' + acordate();
+    if (A.ejemplo) h += '<div class="ejemplo"><b>Ejemplo:</b> ¿De qué color es el cielo en un día de sol? &nbsp; ☒ Celeste &nbsp; ☐ Verde &nbsp; ☐ Rojo &nbsp; ☐ Negro</div>';
     mc.forEach(q => {
       num++;
       const ops = mezclar([q.ok, ...q.mal.filter(x => x.trim())], semillaDe(q.p));
@@ -156,22 +196,23 @@ function seccionesHoja() {
     sec.push(h + '</div>');
   }
   if (vf.length) {
-    let h = '<div class="sc"><div class="th"><span>Verdadero o falso · Marcá V o F</span>' + corr(vf.length) + '</div>';
+    let h = '<div class="sc"><div class="th"><span>' + tit('Verdadero o falso · Marcá V o F', 'Marcá V si es verdad y F si es falso') + '</span>' + corr(vf.length) + '</div>' + acordate();
+    if (A.ejemplo) h += '<div class="ejemplo vf"><div><b>Ejemplo:</b> El agua moja.</div><div class="m">☒ V &nbsp; ☐ F</div></div>';
     vf.forEach(q => { num++; h += '<div class="vf"><div>' + num + '. ' + esc(q.a) + '</div><div class="m">☐ V &nbsp; ☐ F</div></div>'; clave.push(num + '. ' + (q.v ? 'V' : 'F')); });
     sec.push(h + '</div>');
   }
   if (huecos.length) {
     const banco = mezclar(huecos, semillaDe(DOC.banco));
     const parrafo = esc(DOC.banco).replace(/\[([^\]]+)\]/g, () => '<span class="hueco">&nbsp;</span>');
-    sec.push('<div class="sc"><div class="th"><span>Banco de palabras · Completá con las palabras del cuadro</span>' + corr(huecos.length) + '</div><div class="banco">' + banco.map(esc).join(' · ') + '</div><div style="line-height:1.9">' + parrafo + '</div></div>');
+    sec.push('<div class="sc"><div class="th"><span>' + tit('Banco de palabras · Completá con las palabras del cuadro', 'Completá con las palabras del cuadro') + '</span>' + corr(huecos.length) + '</div>' + acordate() + (A.ejemplo ? '<div class="ejemplo"><b>Ejemplo:</b> Palabras: <i>sol</i>. &nbsp; De día sale el <u>&nbsp;sol&nbsp;</u>.</div>' : '') + '<div class="banco">' + banco.map(esc).join(' · ') + '</div><div style="line-height:1.9">' + parrafo + '</div></div>');
     clave.push('Banco: ' + huecos.join(', '));
   }
   if (ab.length) {
-    const oral = PERFIL.funciona.includes('Responder en voz alta');
-    let h = '<div class="sc"><div class="th"><span>Contestá con tus palabras</span>' + corr(ab.length * ptsAb) + '</div>';
+    const oral = A.oral;
+    let h = '<div class="sc"><div class="th"><span>' + tit('Contestá con tus palabras', 'Contestá con tus palabras') + '</span>' + corr(ab.length * ptsAb) + '</div>' + acordate();
     ab.forEach((q, i) => {
       num++;
-      h += '<div class="q"><div class="enun">' + num + '. ' + esc(q.p) + '</div>' + (q.inicio ? '<div class="rs">' + esc(q.inicio) + ' ________________________________</div>' : '') + lineas(esEsc ? 3 : 4) + '</div>';
+      h += '<div class="q"><div class="enun">' + num + '. ' + esc(q.p) + '</div>' + (q.inicio || A.escribirMenos ? '<div class="rs">' + esc(q.inicio || 'Mi respuesta es') + ' ________________________________</div>' : '') + lineas(A.escribirMenos ? 2 : esEsc ? 3 : 4) + '</div>';
       clave.push(num + '. Criterio: ' + (q.criterio || '(sin criterio)'));
     });
     if (oral) h += '<div class="crit">Si te resulta más fácil, podés contestar en voz alta y tu acompañante lo anota.</div>';
@@ -183,7 +224,7 @@ function seccionesHoja() {
       '<tr><td>Cómo me sentí</td><td>' + PERFIL.sentir.map(a => '☐ ' + esc(a)).join(' &nbsp;&nbsp; ') + '</td></tr></table></div>');
   }
   sec.push('<div class="check"><b>Antes de entregar:</b> ☐ Puse mi nombre &nbsp; ☐ Contesté todas las partes &nbsp; ☐ Revisé las respuestas' + (esEsc ? '' : ' &nbsp; ☐ Marqué la autoevaluación') + '</div>');
-  return { sec, clave, multi: esEsc, pieClave: !esEsc && PERFIL.claveEnHoja ? clave : [] };
+  return { sec, clave, multi: esEsc, ubicar: A.ubicar, pieClave: !esEsc && PERFIL.claveEnHoja ? clave : [] };
 }
 function seccionesACS(hoy) {
   const li = t => { const a = String(t || '').split('\n').map(s => s.trim()).filter(Boolean); return a.length ? '<ul class="ul">' + a.map(x => '<li>' + esc(x.replace(/^[-•·]\s*/, '')) + '</li>').join('') + '</ul>' : lineas(3); };
@@ -211,23 +252,26 @@ function seccionesCierre(hoy) {
 
 const ALTO = 1123, PAD_V = 30 + 26, RESERVA_PIE = 22;
 function nuevaHoja(fs) {
-  const c = COLORES[PERFIL.color] || COLORES.azul;
+  const c = COLORES.azul;
   const h = document.createElement('div');
-  h.className = 'hoja' + (PERFIL.letra === 'atk' ? ' atk' : '');
+  h.className = 'hoja' + (PERFIL.letra === 'atk' ? ' atk' : '') + (UBICAR ? ' ubicar' : '');
   h.style.cssText = '--c:' + c.c + ';--cl:' + c.cl + ';--cf:' + c.cf + ';--ct:' + c.ct + ';font-size:' + fs + 'px';
   const cuerpo = document.createElement('div'); cuerpo.className = 'cuerpo'; h.appendChild(cuerpo);
   return h;
 }
+let UBICAR = false;
+const TAM = { n: { ini: 16, min: 9, multi: 14.5 }, g: { ini: 18, min: 11.5, multi: 16.5 }, mg: { ini: 20, min: 13, multi: 18.5 } };
 function paginar(r) {
-  const med = $('medidor'); med.innerHTML = '';
+  const med = $('medidor'); med.innerHTML = ''; UBICAR = !!r.ubicar;
+  const T = TAM[PERFIL.tam] || TAM.n;
   const reservaClave = r.pieClave.length ? 30 : 0;
   const disp = ALTO - PAD_V - RESERVA_PIE - reservaClave;
   if (!r.multi) {
     // Una sola página: arranca grande y achica hasta que entra. Si sobra lugar, separa más los bloques.
-    for (let fs = 16; fs >= 9; fs -= 0.5) {
+    for (let fs = T.ini; fs >= T.min; fs -= 0.5) {
       const h = nuevaHoja(fs); h.querySelector('.cuerpo').innerHTML = r.sec.join(''); med.appendChild(h);
       const alto = h.querySelector('.cuerpo').scrollHeight; med.innerHTML = '';
-      if (alto <= disp || fs <= 9) {
+      if (alto <= disp || fs <= T.min) {
         const sobra = Math.max(0, disp - alto), gaps = Math.max(1, r.sec.length - 1);
         const final = nuevaHoja(fs); final.querySelector('.cuerpo').innerHTML = r.sec.join('');
         final.querySelectorAll('.sc, .total, .check').forEach(s => s.style.marginTop = (10 + Math.min(18, sobra / gaps)) + 'px');
@@ -235,7 +279,7 @@ function paginar(r) {
       }
     }
   }
-  const fs = 14.5, pags = []; let h = nuevaHoja(fs), cuerpo = h.querySelector('.cuerpo'); med.appendChild(h);
+  const fs = T.multi, pags = []; let h = nuevaHoja(fs), cuerpo = h.querySelector('.cuerpo'); med.appendChild(h);
   r.sec.forEach(s => {
     const tmp = document.createElement('div'); tmp.innerHTML = s; const nodos = [...tmp.childNodes];
     nodos.forEach(nd => cuerpo.appendChild(nd));

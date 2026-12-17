@@ -30,17 +30,17 @@
 
     <details class="paso" id="pasoPerfil">
       <summary><span class="n">1</span>Cómo aprende</summary>
-      <p class="ayuda">Esto ajusta la letra, el color y los apoyos de la hoja. Queda guardado en este navegador.</p>
+      <p class="ayuda">Cada opción cambia la hoja: cantidad de ejercicios, recordatorios, ejemplos y espacio para escribir. Queda guardado en este navegador.</p>
       <div class="fila">
-        <label class="campo">Nombre en la hoja <span class="sub">(opcional)</span><input type="text" id="pNombre" autocomplete="off"></label>
+        <label class="campo">Nombre del alumno <span class="sub">(sale en la hoja)</span><input type="text" id="pNombre" autocomplete="off"></label>
         <label class="campo">Curso<input type="text" id="pCurso" placeholder="Ej.: 1º de liceo" autocomplete="off"></label>
       </div>
       <div class="campo"><b style="font-weight:500;font-size:var(--t-chico)">Qué le cuesta</b><div class="chips" id="pCuesta"></div></div>
       <div class="campo"><b style="font-weight:500;font-size:var(--t-chico)">Qué le funciona</b><div class="chips" id="pFunciona"></div></div>
+      <p class="ayuda" id="pEfectos"></p>
       <label class="campo">Qué le interesa <span class="sub">(sirve para los ejemplos)</span><input type="text" id="pIntereses" placeholder="Ej.: fútbol, videojuegos, cocinar" autocomplete="off"></label>
       <div class="fila">
-        <label class="campo">Letra de la hoja<select id="pLetra"><option value="georgia">Georgia (clásica)</option><option value="atk">Atkinson Hyperlegible (más legible)</option></select></label>
-        <label class="campo">Color de la hoja<select id="pColor"><option value="azul">Azul</option><option value="naranja">Naranja</option></select></label>
+        <label class="campo">Tamaño de la letra<select id="pTam"><option value="n">Normal</option><option value="g">Grande</option><option value="mg">Muy grande (menos ejercicios)</option></select></label>
       </div>
       <div class="chips"><label><input type="checkbox" id="pClave"> Clave chiquita al pie en la Tarea del día</label></div>
     </details>

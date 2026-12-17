@@ -40,14 +40,13 @@ function usarTema(id) {
     banco: t.banco,
     ab: t.ab.slice(0, n.ab).map(q => ({ p: q.p, inicio: q.inicio || '', criterio: q.criterio || '' }))
   };
-  if (!esc2 && PERFIL.funciona.includes('Menos ejercicios juntos')) { DOC.mc = DOC.mc.slice(0, 3); DOC.vf = DOC.vf.slice(0, 3); }
   ELEGIDO = id; guardarDoc(); pintarEditor(); refrescar(); pintarTemas();
   msg('msgBiblio', 'Listo: «' + t.tema + '». Mirá la hoja a la derecha. Si querés cambiar algo, abrí el paso 4.', 'ok');
   if (window.innerWidth < 960) $('vista').scrollIntoView({ behavior: 'smooth' });
 }
 function usarACS(nombre) {
   const m = BIBLIO.materias.find(x => x.nombre === nombre); if (!m || !m.acs) return;
-  DOC = { materia: m.nombre, temario: m.acs.temario.join('\n'), objetivosArea: m.acs.objetivosArea.join('\n'), objetivosAdaptados: m.acs.objetivosAdaptados.join('\n'), estrategias: m.acs.estrategias.join('\n'), profe: DOC.profe || '' };
+  DOC = { materia: m.nombre, temario: m.acs.temario.join('\n'), objetivosArea: m.acs.objetivosArea.join('\n'), objetivosAdaptados: m.acs.objetivosAdaptados.join('\n'), estrategias: estrategiasPerfil(m.acs.estrategias).join('\n'), profe: DOC.profe || '' };
   guardarDoc(); pintarEditor(); refrescar();
   msg('msgBiblio', 'Listo: adecuación de ' + m.nombre + '. Revisala en el paso 4 y sumá el nombre del profesor referente.', 'ok');
 }
@@ -66,4 +65,19 @@ function pedirTema(boton) {
   const datos = new FormData(); datos.append(PEDIDOS.campo, texto);
   fetch(PEDIDOS.form, { method: 'POST', mode: 'no-cors', body: datos }).catch(() => {});
   boton.replaceWith(Object.assign(document.createElement('b'), { textContent: '¡Pedido! ' }));
+}
+
+function estrategiasPerfil(base) {
+  const A = ajustes(), extra = [];
+  if (A.pocos) extra.push('Menos ejercicios simultáneos; pruebas fraccionadas');
+  if (A.pasos) extra.push('Consignas cortas, de a una y numeradas como pasos');
+  if (A.ejemplo) extra.push('Ejemplo resuelto antes de cada tipo de ejercicio');
+  if (A.acordate) extra.push('Resumen o recordatorio del tema a la vista durante la prueba');
+  if (A.oral) extra.push('Opción de respuesta oral');
+  if (A.tiempo) extra.push('Tiempo extra');
+  if (A.visual) extra.push('Apoyo visual: esquemas y palabras clave resaltadas');
+  if (A.escribirMenos) extra.push('Menor carga de escritura; inicios de frase');
+  if (A.tam !== 'n') extra.push('Letra ampliada');
+  const low = base.map(s => s.toLowerCase());
+  return base.concat(extra.filter(e => !low.some(s => s.includes(e.toLowerCase().split(/[;:,]/)[0].slice(0, 18)))));
 }

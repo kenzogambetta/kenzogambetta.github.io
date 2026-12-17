@@ -164,3 +164,8 @@ body.imprimiendo #zona-impresion { display: block; }
 .temas .vacio { font-size: var(--t-chico); color: var(--marron-suave); padding: .4rem 0; }
 .chips label.on { background: var(--azul); border-color: var(--azul); }
 .temas .vacio .pedir{display:inline-block;margin:.4rem .3rem .4rem 0;padding:.45rem .9rem;border:0;border-radius:999px;background:var(--marron,#14233F);color:#fff;font:inherit;font-weight:600;cursor:pointer}
+.hoja .acordate{font-size:.86em;font-style:italic;color:var(--ct);background:var(--cf);border-left:3px solid var(--c);padding:2px 6px;margin:3px 0 4px}
+.hoja .ejemplo{font-size:.9em;color:#444;border:1px dashed var(--c);border-radius:4px;padding:3px 6px;margin:3px 0 5px}
+.hoja .ejemplo.vf{display:flex;justify-content:space-between}
+.hoja.ubicar .sc{border:1.5px solid var(--c);border-radius:6px;padding:6px 8px}
+.hoja.ubicar .enun{font-weight:bold}
