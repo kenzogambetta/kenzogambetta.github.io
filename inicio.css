@@ -183,3 +183,21 @@ summary{outline:none;user-select:none;-webkit-user-select:none;-webkit-touch-cal
 summary:focus,summary:active{outline:none;background:transparent}
 summary:focus-visible{outline:2px solid rgba(20,35,63,.45);outline-offset:4px;border-radius:10px}
 :focus:not(:focus-visible){outline:none}
+
+/* Un mar para pescar pececitos (sin puntaje, sin apuro) */
+.mar{grid-column:1/-1;position:relative;overflow:hidden;border-radius:28px;background:linear-gradient(180deg,#6FA0FF 0%,#5C92FF 45%,#4D82F2 100%);height:clamp(250px,34vw,340px);margin-top:clamp(8px,2vw,24px);isolation:isolate}
+.mar-olas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;animation:mar-ola 14s ease-in-out infinite alternate;will-change:transform}
+@keyframes mar-ola{from{transform:translateX(-18px)}to{transform:translateX(18px)}}
+.mar-burb i{position:absolute;bottom:-14px;width:10px;height:10px;border-radius:50%;border:2px solid rgba(246,248,252,.6);opacity:0;animation:burb 9s linear infinite;will-change:transform,opacity}
+.mar-burb i:nth-child(1){left:12%}.mar-burb i:nth-child(2){left:38%;animation-delay:-3.5s;width:7px;height:7px}.mar-burb i:nth-child(3){left:64%;animation-delay:-6s}.mar-burb i:nth-child(4){left:86%;animation-delay:-1.5s;width:8px;height:8px}
+@keyframes burb{0%{transform:translateY(0);opacity:0}15%{opacity:.8}100%{transform:translateY(-300px);opacity:0}}
+.mar-txt{position:absolute;left:22px;top:18px;right:22px;margin:0;font-size:.95rem;color:#14233F;font-weight:500;z-index:3;pointer-events:none}
+.mar-n{position:absolute;right:22px;bottom:16px;margin:0;font-size:.85rem;color:#14233F;font-weight:500;z-index:3;pointer-events:none;opacity:.85}
+.pez{all:unset;position:absolute;left:0;top:0;z-index:2;cursor:pointer;padding:14px;-webkit-tap-highlight-color:transparent;will-change:transform}
+.pez:focus-visible{outline:2px solid #14233F;outline-offset:2px;border-radius:14px}
+.pez-in{display:block;animation:pez-bob 3.2s ease-in-out infinite;will-change:transform}
+.pez-in img{display:block;width:clamp(74px,11vw,112px);height:auto;pointer-events:none;user-select:none}
+.pez.va-izq .pez-in img{transform:scaleX(-1)}
+@keyframes pez-bob{0%,100%{transform:translateY(-5px)}50%{transform:translateY(6px)}}
+.mar-aro{position:absolute;z-index:1;width:60px;height:60px;margin:-30px 0 0 -30px;border-radius:50%;border:3px solid rgba(246,248,252,.85);opacity:0;pointer-events:none}
+@media (prefers-reduced-motion:reduce){.mar-olas,.mar-burb i,.pez-in{animation:none}}
