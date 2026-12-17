@@ -184,80 +184,102 @@
 })();
 
 (function () {
-  // Arena real sobre las tarjetas de "Capaz esto te resuena": un manto denso de granos que se desmorona
-  // de arriba hacia abajo; cada grano cae con gravedad y sale por el borde de abajo. Solo corre unos segundos.
+  // Arena sobre las tarjetas de "Capaz esto te resuena": la tarjeta sale desde atrás de la arena.
+  // Se abre un hueco desde el centro y la arena se derrama hacia los costados, con luz y sombra en el borde.
+  // Mismos tonos que la arena del fondo (crema con granos azul noche y tostados). Corre unos segundos y se borra.
   var tiles = document.querySelectorAll(".bento .tile");
   if (!tiles.length) return;
   if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  var TONOS = ["#E9D9B0", "#DCC796", "#CDB47F", "#F2E6C8", "#BFA36C"];
-  var PESOS = [0.32, 0.28, 0.16, 0.14, 0.10];
+  var TONOS = ["#EEF0F3", "#F6F8FC", "#E4E1D8", "#D6C9B2", "#CDD2DB", "#B5BCC8", "#FFFFFF"];
+  var PESOS = [0.30, 0.20, 0.16, 0.12, 0.10, 0.06, 0.06];
   function tono() { var r = Math.random(), a = 0; for (var i = 0; i < PESOS.length; i++) { a += PESOS[i]; if (r < a) return i; } return 0; }
+  var RGB = TONOS.map(function (h) { var n = parseInt(h.slice(1), 16); return [n >> 16, n >> 8 & 255, n & 255]; });
   function textura(w, h, g) {
+    // granos de g×g escritos directo en píxeles (mucho más liviano que miles de rectángulos)
     var c = document.createElement("canvas"); c.width = w; c.height = h; var x = c.getContext("2d");
-    x.fillStyle = TONOS[0]; x.fillRect(0, 0, w, h);
-    for (var n = 0; n < (w * h) / (g * g) * 0.9; n++) { x.fillStyle = TONOS[tono()]; x.fillRect(Math.random() * w | 0, Math.random() * h | 0, g, g); }
+    var im = x.createImageData(w, h), d = im.data;
+    for (var yy = 0; yy < h; yy += g) for (var xx = 0; xx < w; xx += g) {
+      var col = RGB[tono()];
+      for (var oy = 0; oy < g && yy + oy < h; oy++) for (var ox = 0; ox < g && xx + ox < w; ox++) { var i = ((yy + oy) * w + xx + ox) * 4; d[i] = col[0]; d[i + 1] = col[1]; d[i + 2] = col[2]; d[i + 3] = 255; }
+    }
+    x.putImageData(im, 0, 0);
+    // relieve: montículos suaves con luz arriba a la izquierda y sombra abajo a la derecha
+    for (var m = 0; m < Math.max(6, w * h / 9000); m++) {
+      var cx = Math.random() * w, cy = Math.random() * h, r = 18 + Math.random() * 46;
+      var gl = x.createRadialGradient(cx - r * 0.35, cy - r * 0.35, 0, cx - r * 0.35, cy - r * 0.35, r);
+      gl.addColorStop(0, "rgba(255,255,255,.28)"); gl.addColorStop(1, "rgba(255,255,255,0)");
+      x.fillStyle = gl; x.fillRect(cx - 2 * r, cy - 2 * r, 4 * r, 4 * r);
+      var gs = x.createRadialGradient(cx + r * 0.4, cy + r * 0.4, 0, cx + r * 0.4, cy + r * 0.4, r);
+      gs.addColorStop(0, "rgba(20,35,63,.05)"); gs.addColorStop(1, "rgba(20,35,63,0)");
+      x.fillStyle = gs; x.fillRect(cx - 2 * r, cy - 2 * r, 4 * r, 4 * r);
+    }
     return c;
   }
-  function cubrir(tile, delay) {
-    var dpr = Math.min(1.5, window.devicePixelRatio || 1);
-    var W = tile.clientWidth, H = tile.clientHeight;
-    var cv = document.createElement("canvas"); cv.className = "arena-cv"; cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
-    tile.appendChild(cv); tile.classList.add("arena-lista");
-    var ctx = cv.getContext("2d"); ctx.scale(dpr, dpr);
-    var G = 2, tex = textura(Math.ceil(W), Math.ceil(H), G);
-    // frente irregular: la arena no se va en línea recta
-    var cols = Math.ceil(W / G), off = new Float32Array(cols), ph1 = Math.random() * 6, ph2 = Math.random() * 6;
-    for (var i = 0; i < cols; i++) { var x = i * G; off[i] = Math.sin(x / 47 + ph1) * 14 + Math.sin(x / 13 + ph2) * 5 + Math.random() * 3; }
-    var front = new Float32Array(cols).fill(-40), xs = [], ys = [], vx = [], vy = [], ts = [];
-    var T = 2200, t0 = 0, last = 0;
-    function draw() {
-      ctx.clearRect(0, 0, W, H);
-      // manto quieto: debajo del frente
-      ctx.save(); ctx.beginPath(); ctx.moveTo(0, H);
-      for (var i = 0; i < cols; i++) ctx.lineTo(i * G, Math.max(0, front[i]));
-      ctx.lineTo(W, Math.max(0, front[cols - 1])); ctx.lineTo(W, H); ctx.closePath(); ctx.clip();
-      ctx.drawImage(tex, 0, 0, W, H);
-      // borde del manto un poco más oscuro, como arena húmeda que se rompe
-      ctx.fillStyle = "rgba(120,90,45,.18)";
-      for (var k = 0; k < cols; k++) ctx.fillRect(k * G, front[k], G, 3);
-      ctx.restore();
-      // granos en el aire, agrupados por color
-      for (var c = 0; c < TONOS.length; c++) {
-        ctx.fillStyle = TONOS[c];
-        for (var p = 0; p < xs.length; p++) if (ts[p] === c) ctx.fillRect(xs[p], ys[p], G, G);
-      }
-    }
+  function cubrir(tile, delay, go) {
+    var W = tile.clientWidth, H = tile.clientHeight, cx = W / 2, cy = H / 2;
+    var dpr = Math.min(W < 500 ? 1 : 1.5, window.devicePixelRatio || 1);
+    // dos lienzos: la arena quieta (solo se le va borrando el hueco) y los granos en el aire con el borde iluminado
+    function lienzo() { var c = document.createElement("canvas"); c.className = "arena-cv"; c.width = Math.round(W * dpr); c.height = Math.round(H * dpr); tile.appendChild(c); var x = c.getContext("2d"); x.scale(dpr, dpr); return [c, x]; }
+    var A = lienzo(), B = lienzo(), sc = A[1], pc = B[1];
+    var G = 2; sc.fillStyle = TONOS[0]; sc.fillRect(0, 0, W, H); tile.classList.add("arena-lista");
+    var N = 140, rad = new Float32Array(N), ph = [Math.random() * 6, Math.random() * 6, Math.random() * 6];
+    for (var a = 0; a < N; a++) { var t = a / N * Math.PI * 2; rad[a] = 1 + Math.sin(t * 3 + ph[0]) * 0.07 + Math.sin(t * 7 + ph[1]) * 0.04 + Math.sin(t * 13 + ph[2]) * 0.02; }
+    var RX = W / 2, RY = H / 2, s = 0, MAX = 1.55, T = 2600, t0 = 0, last = 0, vivos = 0;
+    var P = TONOS.map(function () { return { x: [], y: [], vx: [], vy: [] }; });
+    function hole(x, k) { x.beginPath(); for (var a = 0; a <= N; a++) { var t = (a % N) / N * Math.PI * 2, q = k * rad[a % N], px = cx + Math.cos(t) * RX * q, py = cy + Math.sin(t) * RY * q; if (a) x.lineTo(px, py); else x.moveTo(px, py); } x.closePath(); }
     function step(now) {
       if (!t0) { t0 = now; last = now; }
-      var dt = Math.min(0.04, (now - last) / 1000); last = now;
-      var u = Math.min(1, (now - t0) / T), e = u < 0.5 ? 2 * u * u : 1 - Math.pow(-2 * u + 2, 2) / 2;
-      var base = -30 + e * (H + 60);
-      for (var i = 0; i < cols; i++) {
-        var nf = base + off[i];
-        if (nf > front[i]) {
-          for (var y = Math.max(0, front[i]); y < Math.min(H, nf); y += G) {
-            if (Math.random() < 0.55) { xs.push(i * G + (Math.random() - 0.5)); ys.push(y); vx.push((Math.random() - 0.5) * 22); vy.push(Math.random() * 40); ts.push(tono()); }
+      var dt = Math.min(0.033, (now - last) / 1000); last = now;
+      var u = Math.min(1, (now - t0) / T), ns = (0.5 - Math.cos(Math.PI * u) / 2) * MAX;
+      if (ns > s) {
+        for (var a = 0; a < N; a++) {
+          var t = a / N * Math.PI * 2, dx = Math.cos(t), dy = Math.sin(t);
+          var r0 = s * rad[a], r1 = ns * rad[a], arc = Math.hypot(RX * dx, RY * dy);
+          var steps = Math.max(1, Math.round((r1 - r0) * arc / G)), per = (arc * 2 * Math.PI / N) / G * 0.11;
+          for (var k = 0; k < steps; k++) {
+            if (Math.random() > per) continue;
+            var q = r0 + (r1 - r0) * (k + Math.random()) / steps, ta = t + (Math.random() - 0.5) * (Math.PI * 2 / N), ex = Math.cos(ta), ey = Math.sin(ta), x = cx + ex * RX * q, y = cy + ey * RY * q;
+            if (x < 0 || x > W || y < 0 || y > H) continue;
+            var sp = 90 + Math.random() * 150, o = P[tono()];
+            o.x.push(x); o.y.push(y); o.vx.push(ex * sp * 1.3 + (Math.random() - 0.5) * 16); o.vy.push(ey * sp * 0.4 - 20 - Math.random() * 30);
           }
-          front[i] = nf;
         }
+        s = ns;
+        sc.globalCompositeOperation = "destination-out"; hole(sc, s); sc.fill(); sc.globalCompositeOperation = "source-over";
       }
-      var n = 0;
-      for (var p = 0; p < xs.length; p++) {
-        vy[p] += 1500 * dt; ys[p] += vy[p] * dt; xs[p] += vx[p] * dt;
-        if (ys[p] < H + 4) { xs[n] = xs[p]; ys[n] = ys[p]; vx[n] = vx[p]; vy[n] = vy[p]; ts[n] = ts[p]; n++; }
+      pc.clearRect(0, 0, W, H);
+      if (s > 0.02 && u < 1) {
+        // sombra que tira el borde de la arena sobre la tarjeta y labio iluminado encima
+        hole(pc, s * 0.985); pc.lineWidth = 12; pc.strokeStyle = "rgba(20,35,63,.15)"; pc.stroke();
+        hole(pc, s * 1.012); pc.lineWidth = 3; pc.strokeStyle = "rgba(255,255,255,.75)"; pc.stroke();
       }
-      xs.length = ys.length = vx.length = vy.length = ts.length = n;
-      draw();
-      if (u < 1 || n) requestAnimationFrame(step); else if (cv.parentNode) cv.parentNode.removeChild(cv);
+      vivos = 0;
+      for (var c = 0; c < P.length; c++) {
+        var o2 = P[c], n = 0; pc.beginPath();
+        for (var p = 0; p < o2.x.length; p++) {
+          o2.vy[p] += 1000 * dt; o2.vx[p] *= 0.995; var yy = o2.y[p] + o2.vy[p] * dt, xx = o2.x[p] + o2.vx[p] * dt;
+          if (yy < H + 4 && xx > -4 && xx < W + 4) { o2.x[n] = xx; o2.y[n] = yy; o2.vx[n] = o2.vx[p]; o2.vy[n] = o2.vy[p]; n++; pc.rect(xx, yy, G, G); }
+        }
+        if (n) { pc.fillStyle = TONOS[c]; pc.fill(); }
+        o2.x.length = o2.y.length = o2.vx.length = o2.vy.length = n; vivos += n;
+      }
+      if (u < 1 || vivos) requestAnimationFrame(step);
+      else { [A[0], B[0]].forEach(function (cv) { if (cv.parentNode) cv.parentNode.removeChild(cv); }); }
     }
-    draw();
-    setTimeout(function () { requestAnimationFrame(step); }, delay);
+    // la textura se arma antes de que la tarjeta llegue a la pantalla; la animación arranca cuando se ve
+    setTimeout(function () { sc.drawImage(textura(Math.ceil(W), Math.ceil(H), G), 0, 0, W, H); }, delay);
+    go.push(function (d) { setTimeout(function () { requestAnimationFrame(step); }, d); });
   }
   var bt = document.querySelector(".bento");
   if (!("IntersectionObserver" in window)) { tiles.forEach(function (t) { t.classList.add("arena-lista"); }); return; }
-  var io = new IntersectionObserver(function (es) {
-    if (!es[0].isIntersecting) return; io.disconnect();
-    tiles.forEach(function (t, i) { cubrir(t, 250 + i * 260); });
-  }, { threshold: 0.25 });
-  io.observe(bt);
+  var go = [], prep = new IntersectionObserver(function (es) {
+    if (!es[0].isIntersecting) return; prep.disconnect();
+    tiles.forEach(function (t, i) { cubrir(t, i * 120, go); });
+    var io = new IntersectionObserver(function (e2) {
+      if (!e2[0].isIntersecting) return; io.disconnect();
+      go.forEach(function (f, i) { f(350 + i * 280); });
+    }, { threshold: 0.25 });
+    io.observe(bt);
+  }, { rootMargin: "700px 0px" });
+  prep.observe(bt);
 })();
