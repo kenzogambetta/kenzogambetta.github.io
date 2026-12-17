@@ -163,3 +163,4 @@ body.imprimiendo #zona-impresion { display: block; }
 .temas button small { color: var(--marron-suave); font-size: .8rem; }
 .temas .vacio { font-size: var(--t-chico); color: var(--marron-suave); padding: .4rem 0; }
 .chips label.on { background: var(--azul); border-color: var(--azul); }
+.temas .vacio .pedir{display:inline-block;margin:.4rem .3rem .4rem 0;padding:.45rem .9rem;border:0;border-radius:999px;background:var(--marron,#14233F);color:#fff;font:inherit;font-weight:600;cursor:pointer}

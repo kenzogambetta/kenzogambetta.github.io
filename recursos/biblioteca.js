@@ -1,5 +1,7 @@
 /* Biblioteca de temas: se carga biblioteca.json y, al elegir un tema, completa la hoja según el tipo elegido. */
 let BIBLIO = { materias: [], temas: [] }, FILTRO = '', ELEGIDO = null;
+/* Buzón de pedidos: formulario de Google de Kenzo. Vacío = sin botón. */
+const PEDIDOS = { form: '', campo: '' };
 const sinTildes = t => String(t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 
 function pintarMaterias() {
@@ -23,8 +25,9 @@ function pintarTemas() {
   let ts = BIBLIO.temas.filter(t => (!FILTRO || t.materia === FILTRO));
   if (q) ts = ts.filter(t => sinTildes(t.tema + ' ' + t.materia + ' ' + (t.claves || '') + ' ' + t.resumen).includes(q));
   ul.innerHTML = ts.length ? ts.slice(0, 80).map(t => '<li><button type="button" data-id="' + esc(t.id) + '"' + (ELEGIDO === t.id ? ' class="elegido"' : '') + '><b>' + esc(t.tema) + '</b><small>' + esc(t.materia) + (t.curso ? ' · ' + esc(t.curso) : '') + '</small></button></li>').join('')
-    : '<li class="vacio">Todavía no tenemos ese tema. Podés escribir el contenido en el paso 4.</li>';
-  ul.querySelectorAll('button').forEach(b => b.onclick = () => usarTema(b.dataset.id));
+    : '<li class="vacio">Todavía no tenemos ese tema.' + (q && PEDIDOS.form ? ' <button type="button" class="pedir">Pedir este tema</button> Lo sumamos a la biblioteca en uno o dos días.' : '') + ' Mientras tanto podés escribir el contenido en el paso 4.</li>';
+  ul.querySelectorAll('button[data-id]').forEach(b => b.onclick = () => usarTema(b.dataset.id));
+  const pb = ul.querySelector('button.pedir'); if (pb) pb.onclick = () => pedirTema(pb);
 }
 function usarTema(id) {
   const t = BIBLIO.temas.find(x => x.id === id); if (!t) return;
@@ -57,3 +60,10 @@ function usarACS(nombre) {
   pintarMaterias(); pintarTemas();
   document.querySelectorAll('#tipos input').forEach(i => i.addEventListener('change', () => { ELEGIDO = null; msg('msgBiblio', ''); pintarTemas(); }));
 })();
+
+function pedirTema(boton) {
+  const texto = $('#bBuscar').value.trim() + (FILTRO ? ' (' + FILTRO + ')' : '');
+  const datos = new FormData(); datos.append(PEDIDOS.campo, texto);
+  fetch(PEDIDOS.form, { method: 'POST', mode: 'no-cors', body: datos }).catch(() => {});
+  boton.replaceWith(Object.assign(document.createElement('b'), { textContent: '¡Pedido! ' }));
+}
