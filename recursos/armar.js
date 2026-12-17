@@ -1,4 +1,4 @@
-/* Armador de materiales. Sin servidor y sin IA propia: la acompañante escribe el contenido o se lo pide a su Claude. */
+/* Armador de materiales. Sin servidor: la acompañante escribe el contenido y la página arma la hoja. */
 const CUESTA = ['Atención', 'Memoria de trabajo', 'Organizarse', 'Leer textos largos', 'Escribir', 'Comprensión de consignas', 'Cálculo', 'Ubicarse en la hoja'];
 const FUNCIONA = ['Consignas cortas y de a una', 'Apoyo visual', 'Ejemplos concretos', 'Ejemplo resuelto', 'Responder en voz alta', 'Tiempo extra', 'Menos ejercicios juntos'];
 const CANT = {
@@ -43,7 +43,7 @@ function pintarPerfil() {
   $('pClave').onchange = () => { PERFIL.claveEnHoja = $('pClave').checked; guardarPerfil(); };
   const pa = $('perfilActivo');
   if (PERFIL.bloqueado) {
-    pa.innerHTML = '<div class="perfil-activo"><span>Estás usando la configuración <b>' + esc(PERFIL.etiqueta) + '</b>. Poné el tema en el paso 3 y elegí: hoja para imprimir o link de práctica. Si le mandás el link, queda guardado en sus «Mis prácticas».</span><button class="quitar" id="bSalirPerfil" type="button">Salir</button></div>';
+    pa.innerHTML = '<div class="perfil-activo"><span>Estás usando la configuración <b>' + esc(PERFIL.etiqueta) + '</b>. Escribí el tema en el paso 3 y elegí: hoja para imprimir o link de práctica. Si le mandás el link, queda guardado en sus «Mis prácticas».</span><button class="quitar" id="bSalirPerfil" type="button">Salir</button></div>';
     $('bSalirPerfil').onclick = () => { ALMACEN.borrar('perfil'); PERFIL = Object.assign({}, PERFIL_BASE); pintarPerfil(); refrescar(); };
   } else pa.innerHTML = '';
   if (!PERFIL.cuesta.length && !PERFIL.funciona.length && !PERFIL.bloqueado) $('pasoPerfil').open = true;
@@ -60,8 +60,7 @@ function campo(etq, valor, ruta, tipo, extra) {
 }
 function pintarEditor() {
   const ed = $('editor');
-  $('pasoClaude').hidden = TIPO === 'cierre';
-  $('pasoContenido').hidden = TIPO === 'cierre';
+    $('pasoContenido').hidden = TIPO === 'cierre';
   $('bLink').hidden = !(TIPO === 'deber' || TIPO === 'escrito');
   if (TIPO === 'cierre') { ed.innerHTML = ''; return; }
   if (TIPO === 'acs') {
@@ -121,60 +120,6 @@ function actualizarContadorBanco() { const hs = [...$('editor').querySelectorAll
 function ponerRuta(obj, ruta, valor) { const p = ruta.split('.'); let o = obj; for (let i = 0; i < p.length - 1; i++) o = o[isNaN(p[i]) ? p[i] : +p[i]]; o[p[p.length - 1]] = valor; }
 function contarHuecos(t) { return ((t || '').match(/\[[^\]]+\]/g) || []).length; }
 
-/* ───────── Pedido para Claude ───────── */
-function perfilTexto() {
-  const l = [];
-  if (PERFIL.curso) l.push('Curso: ' + PERFIL.curso + '.');
-  if (PERFIL.cuesta.length) l.push('Le cuesta: ' + PERFIL.cuesta.join(', ').toLowerCase() + '.');
-  if (PERFIL.funciona.length) l.push('Le funciona: ' + PERFIL.funciona.join(', ').toLowerCase() + '.');
-  if (PERFIL.intereses) l.push('Le interesa: ' + PERFIL.intereses + ' (usalo para el ejemplo concreto si encaja con el tema).');
-  (PERFIL.notas || []).forEach(n => l.push(n));
-  return l.length ? l.join('\n') : 'No hay datos del perfil: adaptá para un estudiante de liceo con dificultades de atención y memoria de trabajo.';
-}
-function armarPedido() {
-  const materia = $('cMateria').value.trim(), texto = $('cTexto').value.trim(), fam = $('cFam').value;
-  const famTxt = { nuevo: 'Es un TEMA NUEVO: anclaje concreto muy explícito, resumen muy simple, empezá por lo más básico.', visto: 'El tema ya se vio en clase: es práctica y repaso.', escrito: 'Es REPASO PARA UN ESCRITO: cubrí lo central del tema de punta a punta.' }[fam];
-  const reglas = 'Sos un asistente que arma material educativo adaptado para un estudiante de liceo (Uruguay), en español rioplatense con voseo.\n' +
-    'PERFIL DEL ESTUDIANTE:\n' + perfilTexto() + '\n\nREGLAS DE CONTENIDO:\n' +
-    '- Consignas cortas, concretas y de a una. Frases simples. Nada de dobles negaciones ni trampas.\n' +
-    '- Si el tema es nuevo o abstracto, elegí UN ejemplo concreto (ancla) y reusalo en todas las preguntas.\n' +
-    '- Si el texto fuente usa habla no estándar o palabras difíciles, explicalas en el resumen.\n' +
-    '- Nunca copies el texto fuente completo: escribí un resumen propio de 2 o 3 líneas.\n' +
-    '- La pregunta abierta tiene que poder contestarse con lo que dice el resumen (no pedirle que invente desde cero).\n' +
-    '- No diagnostiques ni nombres dificultades en el material del estudiante.\n';
-  const ctx = '\nMATERIA: ' + (materia || '(deducila del material)') + '\n' + famTxt + '\nLO QUE ESTÁN DANDO:\n"""\n' + (texto || '(no hay texto: usá el programa habitual de la materia para el curso)') + '\n"""\n';
-  if (TIPO === 'acs') {
-    return reglas + '\nTAREA: redactar una ADECUACIÓN CURRICULAR para la materia, en el formato de los liceos uruguayos (Temario / Objetivos del área / Objetivos adaptados / Estrategias de evaluación / Profesor referente). Es un documento para docentes: tono técnico, claro y breve, en tercera persona.\n' + ctx +
-      '\nCANTIDADES: temario 4 a 8 ítems; objetivosArea 3 a 5; objetivosAdaptados 4 a 7 (observables, que empiecen con un verbo: Reconocer…, Identificar…, Explicar con apoyo…), priorizando contenidos esenciales y reconocimiento sobre producción; estrategias 5 a 8 ajustadas al perfil (por ejemplo: consignas cortas y secuenciadas, apoyo visual, menos texto y menos ejercicios juntos, opción de respuesta oral, tiempo extra).\n' +
-      '\nRESPONDÉ SOLO CON ESTE JSON, sin texto antes ni después:\n{"materia":"...","temario":["..."],"objetivosArea":["..."],"objetivosAdaptados":["..."],"estrategias":["..."]}';
-  }
-  const n = CANT[TIPO], esEsc = TIPO === 'escrito';
-  return reglas + '\nTAREA: armar ' + (esEsc ? 'un ESCRITO (evaluación en clase, repaso a fondo)' : 'una TAREA DEL DÍA (práctica diaria que hace solo o sola, en una página)') + '.\n' + ctx +
-    '\nCANTIDADES EXACTAS: ' + n.mc + ' preguntas de opción múltiple (1 correcta y 3 incorrectas creíbles, todas de largo parecido); ' + n.vf + ' afirmaciones de verdadero o falso (mezclá verdaderas y falsas); un banco de palabras: un párrafo corto con ' + n.palabras + ' palabras clave entre corchetes, sin distractores; ' + n.ab + (n.ab > 1 ? ' preguntas abiertas cortas (las primeras con inicio de frase como ayuda, la última sin)' : ' pregunta abierta corta y concreta') + ', cada una con un criterio de qué cuenta como respuesta correcta (no una única respuesta).\n' +
-    '\nRESPONDÉ SOLO CON ESTE JSON, sin texto antes ni después:\n{"materia":"...","tema":"...","resumen":"2 o 3 líneas con el ejemplo concreto","mc":[{"p":"pregunta","ok":"correcta","mal":["incorrecta","incorrecta","incorrecta"],"porque":"por qué es la correcta, una frase"}],"vf":[{"a":"afirmación","v":true,"porque":"una frase"}],"banco":"párrafo con [palabras] entre corchetes","ab":[{"p":"pregunta","inicio":"inicio de frase o vacío","criterio":"qué cuenta como correcta"}]}';
-}
-function extraerJSON(t) {
-  t = String(t || '').replace(/```(?:json)?/g, '');
-  const a = t.indexOf('{'), b = t.lastIndexOf('}');
-  if (a < 0 || b <= a) throw new Error('No encontré la respuesta en lo que pegaste. Copiá todo lo que contestó Claude, desde la primera llave { hasta la última }.');
-  try { return JSON.parse(t.slice(a, b + 1)); } catch (e) { throw new Error('La respuesta vino cortada o con un error. Pedile a Claude: «Repetí solo el JSON, completo».'); }
-}
-function aplicarRespuesta(d) {
-  const lista = x => (Array.isArray(x) ? x : String(x || '').split('\n')).map(s => String(s).trim()).filter(Boolean).join('\n');
-  if (TIPO === 'acs') {
-    DOC = Object.assign(docVacio('acs'), { materia: d.materia || $('cMateria').value, temario: lista(d.temario), objetivosArea: lista(d.objetivosArea), objetivosAdaptados: lista(d.objetivosAdaptados), estrategias: lista(d.estrategias), profe: DOC.profe || '' });
-    return;
-  }
-  if (!Array.isArray(d.mc) && !Array.isArray(d.vf)) throw new Error('La respuesta no trae preguntas. Revisá que hayas elegido el mismo tipo de hoja que le pediste a Claude.');
-  DOC = {
-    materia: String(d.materia || $('cMateria').value || ''), tema: String(d.tema || ''), resumen: String(d.resumen || ''),
-    mc: (d.mc || []).map(q => ({ p: String(q.p || q.pregunta || ''), ok: String(q.ok || q.correcta || ''), mal: [0, 1, 2].map(i => String(((q.mal || q.incorrectas || [])[i]) || '')), porque: String(q.porque || '') })),
-    vf: (d.vf || []).map(q => ({ a: String(q.a || q.afirmacion || ''), v: q.v === true || q.v === 'true' || q.v === 'V', porque: String(q.porque || '') })),
-    banco: String(d.banco || ''),
-    ab: (d.ab || []).map(q => ({ p: String(q.p || q.pregunta || ''), inicio: String(q.inicio || ''), criterio: String(q.criterio || '') }))
-  };
-  if (!DOC.ab.length) DOC.ab.push({ p: '', inicio: '', criterio: '' });
-}
 function msg(id, t, tipo) { const m = $(id); m.textContent = t; m.className = 'msg ' + (tipo || 'ok'); if (!t) m.className = 'msg'; }
 
 /* ───────── Hoja ───────── */
@@ -318,7 +263,7 @@ function refrescar() {
   });
   $('vistaInfo').textContent = NOMBRE_TIPO[TIPO] + ' · ' + PAGINAS.length + ' página' + (PAGINAS.length > 1 ? 's' : '');
   const vacio = (TIPO === 'deber' || TIPO === 'escrito') && !DOC.mc.some(q => q.p.trim()) && !DOC.vf.some(q => q.a.trim()) && !DOC.ab.some(q => q.p.trim()) && !contarHuecos(DOC.banco);
-  if (vacio) msg('msgVista', 'La hoja está vacía: escribí el contenido en el paso 4 o pedíselo a tu Claude en el paso 3.', 'ok');
+  if (vacio) msg('msgVista', 'La hoja está vacía: escribí el contenido en el paso 3.', 'ok');
   else if ($('msgVista').textContent.startsWith('La hoja está vacía')) msg('msgVista', '');
   const ca = $('claveApp');
   if (CLAVE.length) {
@@ -359,17 +304,9 @@ async function linkPractica() {
 function elegirTipo(t) {
   TIPO = NOMBRE_TIPO[t] ? t : 'deber';
   document.querySelectorAll('#tipos input').forEach(i => i.checked = i.value === TIPO);
-  cargarDoc(TIPO); pintarEditor(); refrescar(); msg('msgClaude', '');
+  cargarDoc(TIPO); pintarEditor(); refrescar();
 }
 document.querySelectorAll('#tipos input').forEach(i => i.onchange = () => { history.replaceState(null, '', '#' + i.value); elegirTipo(i.value); });
-$('bCopiar').onclick = async () => {
-  const ok = await copiar(armarPedido());
-  msg('msgClaude', ok ? 'Pedido copiado. Pegalo en un chat nuevo de Claude y, cuando conteste, copiá la respuesta y pegala abajo.' : 'No pude copiar el pedido. Probá desde otro navegador.', ok ? 'ok' : 'err');
-};
-$('bPegar').onclick = () => {
-  try { aplicarRespuesta(extraerJSON($('cResp').value)); guardarDoc(); pintarEditor(); refrescar(); $('cResp').value = ''; msg('msgClaude', 'Listo. Revisá el contenido abajo y mirá la hoja a la derecha.', 'ok'); $('pasoContenido').scrollIntoView({ behavior: 'smooth' }); }
-  catch (e) { msg('msgClaude', e.message, 'err'); }
-};
 $('bPdf').onclick = imprimir;
 $('bLink').onclick = linkPractica;
 window.addEventListener('resize', refrescarPronto);

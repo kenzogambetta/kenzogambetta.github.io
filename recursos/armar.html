@@ -30,7 +30,7 @@
 
     <details class="paso" id="pasoPerfil">
       <summary><span class="n">1</span>Cómo aprende</summary>
-      <p class="ayuda">Esto ajusta la letra, el color y lo que le pide a tu Claude. Queda guardado en este navegador.</p>
+      <p class="ayuda">Esto ajusta la letra, el color y los apoyos de la hoja. Queda guardado en este navegador.</p>
       <div class="fila">
         <label class="campo">Nombre en la hoja <span class="sub">(opcional)</span><input type="text" id="pNombre" autocomplete="off"></label>
         <label class="campo">Curso<input type="text" id="pCurso" placeholder="Ej.: 1º de liceo" autocomplete="off"></label>
@@ -55,26 +55,9 @@
       </div>
     </section>
 
-    <section class="paso" id="pasoClaude">
-      <h2><span class="n">3</span>Pedíselo a tu Claude <span class="etiqueta" style="margin-left:auto">opcional</span></h2>
-      <p class="ayuda">Contá qué están dando o pegá el material del profe. Copiá el pedido, pegalo en tu chat de Claude y después pegá acá lo que te conteste.</p>
-      <div class="fila">
-        <label class="campo">Materia<input type="text" id="cMateria" placeholder="Ej.: Historia" autocomplete="off"></label>
-        <label class="campo">¿Es un tema nuevo?<select id="cFam"><option value="visto">Ya lo vieron en clase</option><option value="nuevo">Es nuevo para él o ella</option><option value="escrito">Es repaso para un escrito</option></select></label>
-      </div>
-      <label class="campo">Qué están dando<textarea id="cTexto" rows="4" placeholder="Ej.: La Revolución Francesa: causas y la toma de la Bastilla. También podés pegar acá el texto del profe."></textarea></label>
-      <div class="acciones-app">
-        <button class="boton boton--azul" id="bCopiar" type="button">Copiar el pedido</button>
-        <a class="boton boton--borde" href="https://claude.ai/new" target="_blank" rel="noopener">Abrir Claude</a>
-      </div>
-      <label class="campo">Respuesta de Claude<textarea id="cResp" rows="3" placeholder="Pegá acá todo lo que te contestó"></textarea></label>
-      <div class="acciones-app"><button class="boton boton--marron" id="bPegar" type="button">Completar la hoja</button></div>
-      <div class="msg" id="msgClaude"></div>
-    </section>
-
     <section class="paso" id="pasoContenido">
-      <h2><span class="n">4</span>Revisá el contenido</h2>
-      <p class="ayuda">Podés escribirlo vos, o corregir lo que trajo Claude. La hoja de la derecha se actualiza sola.</p>
+      <h2><span class="n">3</span>Escribí el contenido</h2>
+      <p class="ayuda">Completá lo que quieras: lo que dejes vacío no aparece. La hoja de la derecha se actualiza sola.</p>
       <div id="editor"></div>
     </section>
   </div>
