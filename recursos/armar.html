@@ -55,11 +55,20 @@
       </div>
     </section>
 
-    <section class="paso" id="pasoContenido">
-      <h2><span class="n">3</span>Escribí el contenido</h2>
+    <section class="paso" id="pasoBiblio">
+      <h2><span class="n">3</span>Elegí el tema</h2>
+      <p class="ayuda" id="biblioAyuda">Buscá lo que están dando en clase. La hoja se completa sola y después la podés ajustar.</p>
+      <input type="text" id="bBuscar" placeholder="Ej.: célula, Revolución Francesa, fracciones…" autocomplete="off" aria-label="Buscar tema">
+      <div class="chips" id="bMaterias"></div>
+      <ul class="temas" id="bResultados"></ul>
+      <div class="msg" id="msgBiblio"></div>
+    </section>
+
+    <details class="paso" id="pasoContenido">
+      <summary><span class="n">4</span>Revisá o escribí el contenido</summary>
       <p class="ayuda">Completá lo que quieras: lo que dejes vacío no aparece. La hoja de la derecha se actualiza sola.</p>
       <div id="editor"></div>
-    </section>
+    </details>
   </div>
 
   <div class="vista-col">
@@ -80,6 +89,7 @@
 <footer class="pie-playa"><div class="wrap"><img src="../img/web/logotipo-simbolo-crema.svg" alt="Kenzo Gambetta" width="140" height="35"><span>Kenzo Gambetta · Psicólogo (UdelaR) · <a href="index.html">Herramientas para acompañantes</a></span></div></footer>
 <script src="comun.js"></script>
 <script src="armar.js"></script>
+<script src="biblioteca.js"></script>
 <script src="../olas.js"></script>
 </body>
 </html>

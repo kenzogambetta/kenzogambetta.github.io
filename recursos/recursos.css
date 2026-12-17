@@ -154,3 +154,12 @@ textarea { resize: vertical; min-height: 4.5rem; }
 }
 #zona-impresion { display: none; }
 body.imprimiendo #zona-impresion { display: block; }
+
+/* Biblioteca de temas */
+.temas { list-style: none; padding: 0; margin: 0; display: grid; gap: .45rem; max-height: 22rem; overflow: auto; }
+.temas button { width: 100%; text-align: left; font: 400 1rem/1.35 var(--f-texto); color: var(--marron); background: var(--crema); border: 1.5px solid var(--linea); border-radius: 14px; padding: .65rem .85rem; cursor: pointer; display: grid; gap: .1rem; }
+.temas button:hover { border-color: var(--azul); }
+.temas button.elegido { border-color: var(--marron); background: var(--crema-2); }
+.temas button small { color: var(--marron-suave); font-size: .8rem; }
+.temas .vacio { font-size: var(--t-chico); color: var(--marron-suave); padding: .4rem 0; }
+.chips label.on { background: var(--azul); border-color: var(--azul); }

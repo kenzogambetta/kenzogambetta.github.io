@@ -1,0 +1,59 @@
+/* Biblioteca de temas: se carga biblioteca.json y, al elegir un tema, completa la hoja según el tipo elegido. */
+let BIBLIO = { materias: [], temas: [] }, FILTRO = '', ELEGIDO = null;
+const sinTildes = t => String(t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+
+function pintarMaterias() {
+  const ms = ['Todas', ...BIBLIO.materias.map(m => m.nombre)];
+  $('bMaterias').innerHTML = ms.map(m => '<label class="' + ((FILTRO || 'Todas') === m ? 'on' : '') + '"><input type="radio" name="bm" value="' + esc(m) + '"' + ((FILTRO || 'Todas') === m ? ' checked' : '') + ' hidden>' + esc(m) + '</label>').join('');
+  $('bMaterias').querySelectorAll('input').forEach(i => i.onchange = () => { FILTRO = i.value === 'Todas' ? '' : i.value; pintarMaterias(); pintarTemas(); });
+}
+function pintarTemas() {
+  const q = sinTildes($('bBuscar').value.trim());
+  const ul = $('bResultados');
+  if (TIPO === 'cierre') { $('pasoBiblio').hidden = true; return; }
+  $('pasoBiblio').hidden = false;
+  if (TIPO === 'acs') {
+    const ms = BIBLIO.materias.filter(m => m.acs && (!FILTRO || m.nombre === FILTRO) && (!q || sinTildes(m.nombre).includes(q)));
+    $('biblioAyuda').textContent = 'Elegí la materia. La adecuación se completa con el temario y objetivos habituales, y después la ajustás.';
+    ul.innerHTML = ms.length ? ms.map(m => '<li><button type="button" data-m="' + esc(m.nombre) + '"><b>' + esc(m.nombre) + '</b><small>' + m.acs.temario.length + ' temas en el temario</small></button></li>').join('') : '<li class="vacio">No hay adecuación armada para esa materia todavía.</li>';
+    ul.querySelectorAll('button').forEach(b => b.onclick = () => usarACS(b.dataset.m));
+    return;
+  }
+  $('biblioAyuda').textContent = 'Buscá lo que están dando en clase. La hoja se completa sola y después la podés ajustar.';
+  let ts = BIBLIO.temas.filter(t => (!FILTRO || t.materia === FILTRO));
+  if (q) ts = ts.filter(t => sinTildes(t.tema + ' ' + t.materia + ' ' + (t.claves || '') + ' ' + t.resumen).includes(q));
+  ul.innerHTML = ts.length ? ts.slice(0, 80).map(t => '<li><button type="button" data-id="' + esc(t.id) + '"' + (ELEGIDO === t.id ? ' class="elegido"' : '') + '><b>' + esc(t.tema) + '</b><small>' + esc(t.materia) + (t.curso ? ' · ' + esc(t.curso) : '') + '</small></button></li>').join('')
+    : '<li class="vacio">Todavía no tenemos ese tema. Podés escribir el contenido en el paso 4.</li>';
+  ul.querySelectorAll('button').forEach(b => b.onclick = () => usarTema(b.dataset.id));
+}
+function usarTema(id) {
+  const t = BIBLIO.temas.find(x => x.id === id); if (!t) return;
+  const esc2 = TIPO === 'escrito', n = CANT[TIPO];
+  // Mezcla estable: cada vez que se elige el mismo tema sale igual, para poder reimprimir.
+  DOC = {
+    materia: t.materia, tema: t.tema, resumen: t.resumen,
+    mc: t.mc.slice(0, n.mc).map(q => ({ p: q.p, ok: q.ok, mal: q.mal.slice(0, 3), porque: q.porque || '' })),
+    vf: t.vf.slice(0, n.vf).map(q => ({ a: q.a, v: !!q.v, porque: q.porque || '' })),
+    banco: t.banco,
+    ab: t.ab.slice(0, n.ab).map(q => ({ p: q.p, inicio: q.inicio || '', criterio: q.criterio || '' }))
+  };
+  if (!esc2 && PERFIL.funciona.includes('Menos ejercicios juntos')) { DOC.mc = DOC.mc.slice(0, 3); DOC.vf = DOC.vf.slice(0, 3); }
+  ELEGIDO = id; guardarDoc(); pintarEditor(); refrescar(); pintarTemas();
+  msg('msgBiblio', 'Listo: «' + t.tema + '». Mirá la hoja a la derecha. Si querés cambiar algo, abrí el paso 4.', 'ok');
+  if (window.innerWidth < 960) $('vista').scrollIntoView({ behavior: 'smooth' });
+}
+function usarACS(nombre) {
+  const m = BIBLIO.materias.find(x => x.nombre === nombre); if (!m || !m.acs) return;
+  DOC = { materia: m.nombre, temario: m.acs.temario.join('\n'), objetivosArea: m.acs.objetivosArea.join('\n'), objetivosAdaptados: m.acs.objetivosAdaptados.join('\n'), estrategias: m.acs.estrategias.join('\n'), profe: DOC.profe || '' };
+  guardarDoc(); pintarEditor(); refrescar();
+  msg('msgBiblio', 'Listo: adecuación de ' + m.nombre + '. Revisala en el paso 4 y sumá el nombre del profesor referente.', 'ok');
+}
+(async () => {
+  try {
+    const r = await fetch('biblioteca.json', { cache: 'no-cache' });
+    BIBLIO = await r.json();
+  } catch (e) { msg('msgBiblio', 'No pude cargar la biblioteca. Revisá la conexión y recargá la página.', 'err'); }
+  $('bBuscar').oninput = pintarTemas;
+  pintarMaterias(); pintarTemas();
+  document.querySelectorAll('#tipos input').forEach(i => i.addEventListener('change', () => { ELEGIDO = null; msg('msgBiblio', ''); pintarTemas(); }));
+})();
