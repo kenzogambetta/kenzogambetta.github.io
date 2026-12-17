@@ -5,21 +5,25 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Entrar con clave · Herramientas para acompañantes · Kenzo Gambetta</title>
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#FCF8EC">
+<meta name="theme-color" content="#5C92FF">
 <link rel="icon" href="../img/logotipo-descriptor-marron.svg">
 <link rel="stylesheet" href="../estilo.css">
 <link rel="stylesheet" href="recursos.css">
+<link rel="stylesheet" href="../naturaleza.css">
+<link rel="stylesheet" href="playa.css">
 <script src="../grano.js"></script>
 </head>
-<body class="azul">
-<header class="envoltura cabecera">
-  <a class="logo" href="index.html"><img src="../img/web/logotipo-descriptor-marron.svg" alt="Kenzo Gambetta, Psicólogo en Terapias Contextuales" width="190" height="83"></a>
-  <nav class="nav" aria-label="Secciones"><a href="index.html">Herramientas</a></nav>
+<body>
+<header class="top">
+  <div class="barra">
+    <a class="logo" href="index.html" aria-label="Herramientas para acompañantes"><img src="../img/web/logotipo-descriptor-marron.svg" alt="Kenzo Gambetta, Psicólogo en Terapias Contextuales" width="124" height="54"></a>
+    <nav aria-label="Secciones"><a href="index.html">Herramientas</a><a href="armar.html">Armar</a><a href="../index.html">Terapia</a></nav>
+    
+  </div>
 </header>
-<main class="doc">
+<section class="sec azul banda"><div class="wrap"><p class="etiqueta">Acompañantes con acceso</p><h1>Entrar con <span class="hl">clave</span></h1></div></section>
+<section class="sec cuerpo-app"><main class="doc" style="padding-top:0">
   <div class="envoltura" style="max-width:32rem">
-    <p class="etiqueta">Acompañantes con acceso</p>
-    <h1>Entrar con clave</h1>
     <p class="bajada">Si Kenzo te pasó una clave, escribila acá. Se carga la configuración de la persona que acompañás y todo lo que armes sale adaptado a ella.</p>
     <form id="form" style="display:grid;gap:.9rem;margin-top:1.6rem">
       <label class="campo">Clave<input type="password" id="clave" autocomplete="current-password" required></label>
@@ -28,8 +32,8 @@
     </form>
     <p class="r-nota">¿Sos estudiante? Entrá a <a href="mis-practicas.html">Mis prácticas</a>.</p>
   </div>
-</main>
-<footer class="envoltura pie"><span>Kenzo Gambetta · Psicólogo (UdelaR)</span><span><a href="index.html">Herramientas para acompañantes</a></span></footer>
+</main></section>
+<footer class="pie-playa"><div class="wrap"><img src="../img/web/logotipo-simbolo-crema.svg" alt="Kenzo Gambetta" width="140" height="35"><span>Kenzo Gambetta · Psicólogo (UdelaR) · <a href="index.html">Herramientas para acompañantes</a></span></div></footer>
 <script src="comun.js"></script>
 <script src="perfiles.js"></script>
 <script>
@@ -55,5 +59,6 @@ $('form').onsubmit = async ev => {
   $('bEntrar').disabled = false; m.className = 'msg err'; m.textContent = 'Esa clave no abre ninguna configuración. Revisala o pedísela a Kenzo.';
 };
 </script>
+<script src="../olas.js"></script>
 </body>
 </html>

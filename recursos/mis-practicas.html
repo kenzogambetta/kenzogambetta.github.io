@@ -5,10 +5,12 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Mis prácticas · Kenzo Gambetta</title>
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#FCF8EC">
+<meta name="theme-color" content="#5C92FF">
 <link rel="icon" href="../img/logotipo-descriptor-marron.svg">
 <link rel="stylesheet" href="../estilo.css">
 <link rel="stylesheet" href="recursos.css">
+<link rel="stylesheet" href="../naturaleza.css">
+<link rel="stylesheet" href="playa.css">
 <style>
   .materias { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem; margin-top: 1.4rem; }
   .materias button { font-family: var(--f-titulo); font-size: clamp(1.35rem, 4.6vw, 1.8rem); text-align: left; background: var(--azul); color: var(--marron); border: 0; border-radius: 20px; padding: 1.4rem 1.1rem; min-height: 6.5rem; cursor: pointer; display: flex; align-items: flex-end; }
@@ -17,7 +19,7 @@
   .mandadas { list-style: none; padding: 0; display: grid; gap: .5rem; margin-top: .8rem; }
   .mandadas a { display: flex; justify-content: space-between; gap: .6rem; background: #fff; border: 1.5px solid var(--linea); border-radius: 14px; padding: .8rem 1rem; text-decoration: none; }
   .mandadas small { color: var(--marron-suave); white-space: nowrap; }
-  #capa { position: fixed; inset: 0; background: var(--crema); z-index: 50; display: none; flex-direction: column; }
+  #capa { position: fixed; inset: 0; background: var(--crema); z-index: 80; display: none; flex-direction: column; }
   #capa.abierta { display: flex; }
   #capa .barra-app { display: flex; justify-content: space-between; align-items: center; padding: .55rem max(.9rem, env(safe-area-inset-left)); border-bottom: 1px solid var(--linea); font-weight: 500; }
   #capa .barra-app button { font: 500 1rem var(--f-texto); background: var(--marron); color: var(--crema); border: 0; border-radius: 99px; padding: .55rem 1.1rem; cursor: pointer; }
@@ -26,12 +28,16 @@
 </style>
 <script src="../grano.js"></script>
 </head>
-<body class="azul">
-<header class="envoltura cabecera">
-  <a class="logo" href="index.html"><img src="../img/web/logotipo-descriptor-marron.svg" alt="Kenzo Gambetta, Psicólogo en Terapias Contextuales" width="160" height="70"></a>
-  <button class="quitar" id="bSalir" type="button" hidden>Salir</button>
+<body>
+<header class="top">
+  <div class="barra">
+    <a class="logo" href="index.html" aria-label="Herramientas para acompañantes"><img src="../img/web/logotipo-descriptor-marron.svg" alt="Kenzo Gambetta, Psicólogo en Terapias Contextuales" width="124" height="54"></a>
+    <nav aria-label="Secciones"><a href="index.html">Herramientas</a><a href="armar.html">Armar</a><a href="../index.html">Terapia</a></nav>
+    
+  </div>
 </header>
-<main class="envoltura" style="max-width:40rem;padding-bottom:calc(var(--x)*1.4)">
+<section class="sec azul banda"><div class="wrap"><p class="etiqueta">Mis prácticas</p><h1>Tus <span class="hl">materias</span></h1></div></section>
+<section class="sec cuerpo-app"><main class="envoltura" style="max-width:40rem;padding-bottom:calc(var(--x)*1.4)">
   <div id="entrar">
     <p class="etiqueta">Mis prácticas</p>
     <h1 style="font-size:clamp(2.2rem,8vw,3.4rem);line-height:.95;margin-top:.6rem">Entrá con tu clave</h1>
@@ -44,16 +50,16 @@
   <div id="panel" class="alumno" hidden>
     <p class="etiqueta" style="font-family:var(--f-texto)">Mis prácticas</p>
     <h1 style="font-size:clamp(2.4rem,9vw,3.6rem);line-height:.95;margin-top:.6rem" id="hola">Hola</h1>
-    <p style="font-size:1.15rem;margin-top:.8rem">Elegí la materia que querés practicar.</p>
+    <p style="font-size:1.15rem;margin-top:.8rem">Elegí la materia que querés practicar.</p><p style="margin-top:.4rem"><button class="quitar" id="bSalir" type="button" hidden>Salir</button></p>
     <div class="materias" id="materias"></div>
     <section id="secMandadas" hidden style="margin-top:2rem">
       <h2 style="font-size:1.6rem">Las que te mandaron</h2>
       <ul class="mandadas" id="mandadas"></ul>
     </section>
   </div>
-</main>
+</main></section>
 <div id="capa"><div class="barra-app"><span id="capaTitulo"></span><button type="button" id="bVolver">← Volver</button></div><iframe id="marco" title="Práctica"></iframe></div>
-<footer class="envoltura pie"><span>Kenzo Gambetta · Psicólogo (UdelaR)</span></footer>
+<footer class="pie-playa"><div class="wrap"><img src="../img/web/logotipo-simbolo-crema.svg" alt="Kenzo Gambetta" width="140" height="35"><span>Kenzo Gambetta · Psicólogo (UdelaR) · <a href="index.html">Herramientas para acompañantes</a></span></div></footer>
 <script src="comun.js"></script>
 <script src="alumnos.js"></script>
 <script>
@@ -104,5 +110,6 @@ $('form').onsubmit = ev => { ev.preventDefault(); intentar($('clave').value.trim
 const guardada = ALMACEN.leer('alumnoClave', '');
 if (guardada) intentar(guardada, false);
 </script>
+<script src="../olas.js"></script>
 </body>
 </html>
