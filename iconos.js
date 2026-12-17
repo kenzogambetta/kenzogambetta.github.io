@@ -50,14 +50,15 @@
 (function () {
   // Mar en toda la sección final: peces por atrás y migas de comida que caen con el clic.
   // Cada clic suelta de 2 a 5 migas que se hunden despacio; los peces las agarran en el agua. Solo se animan transform y opacity; pausa cuando no se ve.
-  var sec = document.getElementById("contacto"), capa = document.getElementById("mar");
+  var sec = document.getElementById("mar-zona"), capa = document.getElementById("mar");
   if (!sec || !capa) return;
   if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   var hint = document.getElementById("mar-hint");
   var W = 0, H = 0, visible = false, raf = 0, last = 0, nextAmb = 0, nextSwarm = 0, firstSeen = true;
   var fish = [], foods = [];
   function rnd(a, b) { return a + Math.random() * (b - a); }
-  function size() { W = sec.clientWidth; H = sec.clientHeight; }
+  var surf = 46, nextJump = 0;
+  function size() { W = sec.clientWidth; H = sec.clientHeight; var o = document.querySelector("#contacto .ola"); surf = o ? o.offsetHeight : 46; }
   size(); addEventListener("resize", size);
 
   function place(o) {
@@ -77,7 +78,26 @@
   }
   function removeFish(f) { if (f.el.parentNode) f.el.parentNode.removeChild(f.el); fish.splice(fish.indexOf(f), 1); }
   var TONOS = ["#F3B56B", "#D98E4A", "#E9CFA0", "#C97F3F"];
+  function splash(x) {
+    var aro = document.createElement("i"); aro.className = "mar-aro"; aro.style.transform = "translate(" + x.toFixed(0) + "px," + surf + "px)"; capa.appendChild(aro);
+    var a = aro.animate([{ transform: "translate(" + x.toFixed(0) + "px," + surf + "px) scale(.3,.3)", opacity: .9 }, { transform: "translate(" + x.toFixed(0) + "px," + surf + "px) scale(1.5,1.2)", opacity: 0 }], { duration: 750, easing: "ease-out" });
+    a.onfinish = function () { if (aro.parentNode) aro.parentNode.removeChild(aro); };
+    for (var i = 0; i < 9; i++) {
+      var g = document.createElement("i"); g.className = "mar-gota"; capa.appendChild(g);
+      var ang = -Math.PI / 2 + (i - 4) * 0.28 + rnd(-0.1, 0.1), v = rnd(34, 78), dx = Math.cos(ang) * v, up = Math.sin(ang) * v;
+      var tx = x + dx * 0.9, a2 = g.animate([
+        { transform: "translate(" + x.toFixed(0) + "px," + surf + "px)", opacity: 1 },
+        { transform: "translate(" + (x + dx * 0.55).toFixed(0) + "px," + (surf + up).toFixed(0) + "px)", opacity: 1, offset: 0.45 },
+        { transform: "translate(" + tx.toFixed(0) + "px," + (surf + 8).toFixed(0) + "px) scale(.5)", opacity: 0 }], { duration: rnd(520, 760), easing: "ease-out" });
+      a2.onfinish = (function (el) { return function () { if (el.parentNode) el.parentNode.removeChild(el); }; })(g);
+    }
+  }
+  function jump(x) {
+    var f = spawnFish(true); f.state = "jump"; f.leaving = true; f.dir = Math.random() < 0.5 ? 1 : -1; f.x = x; f.y = surf + 72; f.vy = -Math.sqrt(2 * 520 * 130); f.under = true; f.el.classList.add("salta");
+    f.w2 = f.w; place(f);
+  }
   function dropFood(x, y) {
+    if (y < surf + 90 && performance.now() > nextJump && Math.random() < 0.6) { nextJump = performance.now() + 22000; setTimeout(function () { jump(x); }, 350); }
     var n = 2 + Math.floor(Math.random() * 4);
     for (var i = 0; i < n; i++) {
       var s = rnd(2, 3.6), el = document.createElement("i"); el.className = "mar-comida";
@@ -122,6 +142,13 @@
       var t = now / 1000;
       if (f.state === "swim" && !f.leaving && f.linger && now > f.linger) f.leaving = true;
       if (f.state === "swim" && !f.food && foods.length && !f.leaving) { var nf = nearestFood(f); if (nf) { f.food = nf; f.state = "chase"; } }
+      if (f.state === "jump") {
+        f.vy += 520 * dt; var py = f.y; f.y += f.vy * dt; f.x += f.dir * 60 * dt;
+        if (py > surf && f.y <= surf) splash(f.x); else if (py <= surf && f.y > surf) splash(f.x);
+        f.tilt = Math.max(-55, Math.min(55, f.vy / 400 * 55)) * f.dir;
+        if (f.y > surf + 80 && f.vy > 0) { f.state = "swim"; f.base = f.y; f.tilt = 0; f.el.classList.remove("salta"); }
+        place(f); return;
+      }
       if (f.state === "chase" && f.food) {
         var dx = f.food.x - f.x, dy = f.food.y - f.y, d = Math.hypot(dx, dy), sp = f.spd * 2.6 * dt;
         if (d < 12) { var cf = f.food; f.food = null; removeFood(cf); f.state = "eat"; f.eatT = 0; f.linger = now + rnd(5000, 9000); }
