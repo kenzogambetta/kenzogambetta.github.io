@@ -38,7 +38,7 @@
       <div class="campo"><b style="font-weight:500;font-size:var(--t-chico)">Qué le cuesta</b><div class="chips" id="pCuesta"></div></div>
       <div class="campo"><b style="font-weight:500;font-size:var(--t-chico)">Qué le funciona</b><div class="chips" id="pFunciona"></div></div>
       <p class="ayuda" id="pEfectos"></p>
-      <label class="campo">Qué le interesa <span class="sub">(sirve para los ejemplos)</span><input type="text" id="pIntereses" placeholder="Ej.: fútbol, videojuegos, cocinar" autocomplete="off"></label>
+      <label class="campo">Qué le interesa <span class="sub">(elegí de la lista: los ejemplos de la hoja usan eso)</span><input type="text" id="pIntereses" placeholder="Ej.: Fútbol, Minecraft, Bob Esponja, One Piece" autocomplete="off"></label>
       <div class="fila">
         <label class="campo">Tamaño de la letra<select id="pTam"><option value="n">Normal</option><option value="g">Grande</option><option value="mg">Muy grande (menos ejercicios)</option></select></label>
       </div>
@@ -50,6 +50,7 @@
       <div class="tipos" id="tipos">
         <label><input type="radio" name="tipo" value="deber"><b>Tarea del día</b><small>Una página, práctica diaria</small></label>
         <label><input type="radio" name="tipo" value="escrito"><b>Escrito</b><small>Repaso a fondo, varias páginas</small></label>
+        <label><input type="radio" name="tipo" value="ficha"><b>Ficha para estudiar</b><small>Resumen visual del tema, una página</small></label>
         <label><input type="radio" name="tipo" value="acs"><b>Adecuación curricular</b><small>Formato ACS para el liceo</small></label>
         <label><input type="radio" name="tipo" value="cierre"><b>Cierre de la semana</b><small>Hoja lista para imprimir</small></label>
       </div>
@@ -88,6 +89,7 @@
 <div id="medidor" style="position:absolute;left:-9999px;top:0;visibility:hidden"></div>
 <footer class="pie-playa"><div class="wrap"><img src="../img/web/logotipo-simbolo-crema.svg" alt="Kenzo Gambetta" width="140" height="35"><span>Kenzo Gambetta · Psicólogo (UdelaR) · <a href="index.html">Herramientas para acompañantes</a></span></div></footer>
 <script src="comun.js"></script>
+<script src="intereses.js"></script>
 <script src="armar.js"></script>
 <script src="biblioteca.js"></script>
 <script src="../olas.js"></script>

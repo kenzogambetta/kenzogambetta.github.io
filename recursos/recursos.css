@@ -169,3 +169,20 @@ body.imprimiendo #zona-impresion { display: block; }
 .hoja .ejemplo.vf{display:flex;justify-content:space-between}
 .hoja.ubicar .sc{border:1.5px solid var(--c);border-radius:6px;padding:6px 8px}
 .hoja.ubicar .enun{font-weight:bold}
+/* Ficha para estudiar */
+.hoja .f-cab{display:flex;flex-wrap:wrap;gap:4px 16px;justify-content:space-between;align-items:flex-end;border-bottom:2px solid var(--c);padding-bottom:6px;margin-bottom:8px}
+.hoja .f-mat{font-size:.85em;letter-spacing:.06em;text-transform:uppercase;color:var(--ct)}
+.hoja .f-tit{font-size:2em;font-weight:bold;color:var(--ct);line-height:1.1}
+.hoja .f-idea{background:var(--c);color:#fff;border-radius:10px;padding:10px 14px;font-size:1.35em;line-height:1.3;margin:6px 0 10px}
+.hoja .f-idea span{display:block;font-size:.55em;text-transform:uppercase;letter-spacing:.08em;opacity:.85;margin-bottom:2px}
+.hoja .f-idea b{color:#fff;text-decoration:underline}
+.hoja .f-pasos{display:grid;gap:2px}
+.hoja .f-paso{display:flex;gap:10px;align-items:center;background:var(--cf);border-radius:8px;padding:6px 10px}
+.hoja .f-paso i{font-style:normal;font-weight:bold;flex:none;width:1.7em;height:1.7em;border-radius:50%;background:var(--c);color:#fff;display:grid;place-items:center}
+.hoja .f-flecha{text-align:center;color:var(--c);font-weight:bold;line-height:1}
+.hoja .f-tarjs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.hoja .f-tarj{border:1.5px solid var(--c);border-radius:8px;padding:5px 8px;display:grid;gap:2px}
+.hoja .f-tarj b{color:var(--ct);font-size:1.1em}
+.hoja .f-tarj small{font-size:.82em;color:#333;line-height:1.3}
+.hoja .f-int{border:1px dashed var(--c);border-radius:8px;padding:5px 10px;margin-top:8px;font-size:.95em}
+.hoja .f-nom{white-space:nowrap;margin-left:auto}
