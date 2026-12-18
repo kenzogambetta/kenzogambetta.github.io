@@ -171,3 +171,45 @@ B: En la [mitosis] una célula forma dos células [iguales], como una [fotocopia
 A: ¿Por qué la mitosis es como fotocopiar una hoja? | Es como fotocopiar porque… | Salen dos células iguales.
 A: ¿Para qué sirve la meiosis? | La meiosis sirve para… | Formar gametos / la reproducción.
 A: ¿Qué diferencia hay entre mitosis y meiosis? | En la mitosis… y en la meiosis… | 2 iguales vs 4 gametos (o crecer vs reproducción).
+
+## El ADN | 1º EMS | adn doble hélice genes bases nitrogenadas herencia núcleo
+R: El ADN es como el recetario de cocina de cada ser vivo. Guarda las instrucciones para formar y hacer funcionar el cuerpo. Está en el núcleo de la célula y tiene forma de escalera retorcida (doble hélice). Sus letras son A, T, C y G. Cada receta del recetario se llama gen.
+M: ¿Con qué se compara el ADN? | Con un recetario de cocina | Con una olla | Con un plato | Con una heladera | Guarda instrucciones, como las recetas.
+M: ¿Dónde está el ADN en la célula? | En el núcleo | En la membrana | Afuera de la célula | En el agua | El núcleo guarda el recetario.
+M: ¿Qué forma tiene el ADN? | Doble hélice, como escalera retorcida | Redonda como pelota | Cuadrada | Plana como hoja | Hélice es espiral.
+M: ¿Cuáles son las letras del ADN? | A, T, C y G | X, Y y Z | A, B y C | Solo números | Se llaman bases.
+M: ¿Qué es un gen? | Una parte del ADN con una instrucción | Un tipo de célula | Un hueso | Un alimento | Es una receta del recetario.
+M: ¿Con qué letra se une la A? | Con la T | Con la G | Con la C | Con otra A | La C se une con la G.
+V: El ADN guarda instrucciones, como un recetario. | V |
+V: El ADN está en el núcleo de la célula. | V |
+V: El ADN tiene forma de pelota. | F | Tiene forma de doble hélice.
+V: Las letras del ADN son A, T, C y G. | V |
+V: Un gen es una parte del ADN. | V |
+V: La A se une con la G. | F | La A se une con la T.
+V: Heredamos ADN de nuestros padres. | V | Mitad de cada uno.
+V: Solo los humanos tienen ADN. | F | Todos los seres vivos tienen.
+B: El [ADN] es como un [recetario]. Está en el [núcleo] y tiene forma de doble [hélice]. Sus letras son A, T, C y [G]. Cada receta se llama [gen].
+A: ¿Por qué el ADN se parece a un recetario? | Se parece porque… | Guarda instrucciones.
+A: ¿Dónde está el ADN? | El ADN está en… | En el núcleo de la célula.
+A: ¿Qué es un gen? | Un gen es… | Una parte del ADN / una instrucción.
+
+## Las leyes de Mendel | 1º EMS | mendel arvejas herencia dominante recesivo genética
+R: Gregor Mendel fue un monje que estudió la herencia con plantas de arvejas. Cruzó arvejas amarillas con arvejas verdes. Todos los hijos salieron amarillos: el amarillo es dominante. El verde es recesivo: queda escondido y puede reaparecer en los nietos. Cada hijo recibe una copia del gen de cada padre.
+M: ¿Con qué plantas trabajó Mendel? | Arvejas | Tomates | Rosas | Trigo | Las arvejas de la cocina.
+M: ¿Qué estudió Mendel? | La herencia | Los planetas | Los volcanes | La electricidad | Cómo pasan los rasgos de padres a hijos.
+M: Al cruzar arvejas amarillas y verdes, ¿cómo salieron los hijos? | Todos amarillos | Todos verdes | Rayados | Blancos | El amarillo es dominante.
+M: ¿Qué significa dominante? | Que se ve y tapa al otro | Que nunca aparece | Que es más chico | Que es verde | El amarillo tapa al verde.
+M: ¿Qué significa recesivo? | Que queda escondido | Que siempre se ve | Que es más grande | Que es amarillo | El verde puede volver en los nietos.
+M: ¿Cuántas copias de cada gen recibe un hijo? | Dos, una de cada padre | Una sola | Cuatro | Ninguna | Una de la madre y una del padre.
+V: Mendel estudió la herencia con arvejas. | V |
+V: Mendel era astronauta. | F | Era un monje.
+V: En las arvejas de Mendel, el amarillo es dominante. | V |
+V: El color verde es recesivo. | V |
+V: Un rasgo recesivo puede reaparecer en los nietos. | V |
+V: Los hijos de amarillas y verdes salieron todos verdes. | F | Salieron todos amarillos.
+V: Cada hijo recibe una copia del gen de cada padre. | V |
+V: Un rasgo dominante queda siempre escondido. | F | El recesivo es el que se esconde.
+B: [Mendel] estudió la herencia con [arvejas]. El color [amarillo] es dominante y el [verde] es recesivo. Lo recesivo queda [escondido]. Cada hijo recibe una copia de cada [padre].
+A: ¿Con qué plantas trabajó Mendel? | Mendel trabajó con… | Arvejas.
+A: ¿Qué color de arveja es dominante? | El color dominante es… | El amarillo.
+A: ¿Qué quiere decir que el verde es recesivo? | Quiere decir que… | Queda escondido / no se ve si está el amarillo.

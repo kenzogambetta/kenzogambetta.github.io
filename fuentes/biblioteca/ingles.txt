@@ -108,3 +108,24 @@ B: El pasado simple cuenta lo que ya [pasó], por ejemplo [yesterday]. Muchos ve
 A: Escribí qué hiciste ayer, en inglés. | Yesterday I… | Oración en pasado simple.
 A: ¿Cómo se forma el pasado de "play"? | Se forma… | Agregando -ed: played.
 A: Traducí: "Yesterday I went to the park". | Quiere decir… | Ayer fui al parque.
+
+## Future: going to | 1º EMS | going to future plans weekend am is are going to
+R: "Going to" sirve para hablar de planes: lo que vas a hacer. Se forma con am, is o are + going to + verbo. Ejemplo de planes del fin de semana: I am going to visit my grandma (voy a visitar a mi abuela). She is going to play football (ella va a jugar al fútbol). Negativo: I am not going to study.
+M: ¿Para qué sirve "going to"? | Para hablar de planes | Para el pasado | Para rutinas diarias | Para dar órdenes | Lo que vas a hacer.
+M: Completá: I ___ going to visit my grandma. | am | is | are | be | Con I va am.
+M: Completá: She ___ going to play football. | is | am | are | do | Con she va is.
+M: ¿Qué significa "I am going to visit my grandma"? | Voy a visitar a mi abuela | Visité a mi abuela | Visito a mi abuela | Mi abuela me visitó | Es un plan.
+M: ¿Cuál es negativa? | I am not going to study | I am going to study | Am I going to study? | I studied | Se agrega not.
+M: Completá: They ___ going to watch a movie. | are | is | am | was | Con they va are.
+V: "Going to" sirve para hablar de planes. | V |
+V: Con "I" se usa "is going to". | F | Con I se usa am.
+V: "She is going to play football" está bien escrito. | V |
+V: "I am going to visit my grandma" habla del pasado. | F | Habla de un plan futuro.
+V: Con "they" se usa "are going to". | V |
+V: "I am not going to study" es negativa. | V |
+V: "Weekend" significa fin de semana. | V |
+V: Después de "going to" va un verbo. | V | Ejemplo: going to visit.
+B: "Going to" sirve para hablar de [planes]. Con I va [am], con she va [is] y con they va [are]. "I am going to [visit] my grandma" es un plan del [weekend].
+A: Escribí un plan para el fin de semana en inglés. | This weekend I am going to… | Oración con am/is/are + going to + verbo.
+A: ¿Qué significa "She is going to play football"? | Significa… | Ella va a jugar al fútbol.
+A: ¿Qué palabra va con "I": am, is o are? | Con I va… | Am.

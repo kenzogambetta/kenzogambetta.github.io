@@ -129,3 +129,24 @@ B: La tabla [periódica] ordena los [elementos]. H es [hidrógeno], O es [oxíge
 A: ¿Por qué la tabla periódica es como un estante ordenado? | Es como un estante porque… | Ordena los elementos.
 A: ¿De qué está formada el agua? | El agua está formada por… | Hidrógeno y oxígeno.
 A: ¿Qué es un símbolo químico? | Un símbolo químico es… | Una o dos letras que representan un elemento.
+
+## Ácidos, bases y pH | 1º EMS | ácido base neutro ph indicador neutralización limón bicarbonato
+R: En la cocina hay ácidos, bases y sustancias neutras. El jugo de limón es ácido, el agua pura es neutra y el bicarbonato en agua es básico. El pH mide qué tan ácido o básico es algo, de 0 a 14. Menos de 7 es ácido, 7 es neutro y más de 7 es básico. Un ácido y una base juntos se neutralizan.
+M: ¿Qué es el jugo de limón? | Ácido | Básico | Neutro | Un metal | Tiene pH menor que 7.
+M: ¿Qué pH tiene el agua pura? | 7 | 0 | 14 | 20 | El 7 es neutro.
+M: El bicarbonato disuelto en agua, ¿qué es? | Básico | Ácido | Neutro | Un gas | Tiene pH mayor que 7.
+M: ¿Qué mide el pH? | Qué tan ácido o básico es algo | La temperatura | El peso | El color de la luz | La escala va de 0 a 14.
+M: Un pH de 3, ¿qué indica? | Ácido | Básico | Neutro | Que hierve | Es menor que 7.
+M: ¿Qué pasa al juntar un ácido y una base? | Se neutralizan | Explotan siempre | Se congelan | Se vuelven metal | Forman sal y agua.
+V: El jugo de limón es ácido. | V |
+V: El agua pura tiene pH 7. | V |
+V: Un pH de 10 es ácido. | F | Mayor que 7 es básico.
+V: El bicarbonato en agua es básico. | V |
+V: La escala de pH va de 0 a 14. | V |
+V: Un pH menor que 7 es básico. | F | Menor que 7 es ácido.
+V: Un indicador cambia de color según el pH. | V | El repollo colorado sirve de indicador.
+V: Un ácido y una base se pueden neutralizar. | V |
+B: El jugo de [limón] es ácido. El agua pura es [neutra], con pH [7]. El [bicarbonato] es básico. Menos de 7 es [ácido] y más de 7 es [básico].
+A: ¿El jugo de limón es ácido, neutro o básico? | El jugo de limón es… | Ácido.
+A: ¿Qué pH tiene una sustancia neutra? | Una sustancia neutra tiene pH… | 7 (ejemplo: agua pura).
+A: ¿Qué es una base? Da un ejemplo de la cocina. | Una base es… por ejemplo… | pH mayor que 7; bicarbonato.

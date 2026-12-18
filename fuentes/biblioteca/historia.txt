@@ -192,3 +192,45 @@ B: [Artigas] lideró la revolución en la Banda [Oriental]. En [1811] ganó la b
 A: ¿Qué fue el Éxodo del Pueblo Oriental? | El Éxodo fue… | Mucha gente siguió a Artigas / se fue con él.
 A: ¿Qué pidió Artigas en las Instrucciones del Año XIII? | Artigas pidió… | Libertad, igualdad o autonomía para las provincias.
 A: ¿Quién fue José Artigas? | José Artigas fue… | Líder de la Revolución Oriental / prócer.
+
+## La Guerra Fría | 1º EMS | guerra fría estados unidos urss muro de berlín capitalismo comunismo armas nucleares
+R: Después de 1945, Estados Unidos y la URSS compitieron por el poder mundial. Estados Unidos era capitalista y la URSS era comunista. Nunca se atacaron directamente: por eso se llamó Guerra Fría. Su gran símbolo fue el Muro de Berlín, que dividió la ciudad desde 1961. El Muro cayó en 1989 y la URSS terminó en 1991.
+M: ¿Qué países fueron los rivales de la Guerra Fría? | Estados Unidos y la URSS | Uruguay y Argentina | Francia e Inglaterra | China y Japón | Fueron las dos superpotencias.
+M: ¿Por qué se llamó Guerra Fría? | Porque las dos potencias no se atacaron directamente | Porque pasó en invierno | Porque fue en el Polo Norte | Porque duró un solo día | Compitieron sin pelear entre ellas.
+M: ¿Qué sistema tenía Estados Unidos? | Capitalista | Comunista | Feudal | Monarquía absoluta | La URSS era comunista.
+M: ¿Qué dividía el Muro de Berlín? | La ciudad de Berlín | Dos océanos | Uruguay y Brasil | Europa y África | Separaba el este y el oeste de Berlín.
+M: ¿En qué año cayó el Muro de Berlín? | 1989 | 1945 | 1961 | 1810 | En 1961 se construyó.
+M: ¿Qué pasó con la URSS en 1991? | Se terminó | Ganó la guerra | Construyó el Muro | Se unió a Estados Unidos | Se dividió en varios países.
+V: La Guerra Fría empezó después de la Segunda Guerra Mundial. | V |
+V: Estados Unidos y la URSS se bombardearon directamente. | F | No se atacaron directamente.
+V: La URSS era comunista. | V |
+V: El Muro de Berlín dividía la ciudad de Berlín. | V |
+V: El Muro de Berlín cayó en 1989. | V |
+V: El Muro de Berlín se construyó en Montevideo. | F | Estaba en Berlín, Alemania.
+V: Las dos potencias compitieron con armas nucleares. | V | Se llamó carrera armamentista.
+V: La URSS sigue existiendo hoy. | F | Terminó en 1991.
+B: En la Guerra [Fría] compitieron [Estados Unidos] y la [URSS]. Estados Unidos era [capitalista]. Berlín estaba dividida por un [muro], que cayó en [1989].
+A: ¿Qué dos países fueron rivales en la Guerra Fría? | Los rivales fueron… | Estados Unidos y la URSS.
+A: ¿Por qué se llamó "fría" a esta guerra? | Se llamó fría porque… | No se atacaron directamente.
+A: ¿Qué pasó con el Muro de Berlín en 1989? | En 1989 el Muro… | Cayó / lo derribaron.
+
+## La dictadura en Uruguay (1973-1985) | 1º EMS | dictadura cívico militar golpe de estado 1973 plebiscito 1980 democracia 1985 derechos humanos
+R: El 27 de junio de 1973 hubo un golpe de Estado en Uruguay. El presidente Bordaberry, con los militares, cerró el Parlamento. Hubo presos políticos, desaparecidos y censura. En el plebiscito de 1980 ganó el "No" a la reforma militar. En 1985 volvió la democracia.
+M: ¿En qué año empezó la dictadura en Uruguay? | 1973 | 1945 | 1985 | 1830 | El golpe fue el 27 de junio de 1973.
+M: ¿Qué cerraron en el golpe de Estado? | El Parlamento | Las escuelas para siempre | El puerto | Los almacenes | Así no se votaban leyes.
+M: ¿Qué ganó en el plebiscito de 1980? | El No | El Sí | Nadie | Un empate | La gente rechazó la reforma militar.
+M: ¿En qué año volvió la democracia? | 1985 | 1973 | 1980 | 2000 | Volvió con un presidente elegido.
+M: ¿Qué es la censura? | Prohibir lo que se dice o publica | Votar libremente | Una fiesta patria | Un tipo de elección | En dictadura había censura.
+M: ¿Quién era presidente en el golpe de 1973? | Bordaberry | Artigas | Rivera | Batlle y Ordóñez | Dio el golpe junto a los militares.
+V: En 1973 hubo un golpe de Estado en Uruguay. | V |
+V: Durante la dictadura el Parlamento funcionaba normalmente. | F | Estaba cerrado.
+V: En el plebiscito de 1980 ganó el No. | V |
+V: La democracia volvió en 1985. | V |
+V: En la dictadura hubo presos políticos y desaparecidos. | V |
+V: En la dictadura había total libertad de prensa. | F | Había censura.
+V: La dictadura duró unos doce años. | V | De 1973 a 1985.
+V: El golpe de Estado fue en 1980. | F | Fue en 1973.
+B: En [1973] hubo un golpe de [Estado] y cerraron el [Parlamento]. Hubo presos y [censura]. En 1980 ganó el [No] y en [1985] volvió la democracia.
+A: ¿Qué pasó el 27 de junio de 1973? | Ese día… | Golpe de Estado / cierre del Parlamento.
+A: ¿Qué ganó en el plebiscito de 1980? | En 1980 ganó… | El No.
+A: ¿En qué año volvió la democracia? | La democracia volvió en… | 1985.

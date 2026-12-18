@@ -129,3 +129,45 @@ B: Dos cantidades son [proporcionales] si cuando una se [duplica] la otra tambi�
 A: ¿Cuántos huevos necesitás para 8 personas? Explicá. | Necesito… porque… | 4, el doble de personas.
 A: ¿Cuánto cuestan 3 alfajores de $50? | Cuestan… | $150 (50 × 3).
 A: ¿Qué quiere decir proporcional? | Proporcional quiere decir… | Si una cantidad aumenta (doble), la otra también.
+
+## Concepto de función | 1º EMS | función variable imagen preimagen tabla gráfica fórmula f(x)
+R: Una función relaciona dos cantidades: a cada valor de x le corresponde un único valor de y. Ejemplo: cada alfajor cuesta $30. La cantidad de alfajores es x y el precio a pagar es y. La fórmula es f(x) = 30x. Si comprás 2 alfajores, pagás $60: la imagen de 2 es 60.
+M: ¿Qué es una función? | A cada x le corresponde un único y | A cada x le corresponden muchos y | Una suma | Un dibujo cualquiera | Cada cantidad tiene un solo precio.
+M: Si cada alfajor cuesta $30, ¿cuánto pagás por 2? | $60 | $30 | $32 | $90 | 30 por 2 es 60.
+M: En el ejemplo, ¿qué es x? | La cantidad de alfajores | El precio total | El kiosco | El vuelto | x es la variable independiente.
+M: ¿Cuál es la fórmula del ejemplo? | f(x) = 30x | f(x) = x + 30 | f(x) = 30 | f(x) = x | Multiplicamos la cantidad por 30.
+M: ¿Cuál es la imagen de 3? | 90 | 30 | 33 | 3 | f(3) = 30 por 3 = 90.
+M: Pagaste $120, ¿cuántos alfajores compraste? | 4 | 3 | 120 | 12 | 4 es la preimagen de 120.
+V: En una función, cada x tiene un solo valor de y. | V |
+V: Si cada alfajor cuesta $30, 2 alfajores cuestan $60. | V |
+V: La imagen de 3 es 90. | V |
+V: En el ejemplo, y es la cantidad de alfajores. | F | y es el precio a pagar.
+V: Una función se puede mostrar con tabla, gráfica o fórmula. | V |
+V: La preimagen de 120 es 4. | V |
+V: Con más alfajores pagás menos. | F | La función es creciente: pagás más.
+V: f(1) = 30. | V | Un alfajor cuesta $30.
+B: En una [función], a cada x le corresponde un único [y]. Si cada alfajor cuesta $30, la fórmula es f(x) = [30x]. La [imagen] de 2 es [60]. La preimagen de 120 es [4].
+A: ¿Cuánto pagás por 5 alfajores? | Por 5 alfajores pago… | $150 (30 por 5).
+A: ¿Qué representa x en el ejemplo de los alfajores? | x representa… | La cantidad de alfajores.
+A: ¿Qué es una función? | Una función es… | Relación donde a cada x le corresponde un solo y.
+
+## Probabilidad | 1º EMS | probabilidad dado casos favorables casos posibles azar seguro imposible
+R: La probabilidad dice qué tan posible es que algo pase. Se calcula: casos favorables dividido casos posibles. Un dado tiene 6 caras, entonces hay 6 casos posibles. La probabilidad de sacar un 6 es 1/6. Un suceso imposible vale 0 y un suceso seguro vale 1.
+M: ¿Cuántos casos posibles hay al tirar un dado? | 6 | 1 | 12 | 2 | El dado tiene 6 caras.
+M: ¿Cuál es la probabilidad de sacar un 6? | 1/6 | 6/6 | 1/2 | 0 | Un caso favorable de 6 posibles.
+M: ¿Cómo se calcula la probabilidad? | Casos favorables dividido casos posibles | Casos posibles por 2 | Sumando las caras | Restando 1 | Favorables sobre posibles.
+M: ¿Cuál es la probabilidad de sacar un 7 con un dado? | 0 | 1/7 | 1 | 1/6 | Es imposible: no hay cara 7.
+M: ¿Cuál es la probabilidad de sacar un número par? | 3/6 | 1/6 | 2/6 | 6/6 | Pares: 2, 4 y 6.
+M: ¿Cuánto vale un suceso seguro? | 1 | 0 | 6 | 1/2 | Siempre pasa.
+V: Un dado tiene 6 casos posibles. | V |
+V: La probabilidad de sacar un 6 es 1/6. | V |
+V: Sacar un 7 con un dado es imposible. | V |
+V: Un suceso imposible tiene probabilidad 1. | F | Tiene probabilidad 0.
+V: Sacar un número menor que 7 es seguro. | V | Todas las caras sirven.
+V: Hay 3 números pares en un dado. | V | 2, 4 y 6.
+V: La probabilidad de sacar un 3 es 3/6. | F | Es 1/6.
+V: La probabilidad se calcula con casos favorables sobre posibles. | V |
+B: Un [dado] tiene 6 caras: hay [6] casos posibles. Sacar un 6 tiene probabilidad [1/6]. Lo imposible vale [0] y lo [seguro] vale [1].
+A: ¿Cuál es la probabilidad de sacar un 2 con un dado? | La probabilidad es… | 1/6.
+A: ¿Por qué sacar un 7 con un dado es imposible? | Es imposible porque… | El dado no tiene cara 7; probabilidad 0.
+A: ¿Cómo se calcula una probabilidad? | Se calcula… | Casos favorables dividido casos posibles.

@@ -108,3 +108,24 @@ B: La poesía se escribe en [versos] que forman [estrofas]. La [rima] son palabr
 A: Escribí una comparación sobre algo que te guste. | ___ es como ___ porque… | Comparación con "como".
 A: ¿Qué es la rima? Da un ejemplo. | La rima es… por ejemplo… | Mismo sonido final + ejemplo.
 A: ¿Qué diferencia hay entre verso y estrofa? | El verso… y la estrofa… | Renglón vs grupo de versos.
+
+## Frankenstein | 1º EMS | frankenstein mary shelley criatura víctor novela gótica ciencia ficción
+R: Frankenstein es una novela de Mary Shelley, publicada en 1818. El disfraz de Halloween que llamamos "Frankenstein" es en realidad la criatura. Víctor Frankenstein es el científico que la crea. La criatura no tiene nombre y la gente la rechaza por su aspecto. Por eso se siente sola y se vuelve violenta.
+M: ¿Quién escribió Frankenstein? | Mary Shelley | Julio Verne | Cervantes | Lewis Carroll | La publicó en 1818.
+M: ¿Quién es Víctor Frankenstein? | El científico que crea a la criatura | La criatura | Un vampiro | Un detective | Frankenstein es el creador.
+M: El disfraz de Halloween de "Frankenstein", ¿a quién representa? | A la criatura | Al científico | A la autora | A un capitán | La criatura no tiene nombre.
+M: ¿Por qué la gente rechaza a la criatura? | Por su aspecto | Porque es rica | Porque canta mal | Porque es muy chica | La juzgan por cómo se ve.
+M: ¿Cómo se siente la criatura al ser rechazada? | Sola | Feliz | Famosa | Aburrida | La soledad la vuelve violenta.
+M: ¿Qué tipo de obra es Frankenstein? | Una novela | Un poema | Una noticia | Una receta | Es una novela gótica.
+V: Frankenstein fue escrita por Mary Shelley. | V |
+V: Frankenstein es el nombre de la criatura. | F | Es el nombre del científico.
+V: La criatura no tiene nombre. | V |
+V: La gente rechaza a la criatura por su aspecto. | V |
+V: Víctor Frankenstein es el científico creador. | V |
+V: La novela se publicó en 2018. | F | Se publicó en 1818.
+V: La criatura se siente sola. | V |
+V: El disfraz de Halloween representa a la criatura. | V |
+B: [Frankenstein] fue escrita por Mary [Shelley]. Víctor es el [científico] que crea a la [criatura]. La gente la rechaza por su [aspecto] y ella se siente [sola].
+A: ¿Quién es Víctor Frankenstein? | Víctor Frankenstein es… | El científico que crea a la criatura.
+A: ¿Por qué la gente rechaza a la criatura? | La rechazan porque… | Por su aspecto.
+A: ¿A quién representa en realidad el disfraz de "Frankenstein"? | Representa a… | A la criatura (no al científico).

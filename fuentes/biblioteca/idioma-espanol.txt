@@ -108,3 +108,24 @@ B: El texto [instructivo] explica cómo hacer algo. Una [receta] tiene [ingredie
 A: ¿Qué partes tiene una receta? | Una receta tiene… | Ingredientes y pasos.
 A: ¿Por qué los pasos van en orden? | Van en orden porque… | Si no, sale mal.
 A: Escribí el primer paso para hacer un mate o un té. | Primero… | Un paso con verbo de acción.
+
+## Funciones del lenguaje | 1º EMS | funciones del lenguaje informativa expresiva apelativa poética fática metalingüística jakobson
+R: Cuando hablamos o escribimos, lo hacemos con distintos fines: son las funciones del lenguaje. Mirá estos mensajes de WhatsApp a un amigo. "Mañana hay prueba" informa. "¡Qué nervios tengo!" expresa lo que siento. "Traé la calculadora" pide algo. "¿Me leés?" chequea que el mensaje llegue.
+M: "Mañana hay prueba", ¿qué función cumple? | Informativa | Expresiva | Apelativa | Poética | Da un dato.
+M: "¡Qué nervios tengo!", ¿qué función cumple? | Expresiva | Informativa | Fática | Metalingüística | Muestra lo que siente quien escribe.
+M: "Traé la calculadora", ¿qué función cumple? | Apelativa | Poética | Informativa | Fática | Le pide algo al otro.
+M: "¿Me leés?", ¿qué función cumple? | Fática | Expresiva | Poética | Informativa | Chequea que la comunicación funcione.
+M: "¿Qué significa la palabra 'bondi'?", ¿qué función cumple? | Metalingüística | Apelativa | Expresiva | Poética | Habla sobre el lenguaje.
+M: ¿Qué función cuida la belleza del mensaje, como una rima? | Poética | Fática | Informativa | Apelativa | Aparece en poemas y canciones.
+V: "Mañana hay prueba" informa un dato. | V |
+V: "¡Qué nervios tengo!" es función apelativa. | F | Es expresiva: muestra sentimientos.
+V: La función apelativa le pide algo al otro. | V |
+V: "¿Me leés?" chequea que el mensaje llegue. | V | Es la función fática.
+V: La función poética aparece en poemas y canciones. | V |
+V: La función metalingüística habla de la comida. | F | Habla del lenguaje.
+V: Un mensaje puede tener más de una función. | V |
+V: "Traé la calculadora" es una orden o pedido. | V |
+B: "Mañana hay prueba" es función [informativa]. "¡Qué nervios!" es [expresiva]. "Traé la calculadora" es [apelativa]. "¿Me leés?" es [fática]. Una rima es [poética]. Preguntar qué significa una palabra es [metalingüística].
+A: ¿Qué función cumple "Traé la calculadora"? | Cumple la función… | Apelativa: pide algo.
+A: Escribí un mensaje que exprese cómo te sentís. | Mi mensaje: … | Cualquier frase con sentimiento propio (expresiva).
+A: ¿Qué hace la función informativa? | La función informativa… | Da un dato / informa.
