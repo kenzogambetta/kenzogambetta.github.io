@@ -200,3 +200,25 @@ summary:focus-visible{outline:2px solid rgba(20,35,63,.45);outline-offset:4px;bo
 .mar-hint.ya{opacity:0}
 @media (prefers-reduced-motion:reduce){.mar-hint{display:none}}
 
+
+/* La hoja en el arroyo: ejercicio de defusión. Solo transform y opacity. */
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.arroyo-intro{max-width:36rem;margin-top:1.2rem;font-size:1.05rem}
+.arroyo-form{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.8rem;max-width:40rem}
+.arroyo-form input{flex:1 1 16rem;min-width:0;font:inherit;font-size:1rem;color:var(--marron);background:#fff;border:1.5px solid var(--linea);border-radius:999px;padding:.85rem 1.2rem;outline:none;transition:border-color .2s}
+.arroyo-form input:focus{border-color:var(--azul)}
+.arroyo-form .btn{background:var(--marron);color:var(--crema);border:0;cursor:pointer}
+.arroyo-priv{font-size:.8rem;opacity:.65;margin-top:.8rem}
+.arroyo{position:relative;height:clamp(170px,22vw,240px);margin-top:clamp(24px,4vw,44px);overflow:hidden;z-index:3;background:linear-gradient(180deg,#F6F8FC 0,#E6EEFF 38%,#E6EEFF 100%)}
+.arroyo-sec{padding-bottom:0!important}
+.arroyo-agua{position:absolute;left:0;top:18%;width:200%;height:70%;animation:arroyo 26s linear infinite;will-change:transform}
+@keyframes arroyo{to{transform:translateX(-50%)}}
+.fuera .arroyo-agua{animation-play-state:paused}
+.hoja-v{position:absolute;left:0;top:0;will-change:transform,opacity;pointer-events:none}
+.hoja-v .bob{display:flex;flex-direction:column;align-items:center;gap:.35rem;animation:hoja-bob 3.4s ease-in-out infinite}
+.hoja-v img{width:clamp(96px,11vw,132px);height:auto;display:block}
+.hoja-v span{font-family:var(--f-titulo);font-size:clamp(.95rem,1.6vw,1.15rem);color:var(--marron);background:rgba(246,248,252,.85);border-radius:999px;padding:.2rem .8rem;white-space:nowrap;max-width:70vw;overflow:hidden;text-overflow:ellipsis}
+@keyframes hoja-bob{0%,100%{transform:translateY(-4px) rotate(-3deg)}50%{transform:translateY(5px) rotate(3deg)}}
+.arroyo-eco{position:absolute;left:0;right:0;bottom:.6rem;z-index:3;text-align:center;min-height:1.6em;margin:0;font-family:var(--f-titulo);font-size:1.1rem;opacity:0;transition:opacity .8s}
+.arroyo-eco.on{opacity:.85}
+@media (prefers-reduced-motion:reduce){.arroyo-agua,.hoja-v .bob{animation:none}}

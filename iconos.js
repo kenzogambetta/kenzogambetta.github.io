@@ -182,3 +182,49 @@
     }, { threshold: 0.05 }).observe(sec);
   }
 })();
+
+(function () {
+  // La hoja en el arroyo: escribís un pensamiento, se posa en una hoja y se va con el agua.
+  // Nada se guarda ni se envía. Cada tanto pasa también una hoja vacía. Solo anima mientras se ve.
+  var form = document.getElementById("arroyo-form"), rio = document.getElementById("arroyo");
+  if (!form || !rio) return;
+  var txt = document.getElementById("arroyo-txt"), eco = document.getElementById("arroyo-eco"), sec = rio.closest("section");
+  var quieto = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var visible = false, timer = 0, ecoT = 0, n = 0;
+  var frases = ["Ahí va. Si vuelve, también está bien.", "Lo notaste y lo dejaste pasar.", "El pensamiento sigue siendo un pensamiento. Vos seguís acá.", "Sin apuro. El agua sigue."];
+  function hoja(texto) {
+    if (!rio.animate) return;
+    var W = rio.clientWidth, H = rio.clientHeight;
+    var el = document.createElement("div"); el.className = "hoja-v";
+    var bob = document.createElement("div"); bob.className = "bob"; bob.style.animationDelay = (-Math.random() * 3).toFixed(1) + "s";
+    var img = document.createElement("img"); img.src = "img/web/hoja-sola.svg"; img.alt = ""; bob.appendChild(img);
+    if (texto) { var sp = document.createElement("span"); sp.textContent = texto; bob.appendChild(sp); }
+    el.appendChild(bob); rio.appendChild(el);
+    var w = el.offsetWidth, y = H * (texto ? 0.12 : 0.18 + Math.random() * 0.25);
+    var dur = quieto ? 6000 : (texto ? 16000 : 22000) * Math.max(0.75, Math.min(1.25, W / 1100));
+    var x0 = texto ? Math.min(W * 0.18, 140) : -w - 20, x1 = W + 30;
+    var a = el.animate(quieto
+      ? [{ transform: "translate(" + (W / 2 - w / 2) + "px," + y + "px)", opacity: 0 }, { opacity: 1, offset: .2 }, { opacity: 1, offset: .8 }, { transform: "translate(" + (W / 2 - w / 2) + "px," + y + "px)", opacity: 0 }]
+      : [{ transform: "translate(" + x0 + "px," + (y + 14) + "px)", opacity: 0 }, { transform: "translate(" + (x0 + (x1 - x0) * 0.08) + "px," + y + "px)", opacity: 1, offset: .08 },
+         { transform: "translate(" + (x0 + (x1 - x0) * 0.85) + "px," + y + "px)", opacity: 1, offset: .85 }, { transform: "translate(" + x1 + "px," + y + "px)", opacity: 0 }],
+      { duration: dur, easing: "linear" });
+    a.onfinish = function () { if (el.parentNode) el.parentNode.removeChild(el); };
+    if (!visible) a.pause();
+    el._a = a;
+  }
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var t = txt.value.trim(); if (!t) { txt.focus(); return; }
+    hoja(t); txt.value = ""; txt.blur();
+    clearTimeout(ecoT); eco.classList.remove("on");
+    ecoT = setTimeout(function () { eco.textContent = frases[n++ % frases.length]; eco.classList.add("on"); ecoT = setTimeout(function () { eco.classList.remove("on"); }, 6000); }, 2600);
+  });
+  function vacia() { clearTimeout(timer); timer = setTimeout(function () { if (visible && rio.querySelectorAll(".hoja-v").length < 2) hoja(""); vacia(); }, 9000 + Math.random() * 7000); }
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(function (es) {
+      visible = es[0].isIntersecting;
+      rio.querySelectorAll(".hoja-v").forEach(function (h) { if (h._a) visible ? h._a.play() : h._a.pause(); });
+      if (visible) { if (!timer) { setTimeout(function () { if (visible) hoja(""); }, 1200); } vacia(); } else { clearTimeout(timer); timer = 0; }
+    }, { threshold: 0.15 }).observe(rio);
+  } else visible = true;
+})();
