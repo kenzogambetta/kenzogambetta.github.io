@@ -187,3 +187,36 @@ body.imprimiendo #zona-impresion { display: block; }
 .hoja .f-int{border:1px dashed var(--c);border-radius:8px;padding:5px 10px;margin-top:8px;font-size:.95em}
 .hoja .f-nom{white-space:nowrap;margin-left:auto}
 .chips.nivel{margin-bottom:.4rem}.chips.nivel label{font-weight:600;padding:.45rem 1.1rem}
+
+/* Perfil modular: alumnos, niveles y ayudas graduadas */
+#alumnos{align-items:center}
+.copia summary{cursor:pointer;font-size:var(--t-chico);color:var(--marron-suave);text-decoration:underline}
+.copia .ayuda{margin:.5rem 0}
+.copia input[type=file]{position:absolute;opacity:0;width:1px;height:1px}
+.copia label.boton{border:1.5px solid var(--marron);background:transparent;color:var(--marron);cursor:pointer;position:relative}
+.copia label.boton:focus-within{box-shadow:0 0 0 3px rgba(92,146,255,.45)}
+.niveles{display:grid;margin-top:.3rem}
+.nivel-fila{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:.4rem .8rem;padding:.5rem 0;border-bottom:1px solid var(--linea)}
+.nivel-fila b{font-weight:500;display:block;font-size:var(--t-chico)}
+.nivel-fila small{color:var(--marron-suave);font-size:.82rem}
+.seg{display:inline-flex;border:1.5px solid var(--linea);border-radius:99px;overflow:hidden;background:var(--crema)}
+.seg label{padding:.4rem .8rem;font-size:.85rem;cursor:pointer;position:relative;white-space:nowrap}
+.seg input{position:absolute;opacity:0;width:1px;height:1px}
+.seg label:has(input:checked){background:var(--naranja);font-weight:500}
+.seg label:first-child:has(input:checked){background:var(--linea)}
+.seg label:has(input:focus-visible){outline:3px solid var(--azul);outline-offset:-3px}
+.hoja .que-hago{font-size:.9em;margin:2px 0 4px}
+.hoja .reng{margin:3px 0}
+.hoja .resuelto{border:1.5px solid var(--c);border-radius:8px;padding:5px 10px;margin-top:6px}
+.hoja .cuentas{border:1px solid var(--cl);border-radius:6px;height:4.2em;margin:4px 0 2px 14px;padding:2px 8px;font-size:.82em;color:#666}
+.hoja .hecho{margin-top:6px;text-align:right;font-weight:bold;color:var(--ct)}
+.hoja .pausa{margin-top:6px;text-align:center;font-size:.86em;color:var(--ct);border-top:1px dashed var(--c);padding-top:4px}
+.hoja.columna .ops{grid-template-columns:1fr;gap:4px}
+.prac .acordate{border-left:4px solid var(--azul);background:var(--crema-2);border-radius:0 14px 14px 0;padding:.7rem 1rem}
+.prac .que-hago{color:var(--marron-suave)}
+.prac .reng{display:block;margin-top:.4rem}
+.prac .modelo{background:var(--crema-2)}
+.prac.letra-g .preg{font-size:1.55rem}.prac.letra-g .opc button,.prac.letra-g .devol,.prac.letra-g .resumen{font-size:1.3rem}
+.prac.letra-mg .preg{font-size:1.8rem}.prac.letra-mg .opc button,.prac.letra-mg .devol,.prac.letra-mg .resumen{font-size:1.5rem}
+@media (max-width:480px){.nivel-fila{grid-template-columns:minmax(0,1fr)}.seg{justify-self:start}}
+.niveles{margin-bottom:.6rem}

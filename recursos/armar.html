@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#5C92FF">
 <link rel="icon" href="../img/logotipo-descriptor-marron.svg">
 <link rel="stylesheet" href="../estilo.css">
-<link rel="stylesheet" href="recursos.css">
+<link rel="stylesheet" href="recursos.css?v=2">
 <link rel="stylesheet" href="../naturaleza.css">
 <link rel="stylesheet" href="playa.css">
 <style>@page { size: A4; margin: 0; }</style>
@@ -26,16 +26,26 @@
 
 <section class="sec cuerpo-app"><main class="envoltura app" id="app">
   <div class="app-col">
-    <div id="perfilActivo"></div>
+    <section class="paso" id="pasoAlumnos">
+      <h2>¿Para quién es?</h2>
+      <div class="chips" id="alumnos"></div>
+      <div id="perfilActivo"></div>
+      <details class="copia">
+        <summary>Guardar o recuperar una copia</summary>
+        <p class="ayuda">Los alumnos quedan guardados solo en este navegador. Con una copia los podés pasar a otra computadora o al celular.</p>
+        <div class="acciones-app"><button class="boton boton--borde" id="bCopia" type="button">Guardar copia</button><label class="boton boton--borde">Recuperar copia<input type="file" id="fCopia" accept=".json,application/json"></label></div>
+      </details>
+      <div class="msg" id="msgAlumnos"></div>
+    </section>
 
     <details class="paso" id="pasoPerfil">
       <summary><span class="n">1</span>Cómo aprende</summary>
-      <p class="ayuda">Cada opción cambia la hoja: cantidad de ejercicios, recordatorios, ejemplos y espacio para escribir. Queda guardado en este navegador.</p>
+      <p class="ayuda">Cada opción cambia la hoja y la práctica del celular. Marcá lo que ves cuando trabajan juntos.</p>
       <div class="fila">
-        <label class="campo">Nombre del alumno <span class="sub">(sale en la hoja)</span><input type="text" id="pNombre" autocomplete="off"></label>
+        <label class="campo">Nombre o apodo <span class="sub">(sale en la hoja)</span><input type="text" id="pNombre" autocomplete="off"></label>
         <label class="campo">Curso<input type="text" id="pCurso" placeholder="Ej.: 1º de liceo" autocomplete="off"></label>
       </div>
-      <div class="campo"><b style="font-weight:500;font-size:var(--t-chico)">Qué le cuesta</b><div class="chips" id="pCuesta"></div></div>
+      <div class="campo"><b style="font-weight:500;font-size:var(--t-chico)">Qué le cuesta</b><div class="niveles" id="pCuesta"></div></div>
       <div class="campo"><b style="font-weight:500;font-size:var(--t-chico)">Qué le funciona</b><div class="chips" id="pFunciona"></div></div>
       <p class="ayuda" id="pEfectos"></p>
       <label class="campo">Qué le interesa <span class="sub">(elegí de la lista: los ejemplos de la hoja usan eso)</span><input type="text" id="pIntereses" placeholder="Ej.: Fútbol, Minecraft, Bob Esponja, One Piece" autocomplete="off"></label>
@@ -89,10 +99,10 @@
 <div id="zona-impresion"></div>
 <div id="medidor" style="position:absolute;left:-9999px;top:0;visibility:hidden"></div>
 <footer class="pie-playa"><div class="wrap"><img src="../img/web/logotipo-simbolo-crema.svg" alt="Kenzo Gambetta" width="140" height="35"><span>Kenzo Gambetta · Psicólogo (UdelaR) · <a href="index.html">Herramientas para acompañantes</a></span></div></footer>
-<script src="comun.js"></script>
+<script src="comun.js?v=2"></script>
 <script src="intereses.js"></script>
-<script src="armar.js"></script>
-<script src="biblioteca.js"></script>
+<script src="armar.js?v=2"></script>
+<script src="biblioteca.js?v=2"></script>
 <script src="../olas.js"></script>
 </body>
 </html>

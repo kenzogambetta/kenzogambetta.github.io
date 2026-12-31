@@ -34,7 +34,7 @@
   </div>
 </main></section>
 <footer class="pie-playa"><div class="wrap"><img src="../img/web/logotipo-simbolo-crema.svg" alt="Kenzo Gambetta" width="140" height="35"><span>Kenzo Gambetta · Psicólogo (UdelaR) · <a href="index.html">Herramientas para acompañantes</a></span></div></footer>
-<script src="comun.js"></script>
+<script src="comun.js?v=2"></script>
 <script src="perfiles.js"></script>
 <script>
 const deB64 = t => Uint8Array.from(atob(t), ch => ch.charCodeAt(0));
@@ -50,7 +50,7 @@ $('form').onsubmit = async ev => {
   for (const b of PERFILES_CIFRADOS) {
     try {
       const p = await abrir(b, clave);
-      ALMACEN.guardar('perfil', Object.assign({}, PERFIL_BASE, p));
+      ALUMNOS.agregar(p);
       m.textContent = 'Listo. Entrando con la configuración ' + (p.etiqueta || '') + '…';
       location.href = 'armar.html#deber';
       return;
